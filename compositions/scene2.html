@@ -1,0 +1,290 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#1e241e;font-family:"Outfit",sans-serif}
+#s2-hud{
+position:absolute;
+left:90px;
+right:90px;
+top:92px;
+display:flex;
+justify-content:space-between;
+font-size:24px;
+font-weight:500;
+letter-spacing:.3em;
+color:#c9d4c2;
+}
+#s2-count{
+color:#e6be6a;
+}
+#s2-prog{
+position:absolute;
+left:90px;
+right:90px;
+top:150px;
+display:flex;
+gap:12px;
+}
+#s2-prog .seg{
+flex:1;
+height:4px;
+border-radius:2px;
+background:rgba(250,246,238,.16);
+overflow:hidden;
+}
+#s2-prog .seg i{
+display:block;
+width:100%;
+height:100%;
+background:#e6be6a;
+transform-origin:left center;
+}
+#s2-foot{
+position:absolute;
+left:0;
+right:0;
+bottom:92px;
+text-align:center;
+font-size:22px;
+font-weight:400;
+letter-spacing:.42em;
+color:#c9d4c2;
+opacity:.85;
+}
+#s2-visual{
+position:absolute;
+left:190px;
+top:235px;
+width:700px;
+height:700px;
+}
+#s2-svg{
+width:100%;
+height:100%;
+overflow:visible;
+}
+#s2-copy{
+position:absolute;
+left:90px;
+top:990px;
+width:900px;
+text-align:center;
+}
+#s2-eyebrow{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:22px;
+font-size:28px;
+font-weight:500;
+letter-spacing:.22em;
+text-transform:uppercase;
+color:#c9d4c2;
+margin-bottom:30px;
+}
+#s2-eyebrow .ln{
+display:block;
+width:70px;
+height:2px;
+background:#e6be6a;
+}
+#s2-eyebrow .l{
+transform-origin:right center;
+}
+#s2-eyebrow .r{
+transform-origin:left center;
+}
+#s2-title{
+font-family:"Playfair Display",serif;
+font-size:88px;
+font-weight:500;
+line-height:1.1;
+letter-spacing:-.02em;
+color:#faf6ee;
+}
+#s2-title span{
+display:block;
+text-wrap:balance;
+}
+#s2-accent{
+font-style:italic;
+color:#e6be6a;
+}
+#s2-rule{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:16px;
+margin-top:44px;
+}
+#s2-rule i{
+display:block;
+width:110px;
+height:2px;
+background:#e6be6a;
+}
+#s2-rule .rl{
+transform-origin:right center;
+}
+#s2-rule .rr{
+transform-origin:left center;
+}
+#s2-rule b{
+display:block;
+width:14px;
+height:14px;
+border-radius:50%;
+background:#e6be6a;
+}
+.pt{
+position:absolute;
+border-radius:50%;
+opacity:0;
+}
+#s2-bgwash{
+position:absolute;
+inset:0;
+background:linear-gradient(180deg,#232b23 0%,#1e241e 50%,#171c17 100%);
+}
+#s2-frame{
+position:absolute;
+inset:58px;
+border:1px solid rgba(214,168,79,.25);
+border-radius:32px;
+}
+#s2-glow{
+position:absolute;
+width:1200px;
+height:1200px;
+left:-60px;
+top:20px;
+border-radius:50%;
+background:radial-gradient(circle,rgba(140,175,130,.28) 0%,rgba(140,175,130,0) 66%);
+}
+#s2-rays{
+position:absolute;
+left:40px;
+top:120px;
+width:1000px;
+height:1000px;
+border-radius:50%;
+background:repeating-conic-gradient(from 0deg,rgba(230,190,106,.11) 0deg 4deg,rgba(230,190,106,0) 4deg 18deg);
+-webkit-mask-image:radial-gradient(circle,#000 10%,transparent 66%);
+mask-image:radial-gradient(circle,#000 10%,transparent 66%);
+}
+#s2-edge{
+position:absolute;
+inset:0;
+background:#e6be6a;
+clip-path:polygon(0% 100%,0% 100%,0% 100%);
+}
+#s2-out{
+position:absolute;
+inset:0;
+background:#f4ede0;
+clip-path:polygon(0% 100%,0% 100%,0% 100%);
+}
+</style>
+<div data-hf-id="hf-obq5" id="root" data-composition-id="scene2" data-width="1080" data-height="1920">
+<div data-hf-id="hf-xrv0" id="s2-bgwash" data-layout-ignore="true"></div>
+<div data-hf-id="hf-pmy7" id="s2-frame" data-layout-ignore="true"></div>
+<div data-hf-id="hf-pkr7" id="s2-glow" data-layout-ignore="true"></div>
+<div data-hf-id="hf-mh2f" id="s2-rays" data-layout-ignore="true"></div>
+<div data-hf-id="hf-xpkf" id="s2-pts" data-layout-ignore="true">
+<span data-hf-id="hf-6nzu" class="pt" id="s2-pt1" data-layout-ignore="true" style="left:284px;top:1160px;width:5px;height:5px;background:#e6be6a"></span>
+<span data-hf-id="hf-rw4z" class="pt" id="s2-pt2" data-layout-ignore="true" style="left:704px;top:290px;width:8px;height:8px;background:#c9d4c2"></span>
+<span data-hf-id="hf-w0dq" class="pt" id="s2-pt3" data-layout-ignore="true" style="left:424px;top:711px;width:12px;height:12px;background:#9db892"></span>
+<span data-hf-id="hf-8h86" class="pt" id="s2-pt4" data-layout-ignore="true" style="left:621px;top:499px;width:8px;height:8px;background:#e6be6a"></span>
+<span data-hf-id="hf-3s09" class="pt" id="s2-pt5" data-layout-ignore="true" style="left:601px;top:264px;width:9px;height:9px;background:#c9d4c2"></span>
+<span data-hf-id="hf-w0hg" class="pt" id="s2-pt6" data-layout-ignore="true" style="left:558px;top:930px;width:6px;height:6px;background:#9db892"></span>
+<span data-hf-id="hf-7zbz" class="pt" id="s2-pt7" data-layout-ignore="true" style="left:506px;top:824px;width:9px;height:9px;background:#e6be6a"></span>
+<span data-hf-id="hf-er6n" class="pt" id="s2-pt8" data-layout-ignore="true" style="left:814px;top:520px;width:6px;height:6px;background:#c9d4c2"></span>
+<span data-hf-id="hf-w2gd" class="pt" id="s2-pt9" data-layout-ignore="true" style="left:866px;top:495px;width:10px;height:10px;background:#9db892"></span>
+<span data-hf-id="hf-flxb" class="pt" id="s2-pt10" data-layout-ignore="true" style="left:385px;top:290px;width:13px;height:13px;background:#e6be6a"></span>
+<span data-hf-id="hf-rwyi" class="pt" id="s2-pt11" data-layout-ignore="true" style="left:666px;top:1044px;width:6px;height:6px;background:#c9d4c2"></span>
+<span data-hf-id="hf-ql0o" class="pt" id="s2-pt12" data-layout-ignore="true" style="left:500px;top:370px;width:6px;height:6px;background:#9db892"></span>
+<span data-hf-id="hf-xd4n" class="pt" id="s2-pt13" data-layout-ignore="true" style="left:485px;top:328px;width:9px;height:9px;background:#e6be6a"></span>
+<span data-hf-id="hf-rkfb" class="pt" id="s2-pt14" data-layout-ignore="true" style="left:957px;top:961px;width:5px;height:5px;background:#c9d4c2"></span>
+</div>
+<div data-hf-id="hf-lyn9" id="s2-foot" data-layout-ignore="true">REDISCOVER YOUR INNER LIGHT</div>
+<div data-hf-id="hf-2392" id="s2-visual" class="clip" data-start="0" data-duration="4.5" data-track-index="0" data-layout-allow-overflow>
+<svg data-hf-id="hf-4i84" id="s2-svg" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+<ellipse data-hf-id="hf-423q" id="s2-rp1" cx="236" cy="505" rx="34" ry="7" stroke="#a9cfd9" stroke-width="2" opacity="0"/>
+<ellipse data-hf-id="hf-ccu3" id="s2-rp2" cx="364" cy="505" rx="34" ry="7" stroke="#a9cfd9" stroke-width="2" opacity="0"/>
+<ellipse data-hf-id="hf-nwy6" id="s2-rp3" cx="300" cy="505" rx="34" ry="7" stroke="#a9cfd9" stroke-width="2" opacity="0"/>
+<ellipse data-hf-id="hf-inlf" id="s2-ground" cx="300" cy="506" rx="190" ry="15" stroke="#e6be6a" stroke-opacity=".6" stroke-width="2"/>
+<path data-hf-id="hf-hz5j" id="s2-mound" d="M190 506 C230 478 370 478 410 506" stroke="rgba(201,212,194,.45)" stroke-width="2" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1"/>
+<path data-hf-id="hf-4pwt" id="s2-stem" d="M300 506 C300 430 288 330 300 195" stroke="#9db892" stroke-width="7" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1"/>
+<path data-hf-id="hf-vej7" id="s2-l1" d="M298 430 C240 436 170 410 140 350 C210 340 275 370 298 430 Z" fill="rgba(124,160,112,.5)" stroke="#9db892" stroke-width="2" stroke-linejoin="round"/>
+<path data-hf-id="hf-hp2m" id="s2-l1v" d="M298 430 C235 412 185 385 148 352" stroke="rgba(235,240,225,.7)" stroke-width="1.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1"/>
+<path data-hf-id="hf-m8t6" id="s2-l2" d="M297 360 C350 362 430 330 462 262 C390 254 322 290 297 360 Z" fill="rgba(124,160,112,.5)" stroke="#9db892" stroke-width="2" stroke-linejoin="round"/>
+<path data-hf-id="hf-pehe" id="s2-l2v" d="M297 360 C355 345 415 315 455 268" stroke="rgba(235,240,225,.7)" stroke-width="1.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1"/>
+<path data-hf-id="hf-xvrl" id="s2-l3" d="M296 290 C256 290 212 268 192 226 C240 222 282 244 296 290 Z" fill="rgba(124,160,112,.5)" stroke="#9db892" stroke-width="2" stroke-linejoin="round"/>
+<path data-hf-id="hf-bp1x" id="s2-l3v" d="M296 290 C262 280 225 258 197 228" stroke="rgba(235,240,225,.7)" stroke-width="1.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1"/>
+<path data-hf-id="hf-4ary" id="s2-l4" d="M298 240 C326 240 358 224 372 192 C334 188 306 204 298 240 Z" fill="rgba(124,160,112,.5)" stroke="#9db892" stroke-width="2" stroke-linejoin="round"/>
+<path data-hf-id="hf-nsei" id="s2-l4v" d="M298 240 C325 230 350 212 367 194" stroke="rgba(235,240,225,.7)" stroke-width="1.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1"/>
+<path data-hf-id="hf-3qm6" id="s2-l5" d="M300 470 C352 478 420 456 452 410 C386 396 322 420 300 470 Z" fill="rgba(124,160,112,.5)" stroke="#9db892" stroke-width="2" stroke-linejoin="round"/>
+<path data-hf-id="hf-y0ez" id="s2-l5v" d="M300 470 C350 455 405 435 446 413" stroke="rgba(235,240,225,.7)" stroke-width="1.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1"/>
+<circle data-hf-id="hf-gu4h" id="s2-bloom-glow" cx="300" cy="172" r="84" fill="rgba(230,190,106,.22)"/>
+<g data-hf-id="hf-lr1u" id="s2-bloom">
+<ellipse data-hf-id="hf-p3mm" cx="300" cy="148" rx="15" ry="40" transform="rotate(-64 300 188)" fill="rgba(230,190,106,.4)" stroke="#e6be6a" stroke-width="2"/>
+<ellipse data-hf-id="hf-lf45" cx="300" cy="148" rx="15" ry="40" transform="rotate(-32 300 188)" fill="rgba(230,190,106,.4)" stroke="#e6be6a" stroke-width="2"/>
+<ellipse data-hf-id="hf-k2un" cx="300" cy="148" rx="15" ry="40" transform="rotate(0 300 188)" fill="rgba(230,190,106,.4)" stroke="#e6be6a" stroke-width="2"/>
+<ellipse data-hf-id="hf-q46a" cx="300" cy="148" rx="15" ry="40" transform="rotate(32 300 188)" fill="rgba(230,190,106,.4)" stroke="#e6be6a" stroke-width="2"/>
+<ellipse data-hf-id="hf-pdb1" cx="300" cy="148" rx="15" ry="40" transform="rotate(64 300 188)" fill="rgba(230,190,106,.4)" stroke="#e6be6a" stroke-width="2"/>
+<circle data-hf-id="hf-yncc" cx="300" cy="188" r="15" fill="#e6be6a"/>
+</g>
+<path data-hf-id="hf-lrj6" id="s2-d1" d="M0 -16 C9 -3 14 4 14 11 A14 14 0 0 1 -14 11 C-14 4 -9 -3 0 -16 Z" fill="#a9cfd9" opacity="0"/>
+<path data-hf-id="hf-q2dh" id="s2-d2" d="M0 -16 C9 -3 14 4 14 11 A14 14 0 0 1 -14 11 C-14 4 -9 -3 0 -16 Z" fill="#a9cfd9" opacity="0"/>
+<path data-hf-id="hf-60n4" id="s2-d3" d="M0 -16 C9 -3 14 4 14 11 A14 14 0 0 1 -14 11 C-14 4 -9 -3 0 -16 Z" fill="#a9cfd9" opacity="0"/>
+</svg>
+</div>
+<div data-hf-id="hf-3mdx" id="s2-copy" class="clip" data-start="0" data-duration="4.5" data-track-index="1">
+<div data-hf-id="hf-647o" id="s2-eyebrow"><i data-hf-id="hf-0hy2" class="ln l"></i><span data-hf-id="hf-n8ta">02 · NOURISHMENT</span><i data-hf-id="hf-nbd8" class="ln r"></i></div>
+<h2 data-hf-id="hf-i8ba" id="s2-title"><span data-hf-id="hf-2sia" id="s2-lead" data-var-text="line2Lead">Choose habits that </span><span data-hf-id="hf-4cfu" id="s2-accent" data-var-text="line2Accent">nourish your body.</span></h2>
+<div data-hf-id="hf-dx9d" id="s2-rule"><i data-hf-id="hf-muhi" class="rl"></i><b data-hf-id="hf-xujp"></b><i data-hf-id="hf-kfww" class="rr"></i></div>
+</div>
+<div data-hf-id="hf-n5av" id="s2-edge" data-layout-ignore="true"></div>
+<div data-hf-id="hf-0amc" id="s2-out" data-layout-ignore="true"></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true})
+tl.fromTo("#s2-foot",{opacity:0},{opacity:1,duration:.8,ease:"power2.out"},.1)
+tl.fromTo("#s2-eyebrow",{opacity:0,y:20},{opacity:1,y:0,duration:.9,ease:"power3.out"},.25)
+tl.fromTo("#s2-eyebrow .ln",{scaleX:0},{scaleX:1,duration:.8,ease:"power3.out"},.35)
+tl.fromTo("#s2-lead",{y:56,opacity:0,filter:"blur(16px)"},{y:0,opacity:1,filter:"blur(0px)",duration:1.1,ease:"expo.out"},.4)
+tl.fromTo("#s2-accent",{y:56,opacity:0,filter:"blur(16px)"},{y:0,opacity:1,filter:"blur(0px)",duration:1.1,ease:"expo.out"},.8)
+tl.fromTo("#s2-rule i",{scaleX:0},{scaleX:1,duration:.8,ease:"power3.out"},1.3)
+tl.fromTo("#s2-rule b",{scale:0},{scale:1,duration:.55,ease:"back.out(3)"},1.4)
+tl.fromTo("#s2-visual",{scale:1},{scale:1.06,duration:4.5,ease:"none"},0)
+tl.fromTo("#s2-pts .pt",{opacity:0,y:70},{opacity:.85,y:-110,duration:1.2,ease:"sine.inOut",yoyo:true,repeat:1,stagger:.12},.2)
+tl.fromTo("#s2-glow",{scale:.85,opacity:.6},{scale:1.15,opacity:1,duration:4.5,ease:"sine.inOut"},0)
+tl.fromTo("#s2-rays",{rotation:0,opacity:0},{rotation:22,opacity:1,duration:4.5,ease:"none"},0)
+tl.fromTo("#s2-ground",{scaleX:0,svgOrigin:"300 506"},{scaleX:1,svgOrigin:"300 506",duration:.9,ease:"power3.out"},0)
+tl.fromTo("#s2-mound",{strokeDashoffset:1.1},{strokeDashoffset:0,duration:1,ease:"power2.out"},.2)
+tl.fromTo("#s2-stem",{strokeDashoffset:1.1},{strokeDashoffset:0,duration:1.7,ease:"power2.inOut"},.35)
+const lv=[["#s2-l1","#s2-l1v","298 430",1.0],["#s2-l2","#s2-l2v","297 360",1.3],["#s2-l3","#s2-l3v","296 290",1.6],["#s2-l4","#s2-l4v","298 240",1.9],["#s2-l5","#s2-l5v","300 470",0.8]]
+lv.forEach(function(l){
+tl.fromTo(l[0],{scale:0,svgOrigin:l[2]},{scale:1,svgOrigin:l[2],duration:.9,ease:"back.out(1.8)"},l[3])
+tl.fromTo(l[1],{strokeDashoffset:1.1},{strokeDashoffset:0,duration:.7,ease:"power2.out"},l[3]+.5)
+tl.to(l[0],{rotation:5,svgOrigin:l[2],duration:1.1,ease:"sine.inOut",yoyo:true,repeat:2},2.2)
+})
+tl.fromTo("#s2-bloom",{scale:0,rotation:-40,svgOrigin:"300 188"},{scale:1,rotation:0,svgOrigin:"300 188",duration:1.1,ease:"back.out(1.7)"},2.1)
+tl.fromTo("#s2-bloom-glow",{scale:0,opacity:0,svgOrigin:"300 172"},{scale:1,opacity:1,svgOrigin:"300 172",duration:1.2,ease:"power2.out"},2.2)
+tl.to("#s2-bloom-glow",{scale:1.25,svgOrigin:"300 172",duration:.5,ease:"sine.inOut",yoyo:true,repeat:1},3.4)
+tl.to("#s2-bloom",{rotation:6,svgOrigin:"300 188",duration:.55,ease:"sine.inOut",yoyo:true,repeat:1},3.4)
+const dr=[["#s2-d1",236,.2,"#s2-rp1"],["#s2-d2",364,.7,"#s2-rp2"],["#s2-d3",300,1.2,"#s2-rp3"]]
+dr.forEach(function(d,i){
+const pass=[d[2],d[2]+2.4]
+pass.forEach(function(t,k){
+tl.fromTo(d[0],{x:d[1],y:40,opacity:0},{y:492,duration:1,ease:"power2.in",immediateRender:k===0},t)
+tl.fromTo(d[0],{opacity:0},{opacity:1,duration:.2,ease:"none",immediateRender:false},t)
+tl.to(d[0],{opacity:0,duration:.08,ease:"none"},t+.95)
+tl.fromTo(d[3],{scale:0,opacity:.8,svgOrigin:d[1]+" 505"},{scale:1.7,opacity:0,svgOrigin:d[1]+" 505",duration:1.1,ease:"power2.out",immediateRender:false},t+1)
+})
+})
+tl.fromTo("#s2-edge",{clipPath:"polygon(0% 100%,0% 100%,0% 100%)"},{clipPath:"polygon(0% 100%,0% -120%,220% 100%)",duration:.55,ease:"power3.in"},3.9)
+tl.fromTo("#s2-out",{clipPath:"polygon(0% 100%,0% 100%,0% 100%)"},{clipPath:"polygon(0% 100%,0% -120%,220% 100%)",duration:.55,ease:"power3.in"},3.95)
+window.__timelines=window.__timelines||{}
+window.__timelines["scene2"]=tl
+</script>
+</template>

@@ -1,0 +1,288 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#f4ede0;font-family:"Outfit",sans-serif}
+#s3-hud{
+position:absolute;
+left:90px;
+right:90px;
+top:92px;
+display:flex;
+justify-content:space-between;
+font-size:24px;
+font-weight:500;
+letter-spacing:.3em;
+color:#465940;
+}
+#s3-count{
+color:#465940;
+}
+#s3-prog{
+position:absolute;
+left:90px;
+right:90px;
+top:150px;
+display:flex;
+gap:12px;
+}
+#s3-prog .seg{
+flex:1;
+height:4px;
+border-radius:2px;
+background:rgba(30,36,30,.12);
+overflow:hidden;
+}
+#s3-prog .seg i{
+display:block;
+width:100%;
+height:100%;
+background:#5e6e58;
+transform-origin:left center;
+}
+#s3-foot{
+position:absolute;
+left:0;
+right:0;
+bottom:92px;
+text-align:center;
+font-size:22px;
+font-weight:400;
+letter-spacing:.42em;
+color:#465940;
+opacity:.85;
+}
+#s3-visual{
+position:absolute;
+left:190px;
+top:235px;
+width:700px;
+height:700px;
+}
+#s3-svg{
+width:100%;
+height:100%;
+overflow:visible;
+}
+#s3-copy{
+position:absolute;
+left:90px;
+top:990px;
+width:900px;
+text-align:center;
+}
+#s3-eyebrow{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:22px;
+font-size:28px;
+font-weight:500;
+letter-spacing:.22em;
+text-transform:uppercase;
+color:#465940;
+margin-bottom:30px;
+}
+#s3-eyebrow .ln{
+display:block;
+width:70px;
+height:2px;
+background:#c89738;
+}
+#s3-eyebrow .l{
+transform-origin:right center;
+}
+#s3-eyebrow .r{
+transform-origin:left center;
+}
+#s3-title{
+font-family:"Playfair Display",serif;
+font-size:88px;
+font-weight:500;
+line-height:1.1;
+letter-spacing:-.02em;
+color:#1e241e;
+}
+#s3-title span{
+display:block;
+text-wrap:balance;
+}
+#s3-accent{
+font-style:italic;
+color:#465940;
+}
+#s3-rule{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:16px;
+margin-top:44px;
+}
+#s3-rule i{
+display:block;
+width:110px;
+height:2px;
+background:#c89738;
+}
+#s3-rule .rl{
+transform-origin:right center;
+}
+#s3-rule .rr{
+transform-origin:left center;
+}
+#s3-rule b{
+display:block;
+width:14px;
+height:14px;
+border-radius:50%;
+background:#c89738;
+}
+.pt{
+position:absolute;
+border-radius:50%;
+opacity:0;
+}
+#s3-bgwash{
+position:absolute;
+inset:0;
+background:linear-gradient(180deg,#e7e5d3 0%,#f1ead9 38%,#f4ede0 100%);
+}
+#s3-glow{
+position:absolute;
+width:1100px;
+height:1100px;
+left:-10px;
+top:-20px;
+border-radius:50%;
+background:radial-gradient(circle,rgba(255,244,214,.95) 0%,rgba(236,205,130,.35) 38%,rgba(236,205,130,0) 68%);
+}
+#s3-glow2{
+position:absolute;
+width:900px;
+height:900px;
+left:-420px;
+top:1100px;
+border-radius:50%;
+background:radial-gradient(circle,rgba(94,110,88,.16) 0%,rgba(94,110,88,0) 68%);
+}
+#s3-fade{
+position:absolute;
+left:0;
+right:0;
+top:850px;
+height:150px;
+background:linear-gradient(180deg,rgba(244,237,224,0) 0%,#f4ede0 100%);
+}
+#s3-edge{
+position:absolute;
+inset:0;
+background:#d6a84f;
+clip-path:inset(50% 0% 50% 0%);
+}
+#s3-out{
+position:absolute;
+inset:0;
+background:#261e1b;
+clip-path:inset(50% 0% 50% 0%);
+}
+</style>
+<div data-hf-id="hf-8h2y" id="root" data-composition-id="scene3" data-width="1080" data-height="1920">
+<div data-hf-id="hf-ftvb" id="s3-bgwash" data-layout-ignore="true"></div>
+<div data-hf-id="hf-1y64" id="s3-glow" data-layout-ignore="true"></div>
+<div data-hf-id="hf-ypcm" id="s3-glow2" data-layout-ignore="true"></div>
+<div data-hf-id="hf-0isq" id="s3-pts" data-layout-ignore="true">
+<span data-hf-id="hf-wfaf" class="pt" id="s3-pt1" data-layout-ignore="true" style="left:966px;top:1086px;width:12px;height:12px;background:#d6a84f"></span>
+<span data-hf-id="hf-9gqr" class="pt" id="s3-pt2" data-layout-ignore="true" style="left:542px;top:1060px;width:12px;height:12px;background:#5e6e58"></span>
+<span data-hf-id="hf-ccxp" class="pt" id="s3-pt3" data-layout-ignore="true" style="left:269px;top:1062px;width:8px;height:8px;background:#e6be6a"></span>
+<span data-hf-id="hf-x0k3" class="pt" id="s3-pt4" data-layout-ignore="true" style="left:724px;top:895px;width:12px;height:12px;background:#d6a84f"></span>
+<span data-hf-id="hf-e926" class="pt" id="s3-pt5" data-layout-ignore="true" style="left:537px;top:955px;width:6px;height:6px;background:#5e6e58"></span>
+<span data-hf-id="hf-8vz3" class="pt" id="s3-pt6" data-layout-ignore="true" style="left:172px;top:1075px;width:7px;height:7px;background:#e6be6a"></span>
+<span data-hf-id="hf-8ivd" class="pt" id="s3-pt7" data-layout-ignore="true" style="left:689px;top:1002px;width:5px;height:5px;background:#d6a84f"></span>
+<span data-hf-id="hf-rkgv" class="pt" id="s3-pt8" data-layout-ignore="true" style="left:749px;top:880px;width:12px;height:12px;background:#5e6e58"></span>
+<span data-hf-id="hf-zdqs" class="pt" id="s3-pt9" data-layout-ignore="true" style="left:931px;top:1070px;width:5px;height:5px;background:#e6be6a"></span>
+<span data-hf-id="hf-quyx" class="pt" id="s3-pt10" data-layout-ignore="true" style="left:140px;top:818px;width:6px;height:6px;background:#d6a84f"></span>
+<span data-hf-id="hf-q1dk" class="pt" id="s3-pt11" data-layout-ignore="true" style="left:980px;top:923px;width:8px;height:8px;background:#5e6e58"></span>
+<span data-hf-id="hf-p70v" class="pt" id="s3-pt12" data-layout-ignore="true" style="left:876px;top:1037px;width:5px;height:5px;background:#e6be6a"></span>
+</div>
+<div data-hf-id="hf-hy7c" id="s3-foot" data-layout-ignore="true">REDISCOVER YOUR INNER LIGHT</div>
+<div data-hf-id="hf-olt9" id="s3-visual" class="clip" data-start="0" data-duration="4.5" data-track-index="0" data-layout-allow-overflow>
+<svg data-hf-id="hf-6e4t" id="s3-svg" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+<circle data-hf-id="hf-mfp7" id="s3-halo3" cx="300" cy="190" r="176" stroke="rgba(200,151,56,.28)" stroke-width="1.5"/>
+<circle data-hf-id="hf-kkpr" id="s3-halo2" cx="300" cy="190" r="140" stroke="rgba(200,151,56,.4)" stroke-width="1.5"/>
+<circle data-hf-id="hf-99az" id="s3-halo1" cx="300" cy="190" r="112" fill="rgba(255,236,180,.45)"/>
+<path data-hf-id="hf-qbcr" id="s3-moon" d="M294.5 92.2 A98 98 0 1 0 389.1 230.9 A84 84 0 0 1 294.5 92.2 Z" fill="#C89738"/>
+<path data-hf-id="hf-hmgc" id="s3-sp1" d="M96 79 C97.0 90.4 101.6 95.0 113 96 C101.6 97.0 97.0 101.6 96 113 C95.0 101.6 90.4 97.0 79 96 C90.4 95.0 95.0 90.4 96 79 Z" fill="#C89738"/>
+<path data-hf-id="hf-iiub" id="s3-sp2" d="M492 65 C492.8 73.7 496.3 77.2 505 78 C496.3 78.8 492.8 82.3 492 91 C491.2 82.3 487.7 78.8 479 78 C487.7 77.2 491.2 73.7 492 65 Z" fill="#C89738"/>
+<path data-hf-id="hf-94gu" id="s3-sp3" d="M540 199 C540.9 209.1 545.0 213.1 555 214 C545.0 214.9 540.9 218.9 540 229 C539.1 218.9 535.0 214.9 525 214 C535.0 213.1 539.1 209.1 540 199 Z" fill="#C89738"/>
+<path data-hf-id="hf-bkyc" id="s3-sp4" d="M64 215 C64.7 222.4 67.6 225.3 75 226 C67.6 226.7 64.7 229.6 64 237 C63.3 229.6 60.4 226.7 53 226 C60.4 225.3 63.3 222.4 64 215 Z" fill="#C89738"/>
+<path data-hf-id="hf-v28k" id="s3-sp5" d="M190 26 C190.6 32.7 193.3 35.4 200 36 C193.3 36.6 190.6 39.3 190 46 C189.4 39.3 186.7 36.6 180 36 C186.7 35.4 189.4 32.7 190 26 Z" fill="#C89738"/>
+<path data-hf-id="hf-v0j5" id="s3-sp6" d="M430 31 C430.5 37.0 433.0 39.5 439 40 C433.0 40.5 430.5 43.0 430 49 C429.5 43.0 427.0 40.5 421 40 C427.0 39.5 429.5 37.0 430 31 Z" fill="#C89738"/>
+<path data-hf-id="hf-sng4" id="s3-horizon" d="M-300 330 L900 330" stroke="rgba(70,89,64,.35)" stroke-width="1.5"/>
+<g data-hf-id="hf-rymu" id="s3-w1">
+<path data-hf-id="hf-jzfw" d="M-400 340 q100 -14 200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 L1200 600 L-400 600 Z" fill="rgba(94,110,88,.12)"/>
+<path data-hf-id="hf-9wc4" d="M-400 340 q100 -14 200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0" stroke="rgba(70,89,64,.55)" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<g data-hf-id="hf-o0it" id="s3-w2">
+<path data-hf-id="hf-f9ci" d="M-400 384 q100 -16 200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 L1200 600 L-400 600 Z" fill="rgba(94,110,88,.16)"/>
+<path data-hf-id="hf-og6w" d="M-400 384 q100 -16 200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0" stroke="#C89738" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g data-hf-id="hf-n8v0" id="s3-w3">
+<path data-hf-id="hf-af9p" d="M-400 430 q100 -18 200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 L1200 600 L-400 600 Z" fill="rgba(94,110,88,.22)"/>
+<path data-hf-id="hf-d3sf" d="M-400 430 q100 -18 200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0" stroke="rgba(70,89,64,.5)" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<g data-hf-id="hf-aqcj" id="s3-w4">
+<path data-hf-id="hf-m6ln" d="M-400 478 q100 -20 200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 L1200 600 L-400 600 Z" fill="rgba(94,110,88,.3)"/>
+<path data-hf-id="hf-qi3a" d="M-400 478 q100 -20 200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0" stroke="rgba(200,151,56,.7)" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<path data-hf-id="hf-bq33" id="s3-rf1" d="M222 352 L378 352" stroke="#C89738" stroke-width="4" stroke-linecap="round" opacity="0"/>
+<path data-hf-id="hf-1nea" id="s3-rf2" d="M242 370 L358 370" stroke="#C89738" stroke-width="4" stroke-linecap="round" opacity="0"/>
+<path data-hf-id="hf-bvgh" id="s3-rf3" d="M260 388 L340 388" stroke="#C89738" stroke-width="3" stroke-linecap="round" opacity="0"/>
+<path data-hf-id="hf-mdwp" id="s3-rf4" d="M274 406 L326 406" stroke="#C89738" stroke-width="3" stroke-linecap="round" opacity="0"/>
+<path data-hf-id="hf-8sw0" id="s3-rf5" d="M286 424 L314 424" stroke="#C89738" stroke-width="3" stroke-linecap="round" opacity="0"/>
+</svg>
+</div>
+<div data-hf-id="hf-je5d" id="s3-fade" data-layout-ignore="true"></div>
+<div data-hf-id="hf-wdbm" id="s3-copy" class="clip" data-start="0" data-duration="4.5" data-track-index="1">
+<div data-hf-id="hf-a81l" id="s3-eyebrow"><i data-hf-id="hf-0hy2" class="ln l"></i><span data-hf-id="hf-c2i4">03 · STILLNESS</span><i data-hf-id="hf-nbd8" class="ln r"></i></div>
+<h2 data-hf-id="hf-d3w7" id="s3-title"><span data-hf-id="hf-0h52" id="s3-lead" data-var-text="line3Lead">Choose thoughts that bring you </span><span data-hf-id="hf-029r" id="s3-accent" data-var-text="line3Accent">peace.</span></h2>
+<div data-hf-id="hf-9bga" id="s3-rule"><i data-hf-id="hf-muhi" class="rl"></i><b data-hf-id="hf-xujp"></b><i data-hf-id="hf-kfww" class="rr"></i></div>
+</div>
+<div data-hf-id="hf-edsc" id="s3-edge" data-layout-ignore="true"></div>
+<div data-hf-id="hf-7pet" id="s3-out" data-layout-ignore="true"></div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true})
+tl.fromTo("#s3-foot",{opacity:0},{opacity:1,duration:.8,ease:"power2.out"},.1)
+tl.fromTo("#s3-eyebrow",{opacity:0,y:20},{opacity:1,y:0,duration:.9,ease:"power3.out"},.25)
+tl.fromTo("#s3-eyebrow .ln",{scaleX:0},{scaleX:1,duration:.8,ease:"power3.out"},.35)
+tl.fromTo("#s3-lead",{y:56,opacity:0,filter:"blur(16px)"},{y:0,opacity:1,filter:"blur(0px)",duration:1.1,ease:"expo.out"},.4)
+tl.fromTo("#s3-accent",{y:56,opacity:0,filter:"blur(16px)"},{y:0,opacity:1,filter:"blur(0px)",duration:1.1,ease:"expo.out"},.8)
+tl.fromTo("#s3-rule i",{scaleX:0},{scaleX:1,duration:.8,ease:"power3.out"},1.3)
+tl.fromTo("#s3-rule b",{scale:0},{scale:1,duration:.55,ease:"back.out(3)"},1.4)
+tl.fromTo("#s3-visual",{scale:1},{scale:1.06,duration:4.5,ease:"none"},0)
+tl.fromTo("#s3-pts .pt",{opacity:0,y:70},{opacity:.85,y:-110,duration:1.2,ease:"sine.inOut",yoyo:true,repeat:1,stagger:.12},.2)
+tl.fromTo("#s3-glow",{scale:.85,opacity:.5},{scale:1.1,opacity:1,duration:4.5,ease:"sine.inOut"},0)
+tl.fromTo("#s3-moon",{y:60,opacity:0},{y:0,opacity:1,duration:1.3,ease:"expo.out"},.05)
+tl.fromTo("#s3-moon",{rotation:-14,svgOrigin:"300 190"},{rotation:10,svgOrigin:"300 190",duration:4.5,ease:"sine.inOut"},0)
+tl.fromTo("#s3-halo1",{scale:.6,opacity:0,svgOrigin:"300 190"},{scale:1,opacity:1,svgOrigin:"300 190",duration:1.4,ease:"power2.out"},.15)
+tl.to("#s3-halo1",{scale:1.08,svgOrigin:"300 190",duration:1.1,ease:"sine.inOut",yoyo:true,repeat:1},1.6)
+tl.fromTo("#s3-halo2",{scale:.7,opacity:0,svgOrigin:"300 190"},{scale:1,opacity:1,svgOrigin:"300 190",duration:1.5,ease:"power2.out"},.3)
+tl.fromTo("#s3-halo3",{scale:.7,opacity:0,svgOrigin:"300 190"},{scale:1.06,opacity:1,svgOrigin:"300 190",duration:1.8,ease:"power2.out"},.45)
+const sps=[["#s3-sp1","96 96",.5],["#s3-sp2","492 78",.8],["#s3-sp3","540 214",1.1],["#s3-sp4","64 226",1.4],["#s3-sp5","190 36",.7],["#s3-sp6","430 40",1.0]]
+sps.forEach(function(s){
+tl.fromTo(s[0],{scale:0,svgOrigin:s[1]},{scale:1,svgOrigin:s[1],duration:.65,ease:"sine.inOut",yoyo:true,repeat:3},s[2])
+})
+tl.fromTo("#s3-horizon",{opacity:0},{opacity:1,duration:1,ease:"power2.out"},.3)
+const wv=[["#s3-w1",-400,0],["#s3-w2",0,-400],["#s3-w3",-400,0],["#s3-w4",0,-400]]
+wv.forEach(function(w,i){
+tl.fromTo(w[0],{opacity:0,y:36},{opacity:1,y:0,duration:1.1,ease:"power3.out"},.4+i*.18)
+tl.fromTo(w[0],{x:w[1]},{x:w[2],duration:4.5,ease:"none"},0)
+})
+const rf=["#s3-rf1","#s3-rf2","#s3-rf3","#s3-rf4","#s3-rf5"]
+rf.forEach(function(r,i){
+tl.fromTo(r,{opacity:0,scaleX:.3,svgOrigin:"300 "+(352+i*18)},{opacity:.85,scaleX:1,svgOrigin:"300 "+(352+i*18),duration:.7,ease:"sine.inOut",yoyo:true,repeat:4},1.0+i*.22)
+})
+tl.fromTo("#s3-edge",{clipPath:"inset(50% 0% 50% 0%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:.55,ease:"power3.inOut"},3.9)
+tl.fromTo("#s3-out",{clipPath:"inset(50% 0% 50% 0%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:.55,ease:"power3.inOut"},3.95)
+window.__timelines=window.__timelines||{}
+window.__timelines["scene3"]=tl
+</script>
+</template>

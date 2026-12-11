@@ -1,0 +1,161 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"line1Lead","type":"string","label":"Scene 1 Lead","default":"Every little choice you make "},
+    {"id":"line1Accent","type":"string","label":"Scene 1 Accent","default":"matters."},
+    {"id":"line2Lead","type":"string","label":"Scene 2 Lead","default":"Choose habits that "},
+    {"id":"line2Accent","type":"string","label":"Scene 2 Accent","default":"nourish your body."},
+    {"id":"line3Lead","type":"string","label":"Scene 3 Lead","default":"Choose thoughts that bring you "},
+    {"id":"line3Accent","type":"string","label":"Scene 3 Accent","default":"peace."},
+    {"id":"line4Lead","type":"string","label":"Scene 4 Lead","default":"Choose moments that make you "},
+    {"id":"line4Accent","type":"string","label":"Scene 4 Accent","default":"feel alive."},
+    {"id":"line5Lead","type":"string","label":"Scene 5 Lead","default":"Your well-being is your "},
+    {"id":"line5Accent","type":"string","label":"Scene 5 Accent","default":"greatest investment."},
+    {"id":"outroFollow","type":"string","label":"Outro Follow","default":"Follow Cosmilume Wellness"},
+    {"id":"outroWebsite","type":"string","label":"Outro Website","default":"www.cosmilumewellness.com"},
+    {"id":"cream","type":"color","label":"Light Ground","default":"#FAF6EE"},
+    {"id":"deep","type":"color","label":"Deep Ground","default":"#1E241E"},
+    {"id":"gold","type":"color","label":"Brand Gold","default":"#D6A84F"},
+    {"id":"sage","type":"color","label":"Botanical Sage","default":"#5E6E58"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--cream, #faf6ee);
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--cream, #faf6ee);
+      }
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-ca28"
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="26"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div data-hf-id="hf-6bsd"
+        id="scene1"
+        class="clip"
+        data-composition-id="scene1"
+        data-composition-src="compositions/scene1.html"
+        data-start="0"
+        data-duration="4.5"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 1"
+      ></div>
+
+      <div data-hf-id="hf-iibo"
+        id="scene2"
+        class="clip"
+        data-composition-id="scene2"
+        data-composition-src="compositions/scene2.html"
+        data-start="4.5"
+        data-duration="4.5"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 2"
+      ></div>
+
+      <div data-hf-id="hf-bshe"
+        id="scene3"
+        class="clip"
+        data-composition-id="scene3"
+        data-composition-src="compositions/scene3.html"
+        data-start="9"
+        data-duration="4.5"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 3"
+      ></div>
+
+      <div data-hf-id="hf-h87g"
+        id="scene4"
+        class="clip"
+        data-composition-id="scene4"
+        data-composition-src="compositions/scene4.html"
+        data-start="13.5"
+        data-duration="4.5"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 4"
+      ></div>
+
+      <div data-hf-id="hf-rix5"
+        id="scene5"
+        class="clip"
+        data-composition-id="scene5"
+        data-composition-src="compositions/scene5.html"
+        data-start="18"
+        data-duration="4.4"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 5"
+      ></div>
+
+      <div data-hf-id="hf-y334"
+        id="outro"
+        class="clip"
+        data-composition-id="outro"
+        data-composition-src="compositions/outro.html"
+        data-start="22.4"
+        data-duration="3.6"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 6"
+      ></div>
+
+      <audio data-hf-id="hf-4uh5"
+        id="bgm"
+        class="clip"
+        src="assets/bgm-wellness-acoustic.mp3"
+        data-start="0"
+        data-duration="26"
+        data-track-index="1"
+        data-volume="1"
+        data-fade-in="0.8"
+        data-fade-out="2.0"
+      ></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
