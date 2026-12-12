@@ -1,0 +1,245 @@
+<template>
+  <link rel="stylesheet" href="assets/shared.css" />
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+      background: #172118;
+      color: #faf6ee;
+    }
+    .hf-bgwash {
+      background: linear-gradient(180deg, #1d2a1e 0%, #151e16 54%, #1a1510 100%);
+    }
+    .hf-glow-a {
+      width: 1140px;
+      height: 1140px;
+      left: -30px;
+      top: 40px;
+      background: radial-gradient(circle, rgba(214, 168, 79, 0.25) 0%, rgba(214, 168, 79, 0) 64%);
+    }
+    .hf-glow-b {
+      width: 920px;
+      height: 920px;
+      left: 340px;
+      top: 1140px;
+      background: radial-gradient(circle, rgba(94, 128, 92, 0.22) 0%, rgba(94, 128, 92, 0) 68%);
+    }
+    .hf-rays {
+      background: repeating-conic-gradient(
+        from 0deg,
+        rgba(230, 190, 106, 0.09) 0deg 4deg,
+        rgba(230, 190, 106, 0) 4deg 18deg
+      );
+    }
+    .hf-kicker {
+      color: #c9d4c2;
+    }
+    .hf-product-card {
+      border: 2px solid rgba(230, 190, 106, 0.55);
+      background: #232c22;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.42);
+    }
+    #om-img {
+      object-position: 54% 49%;
+      transform-origin: 54% 49%;
+    }
+    .hf-product-name {
+      color: #faf6ee;
+    }
+    .hf-tagline {
+      color: #e6be6a;
+    }
+    .hf-rule i,
+    .hf-rule b {
+      background: #e6be6a;
+    }
+    .hf-desc {
+      color: #d6ddd1;
+    }
+    .hf-edge {
+      background: #e6be6a;
+      clip-path: polygon(0% 100%, 0% 100%, 0% 100%);
+    }
+    .hf-out {
+      background: #faf3de;
+      clip-path: polygon(0% 100%, 0% 100%, 0% 100%);
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene03b" data-width="1080" data-height="1920">
+    <div class="hf-bgwash" data-layout-ignore="true"></div>
+    <div class="hf-paper" data-layout-ignore="true"></div>
+    <div class="hf-glow hf-glow-a" data-layout-ignore="true"></div>
+    <div class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
+    <div class="hf-rays" data-layout-ignore="true"></div>
+
+    <!-- Forest organic shapes & botanical stroke leaves -->
+    <svg class="hf-svg-layer" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <!-- Dark green & earthy brown organic shapes -->
+      <path
+        id="om-blob-l"
+        d="M-60 440 C120 400, 230 520, 190 700 C155 860, 20 890, -60 980 Z"
+        fill="rgba(46, 70, 48, 0.55)"
+      />
+      <path
+        id="om-blob-r"
+        d="M1140 520 C950 530, 860 660, 910 820 C955 960, 1080 980, 1140 1080 Z"
+        fill="rgba(82, 58, 40, 0.45)"
+      />
+
+      <!-- Self-drawing oak moss botanical stems & leaves -->
+      <path
+        id="om-stem-l"
+        d="M40 1480 C120 1320, 165 1140, 185 950"
+        stroke="#8CA884"
+        stroke-width="3"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path
+        id="om-leaf-l1"
+        d="M110 1340 C65 1295, 70 1235, 112 1215 C140 1255, 136 1305, 110 1340 Z"
+        stroke="#E6BE6A"
+        stroke-width="2"
+        fill="rgba(140, 168, 132, 0.16)"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path
+        id="om-leaf-l2"
+        d="M158 1140 C196 1098, 240 1105, 255 1144 C218 1172, 182 1170, 158 1140 Z"
+        stroke="#8CA884"
+        stroke-width="2"
+        fill="rgba(230, 190, 106, 0.12)"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+
+      <path
+        id="om-stem-r"
+        d="M1040 1480 C960 1320, 915 1140, 895 950"
+        stroke="#E6BE6A"
+        stroke-width="3"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path
+        id="om-leaf-r1"
+        d="M970 1340 C1015 1295, 1010 1235, 968 1215 C940 1255, 944 1305, 970 1340 Z"
+        stroke="#8CA884"
+        stroke-width="2"
+        fill="rgba(140, 168, 132, 0.16)"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path
+        id="om-leaf-r2"
+        d="M922 1140 C884 1098, 840 1105, 825 1144 C862 1172, 898 1170, 922 1140 Z"
+        stroke="#E6BE6A"
+        stroke-width="2"
+        fill="rgba(230, 190, 106, 0.12)"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+
+      <!-- Upper amber botanical arcs -->
+      <path
+        id="om-top-arc"
+        d="M180 215 Q540 145 900 215"
+        stroke="rgba(230, 190, 106, 0.45)"
+        stroke-width="2"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+    </svg>
+
+    <!-- Floating forest-amber depth particles -->
+    <div class="hf-pts" data-layout-ignore="true">
+      <span class="pt" style="left:180px;top:480px;width:11px;height:11px;background:#e6be6a"></span>
+      <span class="pt" style="left:870px;top:470px;width:10px;height:10px;background:#8ca884"></span>
+      <span class="pt" style="left:210px;top:860px;width:12px;height:12px;background:#8ca884"></span>
+      <span class="pt" style="left:850px;top:840px;width:11px;height:11px;background:#e6be6a"></span>
+      <span class="pt" style="left:330px;top:1290px;width:9px;height:9px;background:#e6be6a"></span>
+      <span class="pt" style="left:740px;top:1310px;width:11px;height:11px;background:#8ca884"></span>
+    </div>
+
+    <!-- Safe-zone product showcase -->
+    <div class="hf-stage">
+      <p id="om-kicker" class="hf-kicker clip" data-start="0.05" data-duration="3.75" data-track-index="0">
+        CANDLE RITUALS · 03
+      </p>
+
+      <div id="om-card" class="hf-product-card clip" data-start="0.08" data-duration="3.72" data-track-index="1" data-layout-allow-overflow>
+        <img
+          id="om-img"
+          class="hf-product-img"
+          src="assets/products/oak-moss-drift.webp"
+          alt="Cosmilume Oak Moss Drift Soy Candle"
+        />
+        <div class="hf-light-sweep" data-layout-ignore="true"></div>
+      </div>
+
+      <div id="om-copy" class="hf-copy clip" data-start="0.3" data-duration="3.5" data-track-index="2">
+        <h2 class="hf-product-name" data-var-text="oakName">OAK MOSS DRIFT</h2>
+        <p class="hf-tagline" data-var-text="oakTag">NATURE. DEPTH. WARMTH.</p>
+        <div class="hf-rule" data-layout-ignore="true">
+          <i class="rl"></i><b></b><i class="rr"></i>
+        </div>
+        <p class="hf-desc" data-var-text="oakDesc">Oceanic freshness meets earthy sophistication.</p>
+      </div>
+    </div>
+
+    <div class="hf-edge" data-layout-ignore="true"></div>
+    <div class="hf-out" data-layout-ignore="true"></div>
+  </div>
+
+  <script src="assets/motion.js"></script>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const M = window.CosmilumeMotion;
+
+    M.ambient(tl, 3.8);
+
+    // Forest shapes slide in
+    tl.fromTo("#om-blob-l", { x: -120, opacity: 0 }, { x: 0, opacity: 1, duration: 1.0, ease: "power3.out" }, 0);
+    tl.fromTo("#om-blob-r", { x: 120, opacity: 0 }, { x: 0, opacity: 1, duration: 1.0, ease: "power3.out" }, 0.08);
+
+    // Draw botanical stems & leaves
+    M.drawStrokes(tl, [
+      ["#om-top-arc", 0.1, 0.9],
+      ["#om-stem-l", 0.08, 1.0],
+      ["#om-stem-r", 0.1, 1.0],
+      ["#om-leaf-l1", 0.45, 0.8],
+      ["#om-leaf-l2", 0.65, 0.8],
+      ["#om-leaf-r1", 0.48, 0.8],
+      ["#om-leaf-r2", 0.68, 0.8],
+    ]);
+
+    // Crop cleanly to the jar & brass lid (scale 2.02 -> 2.16) + golden light sweep
+    M.revealProductCard(tl, 0.08, 3.7, true, [2.02, 2.16]);
+    M.revealProductCopy(tl, 0.3);
+
+    // Transition: diagonal golden botanical sweep into Botanique Éclat
+    M.rimTransition(
+      tl,
+      "polygon(0% 100%, 0% 100%, 0% 100%)",
+      "polygon(0% 100%, 0% -130%, 230% 100%)",
+      3.25,
+      0.5
+    );
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene03b"] = tl;
+  </script>
+</template>

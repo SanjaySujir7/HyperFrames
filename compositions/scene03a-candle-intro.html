@@ -1,0 +1,219 @@
+<template>
+  <link rel="stylesheet" href="assets/shared.css" />
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+      background: #f7f0e4;
+      color: #261c14;
+    }
+    .hf-bgwash {
+      background: linear-gradient(180deg, #fcf8f1 0%, #f5ecdc 54%, #eadbc4 100%);
+    }
+    .hf-glow-a {
+      width: 1120px;
+      height: 1120px;
+      left: -20px;
+      top: 40px;
+      background: radial-gradient(circle, rgba(230, 190, 106, 0.36) 0%, rgba(230, 190, 106, 0) 66%);
+    }
+    .hf-glow-b {
+      width: 900px;
+      height: 900px;
+      left: 320px;
+      top: 1150px;
+      background: radial-gradient(circle, rgba(138, 104, 74, 0.14) 0%, rgba(138, 104, 74, 0) 68%);
+    }
+    .hf-rays {
+      background: repeating-conic-gradient(
+        from 0deg,
+        rgba(200, 151, 56, 0.11) 0deg 5deg,
+        rgba(200, 151, 56, 0) 5deg 18deg
+      );
+    }
+    #sc-visual {
+      width: 420px;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #sc-svg {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+    #sc-copy {
+      width: 720px;
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    #sc-kicker {
+      font-family: "Poppins", sans-serif;
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #6b523d;
+      margin-bottom: 18px;
+    }
+    #sc-title {
+      font-family: "Playfair Display", serif;
+      font-size: 76px;
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: #261c14;
+    }
+    #sc-title span {
+      display: block;
+    }
+    #sc-accent {
+      font-style: italic;
+      color: #825b14;
+      margin-top: 4px;
+    }
+    #sc-rule i,
+    #sc-rule b {
+      background: #c89738;
+    }
+    #sc-sub {
+      font-family: "Poppins", sans-serif;
+      font-size: 29px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #544132;
+    }
+    .hf-edge {
+      background: #d6a84f;
+      clip-path: circle(0% at 540px 490px);
+    }
+    .hf-out {
+      background: #f5efe4;
+      clip-path: circle(0% at 540px 490px);
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene03a" data-width="1080" data-height="1920">
+    <div class="hf-bgwash" data-layout-ignore="true"></div>
+    <div class="hf-paper" data-layout-ignore="true"></div>
+    <div class="hf-glow hf-glow-a" data-layout-ignore="true"></div>
+    <div class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
+    <div class="hf-rays" data-layout-ignore="true"></div>
+
+    <div class="hf-pts" data-layout-ignore="true">
+      <span class="pt" style="left:210px;top:450px;width:11px;height:11px;background:#d6a84f"></span>
+      <span class="pt" style="left:850px;top:430px;width:10px;height:10px;background:#8a684a"></span>
+      <span class="pt" style="left:190px;top:860px;width:12px;height:12px;background:#e6be6a"></span>
+      <span class="pt" style="left:870px;top:820px;width:10px;height:10px;background:#d6a84f"></span>
+      <span class="pt" style="left:340px;top:1220px;width:9px;height:9px;background:#8a684a"></span>
+      <span class="pt" style="left:740px;top:1250px;width:11px;height:11px;background:#e6be6a"></span>
+    </div>
+
+    <div class="hf-stage">
+      <div id="sc-visual" class="clip" data-start="0" data-duration="2.4" data-track-index="0" data-layout-allow-overflow>
+        <svg id="sc-svg" viewBox="0 0 420 400" fill="none" aria-hidden="true">
+          <!-- Expanding circular aura lines -->
+          <circle id="sc-ring-1" cx="210" cy="140" r="56" stroke="#C89738" stroke-width="2" opacity="0" />
+          <circle id="sc-ring-2" cx="210" cy="140" r="56" stroke="rgba(200,151,56,0.65)" stroke-width="1.8" opacity="0" />
+          <circle id="sc-ring-3" cx="210" cy="140" r="56" stroke="rgba(138,104,74,0.45)" stroke-width="1.5" opacity="0" />
+
+          <!-- Minimal luxury candle vessel -->
+          <path
+            id="sc-vessel"
+            d="M148 210 L272 210 L262 344 C261 356, 252 364, 240 364 L180 364 C168 364, 159 356, 158 344 Z"
+            fill="rgba(255, 250, 240, 0.72)"
+            stroke="#8A684A"
+            stroke-width="3"
+            stroke-linejoin="round"
+            pathLength="1"
+            stroke-dasharray="1 1.2"
+            stroke-dashoffset="1.1"
+          />
+          <ellipse cx="210" cy="210" rx="62" ry="12" fill="rgba(230, 190, 106, 0.25)" stroke="#8A684A" stroke-width="2.5" />
+          <!-- Wick -->
+          <line id="sc-wick" x1="210" y1="210" x2="210" y2="186" stroke="#261C14" stroke-width="3" stroke-linecap="round" />
+
+          <!-- Warm flickering flame -->
+          <circle id="sc-flame-halo" cx="210" cy="144" r="46" fill="rgba(230, 190, 106, 0.34)" />
+          <path
+            id="sc-flame-outer"
+            d="M210 74 C236 112, 244 146, 232 170 C224 184, 216 188, 210 188 C204 188, 196 184, 188 170 C176 146, 184 112, 210 74 Z"
+            fill="#E6BE6A"
+            stroke="#C89738"
+            stroke-width="2"
+          />
+          <path
+            id="sc-flame-inner"
+            d="M210 112 C224 134, 226 158, 218 172 C215 178, 212 180, 210 180 C208 180, 205 178, 202 172 C194 158, 196 134, 210 112 Z"
+            fill="#FFF8E2"
+          />
+        </svg>
+      </div>
+
+      <div id="sc-copy" class="clip" data-start="0.05" data-duration="2.35" data-track-index="1">
+        <p id="sc-kicker" data-var-text="candleIntroKicker">THE CANDLE COLLECTION</p>
+        <h2 id="sc-title">
+          <span id="sc-line1" data-var-text="candleIntroLine1">CANDLES FOR</span>
+          <span id="sc-accent" data-var-text="candleIntroLine2">MINDFUL WELLNESS.</span>
+        </h2>
+        <div id="sc-rule" class="hf-rule" data-layout-ignore="true">
+          <i class="rl"></i><b></b><i class="rr"></i>
+        </div>
+        <p id="sc-sub" data-var-text="candleIntroSub">LIGHT UP YOUR MOMENTS.</p>
+      </div>
+    </div>
+
+    <div class="hf-edge" data-layout-ignore="true"></div>
+    <div class="hf-out" data-layout-ignore="true"></div>
+  </div>
+
+  <script src="assets/motion.js"></script>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const M = window.CosmilumeMotion;
+
+    M.ambient(tl, 2.4);
+
+    // Draw vessel & ignite flame
+    M.drawStrokes(tl, [["#sc-vessel", 0, 0.7]]);
+    tl.fromTo(
+      "#sc-flame-outer",
+      { scaleY: 0.2, scaleX: 0.5, opacity: 0, svgOrigin: "210 188" },
+      { scaleY: 1, scaleX: 1, opacity: 1, svgOrigin: "210 188", duration: 0.5, ease: "back.out(1.6)" },
+      0.12
+    );
+    tl.fromTo(
+      "#sc-flame-inner",
+      { scaleY: 0.2, opacity: 0, svgOrigin: "210 180" },
+      { scaleY: 1, opacity: 1, svgOrigin: "210 180", duration: 0.45, ease: "power3.out" },
+      0.18
+    );
+    tl.to("#sc-flame-outer", { rotation: 3.5, scaleY: 1.07, svgOrigin: "210 188", duration: 0.55, ease: "sine.inOut", yoyo: true, repeat: 2 }, 0.65);
+    tl.fromTo("#sc-flame-halo", { scale: 0.5, opacity: 0.2, svgOrigin: "210 144" }, { scale: 1.28, opacity: 0.95, svgOrigin: "210 144", duration: 1.4, ease: "sine.inOut" }, 0.2);
+
+    // Expanding circular aura lines from flame
+    tl.fromTo("#sc-ring-1", { scale: 0.8, opacity: 0.85, svgOrigin: "210 140" }, { scale: 3.3, opacity: 0, svgOrigin: "210 140", duration: 1.4, ease: "power2.out" }, 0.22);
+    tl.fromTo("#sc-ring-2", { scale: 0.8, opacity: 0.75, svgOrigin: "210 140" }, { scale: 3.3, opacity: 0, svgOrigin: "210 140", duration: 1.4, ease: "power2.out" }, 0.58);
+    tl.fromTo("#sc-ring-3", { scale: 0.8, opacity: 0.65, svgOrigin: "210 140" }, { scale: 3.3, opacity: 0, svgOrigin: "210 140", duration: 1.3, ease: "power2.out" }, 0.92);
+
+    // Kinetic typography
+    tl.fromTo("#sc-kicker", { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.38, ease: "power3.out" }, 0.06);
+    tl.fromTo("#sc-line1", { y: 30, opacity: 0, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 0.14);
+    tl.fromTo("#sc-accent", { y: 30, opacity: 0, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 0.26);
+    tl.fromTo("#sc-rule i", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power3.out" }, 0.42);
+    tl.fromTo("#sc-rule b", { scale: 0 }, { scale: 1, duration: 0.35, ease: "back.out(2.5)" }, 0.48);
+    tl.fromTo("#sc-sub", { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 0.5);
+
+    // Transition out into Santal Lune
+    M.rimTransition(tl, "circle(0% at 540px 490px)", "circle(145% at 540px 490px)", 1.9, 0.45);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene03a"] = tl;
+  </script>
+</template>

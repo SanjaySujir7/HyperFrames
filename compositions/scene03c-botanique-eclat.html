@@ -1,0 +1,220 @@
+<template>
+  <link rel="stylesheet" href="assets/shared.css" />
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+      background: #faf3de;
+      color: #242318;
+    }
+    .hf-bgwash {
+      background: linear-gradient(180deg, #fdf9ec 0%, #f7edd0 54%, #ecdcaf 100%);
+    }
+    .hf-glow-a {
+      width: 1140px;
+      height: 1140px;
+      left: -30px;
+      top: 40px;
+      background: radial-gradient(circle, rgba(235, 188, 72, 0.38) 0%, rgba(235, 188, 72, 0) 64%);
+    }
+    .hf-glow-b {
+      width: 900px;
+      height: 900px;
+      left: -260px;
+      top: 1160px;
+      background: radial-gradient(circle, rgba(94, 122, 82, 0.2) 0%, rgba(94, 122, 82, 0) 68%);
+    }
+    .hf-rays {
+      background: repeating-conic-gradient(
+        from 0deg,
+        rgba(214, 168, 79, 0.14) 0deg 5deg,
+        rgba(214, 168, 79, 0) 5deg 16deg
+      );
+    }
+    .hf-kicker {
+      color: #465940;
+    }
+    .hf-product-card {
+      border: 2px solid rgba(200, 151, 56, 0.62);
+      background: #f2e4bd;
+      box-shadow:
+        0 28px 68px rgba(70, 56, 20, 0.16),
+        0 0 56px rgba(235, 188, 72, 0.25);
+    }
+    #be-img {
+      object-position: 50% 54%;
+      transform-origin: 50% 54%;
+    }
+    .hf-product-name {
+      color: #242114;
+    }
+    .hf-tagline {
+      color: #465940;
+    }
+    .hf-rule i,
+    .hf-rule b {
+      background: #c89738;
+    }
+    .hf-desc {
+      color: #4f462d;
+    }
+    .hf-edge {
+      background: #e6be6a;
+      clip-path: circle(0% at 540px 520px);
+    }
+    .hf-out {
+      background: #faf5ea;
+      clip-path: circle(0% at 540px 520px);
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene03c" data-width="1080" data-height="1920">
+    <div class="hf-bgwash" data-layout-ignore="true"></div>
+    <div class="hf-paper" data-layout-ignore="true"></div>
+    <div class="hf-glow hf-glow-a" data-layout-ignore="true"></div>
+    <div class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
+    <div class="hf-rays" data-layout-ignore="true"></div>
+
+    <!-- Lemongrass blades, rotating ginger curves & circular botanical orbit -->
+    <svg class="hf-svg-layer" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <!-- Circular botanical motion ring behind the product card -->
+      <g id="be-orbit">
+        <circle cx="540" cy="540" r="365" stroke="rgba(94, 122, 82, 0.3)" stroke-width="2" stroke-dasharray="16 14" />
+        <circle cx="540" cy="175" r="9" fill="#C89738" />
+        <circle cx="905" cy="540" r="8" fill="#5E7A52" />
+        <circle cx="540" cy="905" r="9" fill="#C89738" />
+        <circle cx="175" cy="540" r="8" fill="#5E7A52" />
+      </g>
+
+      <!-- Ginger-inspired organic rotating shapes -->
+      <path
+        id="be-ginger-l"
+        d="M92 310 C130 270, 185 280, 195 322 C205 362, 165 390, 120 380 C82 372, 65 340, 92 310 Z"
+        fill="rgba(214, 168, 79, 0.24)"
+        stroke="#C89738"
+        stroke-width="2"
+      />
+      <path
+        id="be-ginger-r"
+        d="M930 250 C968 224, 1015 245, 1010 290 C1006 332, 956 355, 920 330 C890 310, 898 272, 930 250 Z"
+        fill="rgba(214, 168, 79, 0.24)"
+        stroke="#C89738"
+        stroke-width="2"
+      />
+
+      <!-- Self-drawing lemongrass blades rising from the bottom -->
+      <path
+        id="be-grass-l1"
+        d="M64 1790 C78 1540, 118 1340, 168 1120"
+        stroke="#5E7A52"
+        stroke-width="4"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path
+        id="be-grass-l2"
+        d="M112 1790 C128 1580, 160 1420, 212 1250"
+        stroke="#86A476"
+        stroke-width="3"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path
+        id="be-grass-r1"
+        d="M1016 1790 C1002 1540, 962 1340, 912 1120"
+        stroke="#5E7A52"
+        stroke-width="4"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path
+        id="be-grass-r2"
+        d="M968 1790 C952 1580, 920 1420, 868 1250"
+        stroke="#86A476"
+        stroke-width="3"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+    </svg>
+
+    <!-- Warm sunlight particles -->
+    <div class="hf-pts" data-layout-ignore="true">
+      <span class="pt" style="left:175px;top:490px;width:12px;height:12px;background:#e6be6a"></span>
+      <span class="pt" style="left:870px;top:460px;width:10px;height:10px;background:#5e7a52"></span>
+      <span class="pt" style="left:215px;top:880px;width:11px;height:11px;background:#5e7a52"></span>
+      <span class="pt" style="left:855px;top:850px;width:12px;height:12px;background:#e6be6a"></span>
+      <span class="pt" style="left:320px;top:1310px;width:9px;height:9px;background:#e6be6a"></span>
+      <span class="pt" style="left:750px;top:1290px;width:10px;height:10px;background:#5e7a52"></span>
+    </div>
+
+    <!-- Safe-zone product showcase -->
+    <div class="hf-stage">
+      <p id="be-kicker" class="hf-kicker clip" data-start="0.05" data-duration="3.95" data-track-index="0">
+        CANDLE RITUALS · 04
+      </p>
+
+      <div id="be-card" class="hf-product-card clip" data-start="0.08" data-duration="3.92" data-track-index="1" data-layout-allow-overflow>
+        <img
+          id="be-img"
+          class="hf-product-img"
+          src="assets/products/bontaik-enqule.webp"
+          alt="Cosmilume Botanique Éclat Soy Candle"
+        />
+        <div class="hf-light-sweep" data-layout-ignore="true"></div>
+      </div>
+
+      <div id="be-copy" class="hf-copy clip" data-start="0.3" data-duration="3.7" data-track-index="2">
+        <h2 class="hf-product-name" data-var-text="botaniqueName">BOTANIQUE ÉCLAT</h2>
+        <p class="hf-tagline" data-var-text="botaniqueTag">FRESHNESS MEETS WARMTH.</p>
+        <div class="hf-rule" data-layout-ignore="true">
+          <i class="rl"></i><b></b><i class="rr"></i>
+        </div>
+        <p class="hf-desc" data-var-text="botaniqueDesc">The vibrant harmony of lemongrass and ginger.</p>
+      </div>
+    </div>
+
+    <div class="hf-edge" data-layout-ignore="true"></div>
+    <div class="hf-out" data-layout-ignore="true"></div>
+  </div>
+
+  <script src="assets/motion.js"></script>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const M = window.CosmilumeMotion;
+
+    M.ambient(tl, 4.0);
+
+    // Circular botanical motion & rotating ginger shapes
+    tl.fromTo("#be-orbit", { rotation: -20, opacity: 0, svgOrigin: "540 540" }, { rotation: 36, opacity: 1, svgOrigin: "540 540", duration: 4.0, ease: "none" }, 0);
+    tl.fromTo("#be-ginger-l", { rotation: -15, scale: 0.7, opacity: 0, svgOrigin: "140 330" }, { rotation: 20, scale: 1.05, opacity: 1, svgOrigin: "140 330", duration: 3.6, ease: "sine.inOut" }, 0.05);
+    tl.fromTo("#be-ginger-r", { rotation: 15, scale: 0.7, opacity: 0, svgOrigin: "955 290" }, { rotation: -22, scale: 1.05, opacity: 1, svgOrigin: "955 290", duration: 3.6, ease: "sine.inOut" }, 0.08);
+
+    // Lemongrass blades draw upward
+    M.drawStrokes(tl, [
+      ["#be-grass-l1", 0.05, 1.05],
+      ["#be-grass-l2", 0.2, 1.0],
+      ["#be-grass-r1", 0.08, 1.05],
+      ["#be-grass-r2", 0.22, 1.0],
+    ]);
+
+    // Product enters smoothly from the side (x: 68 -> 0) and settles in center
+    M.revealProductCard(tl, 0.08, 3.9, true, [1.05, 1.15], 68);
+    M.revealProductCopy(tl, 0.3);
+
+    // Transition: soft beige circle gradient expanding into Santal Lune
+    M.rimTransition(tl, "circle(0% at 540px 520px)", "circle(150% at 540px 520px)", 3.45, 0.5);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene03c"] = tl;
+  </script>
+</template>

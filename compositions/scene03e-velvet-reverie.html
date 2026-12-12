@@ -1,0 +1,249 @@
+<template>
+  <link rel="stylesheet" href="assets/shared.css" />
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+      background: #f3edf8;
+      color: #271f30;
+    }
+    .hf-bgwash {
+      background: linear-gradient(180deg, #f8f5fc 0%, #f1eaf8 54%, #e5daf2 100%);
+    }
+    .hf-glow-a {
+      width: 1120px;
+      height: 1120px;
+      left: -20px;
+      top: 40px;
+      background: radial-gradient(circle, rgba(168, 134, 198, 0.32) 0%, rgba(168, 134, 198, 0) 66%);
+    }
+    .hf-glow-b {
+      width: 900px;
+      height: 900px;
+      left: -260px;
+      top: 1160px;
+      background: radial-gradient(circle, rgba(214, 168, 79, 0.2) 0%, rgba(214, 168, 79, 0) 68%);
+    }
+    .hf-rays {
+      background: repeating-conic-gradient(
+        from 0deg,
+        rgba(147, 114, 178, 0.1) 0deg 5deg,
+        rgba(147, 114, 178, 0) 5deg 18deg
+      );
+    }
+    .hf-kicker {
+      color: #5b4470;
+    }
+    .hf-product-card {
+      border: 2px solid rgba(139, 107, 168, 0.52);
+      background: #e9dff4;
+      box-shadow:
+        0 28px 68px rgba(48, 33, 66, 0.18),
+        0 0 60px rgba(214, 168, 79, 0.22);
+    }
+    .hf-product-name {
+      color: #241b2e;
+    }
+    .hf-tagline {
+      color: #63457d;
+    }
+    .hf-rule i,
+    .hf-rule b {
+      background: #8b6ba8;
+    }
+    .hf-desc {
+      color: #4b3d59;
+    }
+    .hf-edge {
+      background: #8ca884;
+      clip-path: circle(0% at 540px 580px);
+    }
+    .hf-out {
+      background: #172118;
+      clip-path: circle(0% at 540px 580px);
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene03e" data-width="1080" data-height="1920">
+    <div class="hf-bgwash" data-layout-ignore="true"></div>
+    <div class="hf-paper" data-layout-ignore="true"></div>
+    <div class="hf-glow hf-glow-a" data-layout-ignore="true"></div>
+    <div class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
+    <div class="hf-rays" data-layout-ignore="true"></div>
+
+    <!-- Growing lavender stems, blooming chamomile flowers & floating petals -->
+    <svg class="hf-svg-layer" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <!-- Left lavender stems -->
+      <path
+        id="vr-stem-l1"
+        d="M92 1780 C105 1540, 124 1340, 146 1120"
+        stroke="#6B547E"
+        stroke-width="3.5"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path
+        id="vr-stem-l2"
+        d="M150 1790 C168 1600, 182 1450, 206 1260"
+        stroke="#7D6892"
+        stroke-width="3"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <g id="vr-lav-l">
+        <ellipse cx="146" cy="1120" rx="10" ry="16" transform="rotate(-12 146 1120)" fill="#8B6BA8" />
+        <ellipse cx="132" cy="1152" rx="10" ry="15" transform="rotate(-24 132 1152)" fill="#9E7EB9" />
+        <ellipse cx="154" cy="1162" rx="10" ry="15" transform="rotate(18 154 1162)" fill="#7B5C96" />
+        <ellipse cx="128" cy="1192" rx="10" ry="15" transform="rotate(-20 128 1192)" fill="#8B6BA8" />
+        <ellipse cx="150" cy="1202" rx="10" ry="15" transform="rotate(20 150 1202)" fill="#A98BC4" />
+        <ellipse cx="206" cy="1260" rx="9" ry="14" transform="rotate(8 206 1260)" fill="#9E7EB9" />
+        <ellipse cx="192" cy="1290" rx="9" ry="14" transform="rotate(-18 192 1290)" fill="#8B6BA8" />
+        <ellipse cx="212" cy="1300" rx="9" ry="14" transform="rotate(22 212 1300)" fill="#7B5C96" />
+      </g>
+
+      <!-- Right lavender stems -->
+      <path
+        id="vr-stem-r1"
+        d="M988 1780 C975 1540, 956 1340, 934 1120"
+        stroke="#6B547E"
+        stroke-width="3.5"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path
+        id="vr-stem-r2"
+        d="M930 1790 C912 1600, 898 1450, 874 1260"
+        stroke="#7D6892"
+        stroke-width="3"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <g id="vr-lav-r">
+        <ellipse cx="934" cy="1120" rx="10" ry="16" transform="rotate(12 934 1120)" fill="#8B6BA8" />
+        <ellipse cx="948" cy="1152" rx="10" ry="15" transform="rotate(24 948 1152)" fill="#9E7EB9" />
+        <ellipse cx="926" cy="1162" rx="10" ry="15" transform="rotate(-18 926 1162)" fill="#7B5C96" />
+        <ellipse cx="952" cy="1192" rx="10" ry="15" transform="rotate(20 952 1192)" fill="#8B6BA8" />
+        <ellipse cx="930" cy="1202" rx="10" ry="15" transform="rotate(-20 930 1202)" fill="#A98BC4" />
+        <ellipse cx="874" cy="1260" rx="9" ry="14" transform="rotate(-8 874 1260)" fill="#9E7EB9" />
+        <ellipse cx="888" cy="1290" rx="9" ry="14" transform="rotate(18 888 1290)" fill="#8B6BA8" />
+        <ellipse cx="868" cy="1300" rx="9" ry="14" transform="rotate(-22 868 1300)" fill="#7B5C96" />
+      </g>
+
+      <!-- Two Blooming Chamomile Flowers (top-left & top-right decorative) -->
+      <g id="vr-cham-1" transform="translate(155, 220)">
+        <ellipse cx="0" cy="-34" rx="10" ry="24" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-34" rx="10" ry="24" transform="rotate(45)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-34" rx="10" ry="24" transform="rotate(90)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-34" rx="10" ry="24" transform="rotate(135)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-34" rx="10" ry="24" transform="rotate(180)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-34" rx="10" ry="24" transform="rotate(225)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-34" rx="10" ry="24" transform="rotate(270)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-34" rx="10" ry="24" transform="rotate(315)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <circle cx="0" cy="0" r="16" fill="#E6BE6A" stroke="#C89738" stroke-width="1.5" />
+      </g>
+
+      <g id="vr-cham-2" transform="translate(915, 255)">
+        <ellipse cx="0" cy="-28" rx="8" ry="20" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(45)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(90)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(135)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(180)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(225)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(270)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <ellipse cx="0" cy="-28" rx="8" ry="20" transform="rotate(315)" fill="#FFFFFF" stroke="#E2D8EC" stroke-width="1.5" />
+        <circle cx="0" cy="0" r="13" fill="#E6BE6A" stroke="#C89738" stroke-width="1.5" />
+      </g>
+
+      <!-- Floating lavender petals -->
+      <ellipse id="vr-pet1" cx="290" cy="360" rx="11" ry="6" transform="rotate(28 290 360)" fill="#A98BC4" opacity="0" />
+      <ellipse id="vr-pet2" cx="790" cy="340" rx="10" ry="6" transform="rotate(-32 790 340)" fill="#8B6BA8" opacity="0" />
+      <ellipse id="vr-pet3" cx="140" cy="820" rx="11" ry="6" transform="rotate(18 140 820)" fill="#9E7EB9" opacity="0" />
+      <ellipse id="vr-pet4" cx="930" cy="860" rx="10" ry="6" transform="rotate(-24 930 860)" fill="#A98BC4" opacity="0" />
+    </svg>
+
+    <!-- Soft dreamy glowing particles -->
+    <div class="hf-pts" data-layout-ignore="true">
+      <span class="pt" style="left:190px;top:490px;width:12px;height:12px;background:#e6be6a"></span>
+      <span class="pt" style="left:870px;top:510px;width:11px;height:11px;background:#a98bc4"></span>
+      <span class="pt" style="left:250px;top:920px;width:10px;height:10px;background:#8b6ba8"></span>
+      <span class="pt" style="left:840px;top:900px;width:13px;height:13px;background:#e6be6a"></span>
+      <span class="pt" style="left:360px;top:1380px;width:11px;height:11px;background:#a98bc4"></span>
+      <span class="pt" style="left:720px;top:1360px;width:10px;height:10px;background:#e6be6a"></span>
+    </div>
+
+    <!-- Safe-zone showcase -->
+    <div class="hf-stage">
+      <p id="vr-kicker" class="hf-kicker clip" data-start="0.05" data-duration="3.85" data-track-index="0">
+        CANDLE RITUALS · 06
+      </p>
+
+      <div id="vr-card" class="hf-product-card clip" data-start="0.08" data-duration="3.82" data-track-index="1" data-layout-allow-overflow>
+        <img
+          class="hf-product-img"
+          src="assets/products/Velvet Reverie.webp"
+          alt="Cosmilume Velvet Reverie Soy Candle"
+        />
+        <div class="hf-light-sweep" data-layout-ignore="true"></div>
+      </div>
+
+      <div id="vr-copy" class="hf-copy clip" data-start="0.3" data-duration="3.6" data-track-index="2">
+        <h2 class="hf-product-name" data-var-text="velvetName">VELVET REVERIE</h2>
+        <p class="hf-tagline" data-var-text="velvetTag">BREATHE. RELAX. RESTORE.</p>
+        <div class="hf-rule" data-layout-ignore="true">
+          <i class="rl"></i><b></b><i class="rr"></i>
+        </div>
+        <p class="hf-desc" data-var-text="velvetDesc">The soothing embrace of lavender and chamomile.</p>
+      </div>
+    </div>
+
+    <div class="hf-edge" data-layout-ignore="true"></div>
+    <div class="hf-out" data-layout-ignore="true"></div>
+  </div>
+
+  <script src="assets/motion.js"></script>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const M = window.CosmilumeMotion;
+
+    M.ambient(tl, 3.9);
+
+    // Lavender stems grow upward + florets bloom
+    M.drawStrokes(tl, [
+      ["#vr-stem-l1", 0.05, 1.05],
+      ["#vr-stem-l2", 0.2, 1.05],
+      ["#vr-stem-r1", 0.08, 1.05],
+      ["#vr-stem-r2", 0.22, 1.05],
+    ]);
+    tl.fromTo("#vr-lav-l ellipse", { scale: 0, opacity: 0 }, { scale: 1, opacity: 0.92, duration: 0.45, ease: "back.out(1.8)", stagger: 0.07 }, 0.48);
+    tl.fromTo("#vr-lav-r ellipse", { scale: 0, opacity: 0 }, { scale: 1, opacity: 0.92, duration: 0.45, ease: "back.out(1.8)", stagger: 0.07 }, 0.52);
+
+    // Chamomile flowers bloom sequentially & gently turn
+    tl.fromTo("#vr-cham-1", { scale: 0, rotation: -35, opacity: 0 }, { scale: 1, rotation: 8, opacity: 1, duration: 0.9, ease: "back.out(1.5)" }, 0.22);
+    tl.fromTo("#vr-cham-2", { scale: 0, rotation: 35, opacity: 0 }, { scale: 1, rotation: -10, opacity: 1, duration: 0.9, ease: "back.out(1.5)" }, 0.48);
+
+    // Floating petals drift slowly
+    tl.fromTo("#vr-pet1", { y: 40, x: -20, opacity: 0 }, { y: -60, x: 40, opacity: 0.78, duration: 3.1, ease: "sine.inOut" }, 0.2);
+    tl.fromTo("#vr-pet2", { y: 30, x: 20, opacity: 0 }, { y: -70, x: -45, opacity: 0.78, duration: 3.1, ease: "sine.inOut" }, 0.35);
+    tl.fromTo("#vr-pet3", { y: 45, x: -10, opacity: 0 }, { y: -55, x: 55, opacity: 0.72, duration: 2.9, ease: "sine.inOut" }, 0.45);
+    tl.fromTo("#vr-pet4", { y: 40, x: 15, opacity: 0 }, { y: -65, x: -50, opacity: 0.72, duration: 2.9, ease: "sine.inOut" }, 0.55);
+
+    M.revealProductCard(tl, 0.08, 3.8, true);
+    M.revealProductCopy(tl, 0.3);
+
+    // Transition: warm golden rim expands to ivory for Scene 04 Collection
+    M.rimTransition(tl, "circle(0% at 540px 580px)", "circle(145% at 540px 580px)", 3.35, 0.5);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene03e"] = tl;
+  </script>
+</template>

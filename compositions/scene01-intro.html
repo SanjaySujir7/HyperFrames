@@ -1,0 +1,469 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #faf5ea;
+      font-family: "Poppins", sans-serif;
+      color: #1e241e;
+    }
+
+    /* 1. Warm ivory paper-textured backdrop */
+    #s1-bgwash {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, #fdfaf3 0%, #faf5ea 50%, #f1e6d0 100%);
+    }
+    #s1-paper {
+      position: absolute;
+      inset: 0;
+      opacity: 0.045;
+      background-image:
+        radial-gradient(#8f6618 0.75px, transparent 0.75px),
+        radial-gradient(#465940 0.75px, transparent 0.75px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+    }
+    #s1-glow-gold {
+      position: absolute;
+      width: 1180px;
+      height: 1180px;
+      left: -50px;
+      top: 40px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(214, 168, 79, 0.34) 0%, rgba(214, 168, 79, 0) 66%);
+    }
+    #s1-glow-sage {
+      position: absolute;
+      width: 900px;
+      height: 900px;
+      left: -320px;
+      top: 1180px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(94, 110, 88, 0.16) 0%, rgba(94, 110, 88, 0) 68%);
+    }
+    #s1-rays {
+      position: absolute;
+      left: 90px;
+      top: 150px;
+      width: 900px;
+      height: 900px;
+      border-radius: 50%;
+      background: repeating-conic-gradient(
+        from 0deg,
+        rgba(214, 168, 79, 0.11) 0deg 5deg,
+        rgba(214, 168, 79, 0) 5deg 16deg
+      );
+      -webkit-mask-image: radial-gradient(circle, #000 16%, transparent 66%);
+      mask-image: radial-gradient(circle, #000 16%, transparent 66%);
+    }
+
+    /* 2. Organic expanding edge blobs & botanical line illustrations */
+    #s1-organics {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    #s1-botanical-svg {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      overflow: visible;
+    }
+
+    /* 3. Floating glowing particles */
+    .pt {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0;
+    }
+
+    /* 4. Hero Logo & Kinetic Typography inside IG Reels safe zone (y: 288..1248) */
+    #s1-stage {
+      position: absolute;
+      left: 140px;
+      top: 290px;
+      width: 800px;
+      height: 940px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+    }
+    #s1-logo-wrap {
+      width: 560px;
+      height: 440px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 12px;
+      transform-origin: center center;
+    }
+    #s1-logo {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      mix-blend-mode: multiply;
+    }
+    #s1-copy {
+      width: 740px;
+      margin-top: 22px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    #s1-title {
+      font-family: "Playfair Display", serif;
+      font-size: 76px;
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: #1e241e;
+    }
+    #s1-title span {
+      display: block;
+    }
+    #s1-accent {
+      font-style: italic;
+      color: #8f6618;
+      margin-top: 6px;
+    }
+    #s1-rule {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin: 26px 0 22px;
+    }
+    #s1-rule i {
+      display: block;
+      width: 96px;
+      height: 2px;
+      background: #c89738;
+    }
+    #s1-rule .rl {
+      transform-origin: right center;
+    }
+    #s1-rule .rr {
+      transform-origin: left center;
+    }
+    #s1-rule b {
+      display: block;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #c89738;
+    }
+    #s1-sub {
+      font-family: "Poppins", sans-serif;
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #465940;
+      line-height: 1.35;
+    }
+
+    /* 5. Water ripple transition into Scene 02 (Bath Rituals) */
+    #s1-ripple-svg {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      pointer-events: none;
+    }
+    #s1-edge {
+      position: absolute;
+      inset: 0;
+      z-index: 20;
+      background: #98bfb6;
+      clip-path: circle(0% at 540px 960px);
+      pointer-events: none;
+    }
+    #s1-out {
+      position: absolute;
+      inset: 0;
+      z-index: 21;
+      background: #e9f1ee;
+      clip-path: circle(0% at 540px 960px);
+      pointer-events: none;
+    }
+  </style>
+
+  <div data-hf-id="hf-bpv6" id="root" data-composition-id="scene01" data-width="1080" data-height="1920">
+    <!-- Atmospheric background layers -->
+    <div data-hf-id="hf-mwwx" id="s1-bgwash" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-3bq5" id="s1-paper" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-eojp" id="s1-glow-gold" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-no8b" id="s1-glow-sage" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-jus6" id="s1-rays" data-layout-ignore="true"></div>
+
+    <!-- Organic edge blobs -->
+    <svg data-hf-id="hf-iog1" id="s1-organics" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <path data-hf-id="hf-gwty"
+        id="s1-blob-tl"
+        d="M-60 -40 C160 -20, 320 90, 260 280 C210 430, 40 420, -60 510 Z"
+        fill="rgba(94, 110, 88, 0.12)"
+      />
+      <path data-hf-id="hf-ksyd"
+        id="s1-blob-tr"
+        d="M1140 120 C960 150, 840 280, 910 440 C965 560, 1080 540, 1140 620 Z"
+        fill="rgba(214, 168, 79, 0.16)"
+      />
+      <path data-hf-id="hf-bq63"
+        id="s1-blob-bl"
+        d="M-50 1520 C120 1430, 290 1480, 340 1650 C385 1800, 220 1940, -50 1960 Z"
+        fill="rgba(214, 168, 79, 0.16)"
+      />
+      <path data-hf-id="hf-b2p8"
+        id="s1-blob-br"
+        d="M1140 1400 C930 1370, 770 1500, 810 1690 C840 1830, 990 1930, 1140 1960 Z"
+        fill="rgba(94, 110, 88, 0.13)"
+      />
+    </svg>
+
+    <!-- Delicate botanical line art drawing itself in from edges -->
+    <svg data-hf-id="hf-uqe1" id="s1-botanical-svg" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <!-- Top-left botanical vine & leaves -->
+      <path data-hf-id="hf-6pqw"
+        id="s1-vine-tl"
+        d="M-20 340 C95 320, 175 260, 240 150"
+        stroke="#5E6E58"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path data-hf-id="hf-sdon"
+        id="s1-leaf-tl1"
+        d="M84 316 C64 268, 92 224, 134 218 C134 260, 114 294, 84 316 Z"
+        stroke="#8F6618"
+        stroke-width="2"
+        fill="rgba(214,168,79,0.10)"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path data-hf-id="hf-yswv"
+        id="s1-leaf-tl2"
+        d="M168 258 C178 210, 220 186, 256 196 C234 234, 206 254, 168 258 Z"
+        stroke="#5E6E58"
+        stroke-width="2"
+        fill="rgba(94,110,88,0.10)"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+
+      <!-- Top-right botanical branch -->
+      <path data-hf-id="hf-aapg"
+        id="s1-vine-tr"
+        d="M1100 390 C975 360, 905 290, 850 180"
+        stroke="#8F6618"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path data-hf-id="hf-if5l"
+        id="s1-leaf-tr1"
+        d="M982 350 C994 300, 962 258, 920 256 C926 298, 950 330, 982 350 Z"
+        stroke="#5E6E58"
+        stroke-width="2"
+        fill="rgba(94,110,88,0.10)"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path data-hf-id="hf-hj6o"
+        id="s1-leaf-tr2"
+        d="M902 276 C882 232, 840 216, 808 230 C834 262, 864 276, 902 276 Z"
+        stroke="#8F6618"
+        stroke-width="2"
+        fill="rgba(214,168,79,0.10)"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+
+      <!-- Bottom botanical arc framing the lower edge -->
+      <path data-hf-id="hf-7cm9"
+        id="s1-vine-bl"
+        d="M-20 1480 C130 1460, 220 1540, 310 1690"
+        stroke="#5E6E58"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path data-hf-id="hf-4z0b"
+        id="s1-vine-br"
+        d="M1100 1480 C950 1460, 860 1540, 770 1690"
+        stroke="#8F6618"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path data-hf-id="hf-q33m"
+        id="s1-leaf-bl1"
+        d="M126 1486 C140 1436, 186 1418, 222 1434 C198 1472, 166 1486, 126 1486 Z"
+        stroke="#8F6618"
+        stroke-width="2"
+        fill="rgba(214,168,79,0.12)"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path data-hf-id="hf-7d9k"
+        id="s1-leaf-br1"
+        d="M954 1486 C940 1436, 894 1418, 858 1434 C882 1472, 914 1486, 954 1486 Z"
+        stroke="#5E6E58"
+        stroke-width="2"
+        fill="rgba(94,110,88,0.12)"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+    </svg>
+
+    <!-- Small glowing particles -->
+    <div data-hf-id="hf-0hhw" id="s1-pts" data-layout-ignore="true">
+      <span data-hf-id="hf-ssgw" class="pt" style="left:190px;top:460px;width:12px;height:12px;background:#e6be6a"></span>
+      <span data-hf-id="hf-2p0f" class="pt" style="left:860px;top:420px;width:10px;height:10px;background:#5e6e58"></span>
+      <span data-hf-id="hf-1rxb" class="pt" style="left:260px;top:760px;width:8px;height:8px;background:#d6a84f"></span>
+      <span data-hf-id="hf-rmuj" class="pt" style="left:820px;top:690px;width:14px;height:14px;background:#e6be6a"></span>
+      <span data-hf-id="hf-c531" class="pt" style="left:160px;top:980px;width:11px;height:11px;background:#5e6e58"></span>
+      <span data-hf-id="hf-5ymi" class="pt" style="left:900px;top:1020px;width:9px;height:9px;background:#d6a84f"></span>
+      <span data-hf-id="hf-0aeu" class="pt" style="left:330px;top:370px;width:7px;height:7px;background:#e6be6a"></span>
+      <span data-hf-id="hf-z8dl" class="pt" style="left:720px;top:340px;width:11px;height:11px;background:#5e6e58"></span>
+      <span data-hf-id="hf-sm3z" class="pt" style="left:450px;top:1180px;width:10px;height:10px;background:#e6be6a"></span>
+      <span data-hf-id="hf-v6yp" class="pt" style="left:660px;top:1210px;width:8px;height:8px;background:#5e6e58"></span>
+      <span data-hf-id="hf-2c7e" class="pt" style="left:240px;top:1360px;width:13px;height:13px;background:#d6a84f"></span>
+      <span data-hf-id="hf-ljs7" class="pt" style="left:830px;top:1340px;width:12px;height:12px;background:#e6be6a"></span>
+    </div>
+
+    <!-- Safe-zone Hero Stage -->
+    <div data-hf-id="hf-swk8" id="s1-stage">
+      <div data-hf-id="hf-ob49" id="s1-logo-wrap" class="clip" data-start="0" data-duration="4" data-track-index="0">
+        <img data-hf-id="hf-vjx0" id="s1-logo" src="assets/cosmilume-logo.jpg" alt="Cosmilume logo" />
+      </div>
+
+      <div data-hf-id="hf-gjdw" id="s1-copy" class="clip" data-start="1.1" data-duration="2.9" data-track-index="1">
+        <h1 data-hf-id="hf-f60y" id="s1-title">
+          <span data-hf-id="hf-uvd1" id="s1-line1" data-var-text="s1Line1">A LITTLE MOMENT.</span>
+          <span data-hf-id="hf-2ppc" id="s1-accent" data-var-text="s1Line2">JUST FOR YOU.</span>
+        </h1>
+        <div data-hf-id="hf-ngxr" id="s1-rule" data-layout-ignore="true">
+          <i data-hf-id="hf-muhi" class="rl"></i><b data-hf-id="hf-xujp"></b><i data-hf-id="hf-kfww" class="rr"></i>
+        </div>
+        <p data-hf-id="hf-vtcs" id="s1-sub" data-var-text="s1Sub">DISCOVER THE ART OF EVERYDAY WELLNESS</p>
+      </div>
+    </div>
+
+    <!-- Water ripple transition rings & wipe -->
+    <svg data-hf-id="hf-3gz4" id="s1-ripple-svg" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <circle data-hf-id="hf-k3g6" id="s1-rip-1" cx="540" cy="960" r="90" stroke="#7EA9A0" stroke-width="4" opacity="0" />
+      <circle data-hf-id="hf-z4u7" id="s1-rip-2" cx="540" cy="960" r="90" stroke="#C89738" stroke-width="3" opacity="0" />
+      <circle data-hf-id="hf-n8t8" id="s1-rip-3" cx="540" cy="960" r="90" stroke="#5E6E58" stroke-width="2.5" opacity="0" />
+    </svg>
+    <div data-hf-id="hf-bs0q" id="s1-edge" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-sb3z" id="s1-out" data-layout-ignore="true"></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // 1. Ambient backdrop drift & rays
+    tl.fromTo("#s1-glow-gold", { scale: 0.85, opacity: 0.7 }, { scale: 1.12, opacity: 1, duration: 4.0, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s1-glow-sage", { scale: 0.9, opacity: 0.6 }, { scale: 1.15, opacity: 0.95, duration: 4.0, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s1-rays", { rotation: 0, opacity: 0 }, { rotation: 28, opacity: 1, duration: 4.0, ease: "none" }, 0);
+
+    // 2. Organic edge shapes slowly expand from corners
+    tl.fromTo("#s1-blob-tl", { scale: 0.35, opacity: 0, svgOrigin: "0 0" }, { scale: 1.05, opacity: 1, svgOrigin: "0 0", duration: 1.6, ease: "power3.out" }, 0);
+    tl.fromTo("#s1-blob-tr", { scale: 0.35, opacity: 0, svgOrigin: "1080 120" }, { scale: 1.05, opacity: 1, svgOrigin: "1080 120", duration: 1.7, ease: "power3.out" }, 0.08);
+    tl.fromTo("#s1-blob-bl", { scale: 0.35, opacity: 0, svgOrigin: "0 1920" }, { scale: 1.05, opacity: 1, svgOrigin: "0 1920", duration: 1.7, ease: "power3.out" }, 0.12);
+    tl.fromTo("#s1-blob-br", { scale: 0.35, opacity: 0, svgOrigin: "1080 1920" }, { scale: 1.05, opacity: 1, svgOrigin: "1080 1920", duration: 1.8, ease: "power3.out" }, 0.16);
+
+    // 3. Botanical line illustrations draw themselves onto screen
+    const strokes = [
+      ["#s1-vine-tl", 0.05, 1.1],
+      ["#s1-vine-tr", 0.12, 1.1],
+      ["#s1-leaf-tl1", 0.45, 0.85],
+      ["#s1-leaf-tl2", 0.65, 0.85],
+      ["#s1-leaf-tr1", 0.5, 0.85],
+      ["#s1-leaf-tr2", 0.7, 0.85],
+      ["#s1-vine-bl", 0.25, 1.15],
+      ["#s1-vine-br", 0.3, 1.15],
+      ["#s1-leaf-bl1", 0.75, 0.85],
+      ["#s1-leaf-br1", 0.8, 0.85],
+    ];
+    strokes.forEach(function (s) {
+      tl.fromTo(s[0], { strokeDashoffset: 1.1 }, { strokeDashoffset: 0, duration: s[2], ease: "power2.out" }, s[1]);
+    });
+
+    // 4. Floating glowing particles
+    tl.fromTo(
+      "#s1-pts .pt",
+      { opacity: 0, y: 55 },
+      { opacity: 0.85, y: -85, duration: 1.3, ease: "sine.inOut", yoyo: true, repeat: 1, stagger: 0.1 },
+      0.15
+    );
+
+    // 5. Cosmilume logo smooth mask + opacity reveal, then scales down to make room for text
+    tl.fromTo(
+      "#s1-logo-wrap",
+      { clipPath: "circle(0% at 50% 50%)", opacity: 0, scale: 1.14, y: 150 },
+      { clipPath: "circle(78% at 50% 50%)", opacity: 1, scale: 1.08, y: 120, duration: 0.85, ease: "expo.out" },
+      0.05
+    );
+    tl.to(
+      "#s1-logo-wrap",
+      { scale: 0.84, y: 0, duration: 0.65, ease: "power3.inOut" },
+      0.95
+    );
+
+    // 6. Introductory kinetic typography reveals cleanly in Reels safe zone
+    tl.fromTo(
+      "#s1-line1",
+      { y: 40, opacity: 0, filter: "blur(12px)" },
+      { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.65, ease: "expo.out" },
+      1.15
+    );
+    tl.fromTo(
+      "#s1-accent",
+      { y: 40, opacity: 0, filter: "blur(12px)" },
+      { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.65, ease: "expo.out" },
+      1.38
+    );
+    tl.fromTo("#s1-rule i", { scaleX: 0 }, { scaleX: 1, duration: 0.55, ease: "power3.out" }, 1.6);
+    tl.fromTo("#s1-rule b", { scale: 0 }, { scale: 1, duration: 0.4, ease: "back.out(2.5)" }, 1.65);
+    tl.fromTo(
+      "#s1-sub",
+      { y: 20, opacity: 0 },
+      { y: 0, opacity: 1, duration: 0.55, ease: "power3.out" },
+      1.68
+    );
+
+    // 7. Transition: botanical lines expand & transform into flowing water ripple into Bath Collection
+    tl.to("#s1-botanical-svg", { scale: 1.12, opacity: 0.25, svgOrigin: "540 960", duration: 0.65, ease: "power2.in" }, 3.25);
+    tl.fromTo("#s1-rip-1", { scale: 0.4, opacity: 0.85, svgOrigin: "540 960" }, { scale: 9.5, opacity: 0, svgOrigin: "540 960", duration: 0.8, ease: "power2.out" }, 3.15);
+    tl.fromTo("#s1-rip-2", { scale: 0.3, opacity: 0.75, svgOrigin: "540 960" }, { scale: 8.5, opacity: 0, svgOrigin: "540 960", duration: 0.75, ease: "power2.out" }, 3.28);
+    tl.fromTo("#s1-rip-3", { scale: 0.3, opacity: 0.7, svgOrigin: "540 960" }, { scale: 7.5, opacity: 0, svgOrigin: "540 960", duration: 0.7, ease: "power2.out" }, 3.38);
+
+    tl.fromTo("#s1-edge", { clipPath: "circle(0% at 540px 960px)" }, { clipPath: "circle(135% at 540px 960px)", duration: 0.48, ease: "power3.in" }, 3.46);
+    tl.fromTo("#s1-out", { clipPath: "circle(0% at 540px 960px)" }, { clipPath: "circle(135% at 540px 960px)", duration: 0.48, ease: "power3.in" }, 3.52);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene01"] = tl;
+  </script>
+</template>
