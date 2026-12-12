@@ -35,9 +35,9 @@
     }
     #col-stage {
       position: absolute;
-      left: 140px;
-      top: 290px;
-      width: 800px;
+      left: 100px;
+      top: 280px;
+      width: 880px;
       height: 940px;
       display: flex;
       flex-direction: column;
@@ -45,8 +45,8 @@
       text-align: center;
     }
     #col-header {
-      width: 740px;
-      margin-bottom: 24px;
+      width: 780px;
+      margin-bottom: 26px;
     }
     #col-kicker {
       font-size: 28px;
@@ -70,19 +70,24 @@
     }
     #col-grid-wrap {
       position: relative;
-      width: 700px;
-      height: 676px;
+      width: 866px;
+      height: 580px;
       transform-origin: center center;
     }
     #col-grid {
-      display: grid;
-      grid-template-columns: 336px 336px;
-      grid-template-rows: 324px 324px;
-      gap: 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+    .col-row {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
     }
     .col-card {
       position: relative;
-      border-radius: 26px;
+      border-radius: 24px;
       overflow: hidden;
       background: #fffdf8;
       border: 1.5px solid rgba(200, 151, 56, 0.52);
@@ -90,10 +95,18 @@
       display: flex;
       flex-direction: column;
     }
+    .col-row-top .col-card {
+      width: 356px;
+      height: 274px;
+    }
+    .col-row-bot .col-card {
+      width: 278px;
+      height: 274px;
+    }
     .col-img-box {
       position: relative;
       width: 100%;
-      height: 256px;
+      height: 212px;
       overflow: hidden;
     }
     .col-img {
@@ -107,23 +120,30 @@
       transform: scale(2.0);
       transform-origin: 54% 49%;
     }
+    #col-img-royal {
+      object-position: 48% 52%;
+      transform: scale(1.16);
+      transform-origin: 48% 52%;
+    }
     .col-label {
-      height: 68px;
+      height: 62px;
       display: flex;
       align-items: center;
       justify-content: center;
       font-family: "Playfair Display", serif;
-      font-size: 29px;
+      font-size: 30px;
+      letter-spacing: -0.02em;
       font-weight: 500;
       color: #1e241e;
       background: #fffdf8;
+      white-space: nowrap;
     }
-    /* Animated golden hairline cross connecting the 4 candles */
+    /* Animated golden hairline frame uniting all 5 candles */
     #col-cross {
       position: absolute;
       inset: 0;
-      width: 700px;
-      height: 676px;
+      width: 866px;
+      height: 580px;
       pointer-events: none;
     }
     #col-spark {
@@ -147,76 +167,87 @@
     }
   </style>
 
-  <div id="root" data-composition-id="scene04" data-width="1080" data-height="1920">
-    <div class="hf-bgwash" data-layout-ignore="true"></div>
-    <div class="hf-paper" data-layout-ignore="true"></div>
-    <div class="hf-glow hf-glow-a" data-layout-ignore="true"></div>
-    <div class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
-    <div class="hf-rays" data-layout-ignore="true"></div>
+  <div data-hf-id="hf-deop" id="root" data-composition-id="scene04" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-5gwy" class="hf-bgwash" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-1bwe" class="hf-paper" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-8fyj" class="hf-glow hf-glow-a" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-zvds" class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-09vt" class="hf-rays" data-layout-ignore="true"></div>
 
     <!-- Subtle framing botanical lines -->
-    <svg class="hf-svg-layer" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
-      <path id="col-vine-l" d="M-20 1440 C120 1410, 200 1510, 260 1660" stroke="#5E6E58" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
-      <path id="col-vine-r" d="M1100 1440 C960 1410, 880 1510, 820 1660" stroke="#8F6618" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+    <svg data-hf-id="hf-ib98" class="hf-svg-layer" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <path data-hf-id="hf-tih1" id="col-vine-l" d="M-20 1440 C120 1410, 200 1510, 260 1660" stroke="#5E6E58" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path data-hf-id="hf-w0wd" id="col-vine-r" d="M1100 1440 C960 1410, 880 1510, 820 1660" stroke="#8F6618" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
     </svg>
 
-    <div class="hf-pts" data-layout-ignore="true">
-      <span class="pt" style="left:160px;top:440px;width:11px;height:11px;background:#e6be6a"></span>
-      <span class="pt" style="left:890px;top:420px;width:10px;height:10px;background:#5e6e58"></span>
-      <span class="pt" style="left:180px;top:1210px;width:11px;height:11px;background:#5e6e58"></span>
-      <span class="pt" style="left:870px;top:1220px;width:12px;height:12px;background:#e6be6a"></span>
+    <div data-hf-id="hf-vi87" class="hf-pts" data-layout-ignore="true">
+      <span data-hf-id="hf-c4y3" class="pt" style="left:160px;top:440px;width:11px;height:11px;background:#e6be6a"></span>
+      <span data-hf-id="hf-rfz6" class="pt" style="left:890px;top:420px;width:10px;height:10px;background:#5e6e58"></span>
+      <span data-hf-id="hf-7csu" class="pt" style="left:180px;top:1210px;width:11px;height:11px;background:#5e6e58"></span>
+      <span data-hf-id="hf-adh0" class="pt" style="left:870px;top:1220px;width:12px;height:12px;background:#e6be6a"></span>
     </div>
 
-    <div id="col-stage">
-      <div id="col-header" class="clip" data-start="0.05" data-duration="4.15" data-track-index="0">
-        <p id="col-kicker">THE COMPLETE CANDLE COLLECTION</p>
-        <h2 id="col-title">
-          <span data-var-text="colLead">YOUR SPACE. YOUR MOOD. </span><span id="col-accent" data-var-text="colAccent">YOUR RITUAL.</span>
+    <div data-hf-id="hf-xjpk" id="col-stage">
+      <div data-hf-id="hf-ssex" id="col-header" class="clip" data-start="0.05" data-duration="4.15" data-track-index="0">
+        <p data-hf-id="hf-owa5" id="col-kicker">THE COMPLETE CANDLE COLLECTION</p>
+        <h2 data-hf-id="hf-ykk3" id="col-title">
+          <span data-hf-id="hf-rq5w" data-var-text="colLead">YOUR SPACE. YOUR MOOD. </span><span data-hf-id="hf-vjh0" id="col-accent" data-var-text="colAccent">YOUR RITUAL.</span>
         </h2>
       </div>
 
-      <div id="col-grid-wrap" class="clip" data-start="0.1" data-duration="4.1" data-track-index="1">
-        <div id="col-grid">
-          <div id="col-c1" class="col-card">
-            <div class="col-img-box" data-layout-allow-overflow>
-              <img class="col-img" src="assets/products/santal_lune.webp" alt="Santal Lune" />
+      <div data-hf-id="hf-vktl" id="col-grid-wrap" class="clip" data-start="0.1" data-duration="4.1" data-track-index="1">
+        <div data-hf-id="hf-2s0a" id="col-grid">
+          <div class="col-row col-row-top">
+            <div data-hf-id="hf-7w9o" id="col-c1" class="col-card">
+              <div data-hf-id="hf-eqct" class="col-img-box" data-layout-allow-overflow>
+                <img data-hf-id="hf-igt5" class="col-img" src="assets/products/santal_lune.webp" alt="Santal Lune" />
+              </div>
+              <p data-hf-id="hf-deld" class="col-label">Santal Lune</p>
             </div>
-            <p class="col-label">Santal Lune</p>
+
+            <div data-hf-id="hf-gk5j" id="col-c2" class="col-card">
+              <div data-hf-id="hf-66xt" class="col-img-box" data-layout-allow-overflow>
+                <img data-hf-id="hf-lhjq" class="col-img" src="assets/products/Velvet Reverie.webp" alt="Velvet Reverie" />
+              </div>
+              <p data-hf-id="hf-ynic" class="col-label">Velvet Reverie</p>
+            </div>
           </div>
 
-          <div id="col-c2" class="col-card">
-            <div class="col-img-box" data-layout-allow-overflow>
-              <img class="col-img" src="assets/products/Velvet Reverie.webp" alt="Velvet Reverie" />
+          <div class="col-row col-row-bot">
+            <div data-hf-id="hf-cm1i" id="col-c3" class="col-card">
+              <div data-hf-id="hf-7duw" class="col-img-box" data-layout-allow-overflow>
+                <img data-hf-id="hf-vo72" id="col-img-oak" class="col-img" src="assets/products/oak-moss-drift.webp" alt="Oak Moss Drift" />
+              </div>
+              <p data-hf-id="hf-6ge8" class="col-label">Oak Moss Drift</p>
             </div>
-            <p class="col-label">Velvet Reverie</p>
-          </div>
 
-          <div id="col-c3" class="col-card">
-            <div class="col-img-box" data-layout-allow-overflow>
-              <img id="col-img-oak" class="col-img" src="assets/products/oak-moss-drift.webp" alt="Oak Moss Drift" />
+            <div data-hf-id="hf-l9xd" id="col-c4" class="col-card">
+              <div data-hf-id="hf-6zjv" class="col-img-box" data-layout-allow-overflow>
+                <img data-hf-id="hf-om6w" class="col-img" src="assets/products/bontaik-enqule.webp" alt="Botanique Éclat" />
+              </div>
+              <p data-hf-id="hf-y82h" class="col-label">Botanique Éclat</p>
             </div>
-            <p class="col-label">Oak Moss Drift</p>
-          </div>
 
-          <div id="col-c4" class="col-card">
-            <div class="col-img-box" data-layout-allow-overflow>
-              <img class="col-img" src="assets/products/bontaik-enqule.webp" alt="Botanique Éclat" />
+            <div id="col-c5" class="col-card">
+              <div class="col-img-box" data-layout-allow-overflow>
+                <img id="col-img-royal" class="col-img" src="assets/products/Royal Rose Twist,.jpeg" alt="Royal Rose Twist" />
+              </div>
+              <p class="col-label">Royal Rose Twist</p>
             </div>
-            <p class="col-label">Botanique Éclat</p>
           </div>
         </div>
 
-        <svg id="col-cross" viewBox="0 0 700 676" fill="none" aria-hidden="true" data-layout-ignore="true">
-          <line id="col-line-h" x1="20" y1="338" x2="680" y2="338" stroke="rgba(200,151,56,0.75)" stroke-width="2" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
-          <line id="col-line-v" x1="350" y1="20" x2="350" y2="656" stroke="rgba(200,151,56,0.75)" stroke-width="2" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
-          <circle id="col-hub" cx="350" cy="338" r="10" fill="#C89738" />
+        <svg data-hf-id="hf-dr7w" id="col-cross" viewBox="0 0 844 580" fill="none" aria-hidden="true" data-layout-ignore="true">
+          <line data-hf-id="hf-jsc7" id="col-line-h" x1="28" y1="286" x2="816" y2="286" stroke="rgba(200,151,56,0.72)" stroke-width="2" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+          <line data-hf-id="hf-vnzg" id="col-line-v" x1="422" y1="28" x2="422" y2="552" stroke="rgba(200,151,56,0.72)" stroke-width="2" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+          <circle data-hf-id="hf-cly2" id="col-hub" cx="422" cy="286" r="10" fill="#C89738" />
         </svg>
       </div>
     </div>
 
-    <div id="col-spark" data-layout-ignore="true"></div>
-    <div class="hf-edge" data-layout-ignore="true"></div>
-    <div class="hf-out" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-4xru" id="col-spark" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-l8up" class="hf-edge" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-qu7k" class="hf-out" data-layout-ignore="true"></div>
   </div>
 
   <script src="assets/motion.js"></script>
@@ -235,13 +266,14 @@
     tl.fromTo("#col-kicker", { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 0.05);
     tl.fromTo("#col-title", { y: 26, opacity: 0, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 0.14);
 
-    // 4 products glide in from outer corners
-    tl.fromTo("#col-c1", { x: -64, y: -42, scale: 0.88, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.65, ease: "expo.out" }, 0.16);
-    tl.fromTo("#col-c2", { x: 64, y: -42, scale: 0.88, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.65, ease: "expo.out" }, 0.28);
-    tl.fromTo("#col-c3", { x: -64, y: 42, scale: 0.88, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.65, ease: "expo.out" }, 0.4);
-    tl.fromTo("#col-c4", { x: 64, y: 42, scale: 0.88, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.65, ease: "expo.out" }, 0.52);
+    // 5 products glide into the balanced 2 + 3 ritual collection layout
+    tl.fromTo("#col-c1", { x: -58, y: -38, scale: 0.88, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.6, ease: "expo.out" }, 0.14);
+    tl.fromTo("#col-c2", { x: 58, y: -38, scale: 0.88, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.6, ease: "expo.out" }, 0.24);
+    tl.fromTo("#col-c3", { x: -58, y: 40, scale: 0.88, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.6, ease: "expo.out" }, 0.34);
+    tl.fromTo("#col-c4", { y: 48, scale: 0.88, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.6, ease: "expo.out" }, 0.44);
+    tl.fromTo("#col-c5", { x: 58, y: 40, scale: 0.88, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.6, ease: "expo.out" }, 0.54);
 
-    tl.fromTo("#col-hub", { scale: 0, svgOrigin: "350 338" }, { scale: 1, svgOrigin: "350 338", duration: 0.45, ease: "back.out(2.4)" }, 1.1);
+    tl.fromTo("#col-hub", { scale: 0, svgOrigin: "422 286" }, { scale: 1, svgOrigin: "422 286", duration: 0.45, ease: "back.out(2.4)" }, 1.1);
 
     // Slow camera pull-back revealing the full collection
     tl.fromTo("#col-grid-wrap", { scale: 1.04 }, { scale: 0.96, duration: 2.3, ease: "sine.inOut" }, 1.15);

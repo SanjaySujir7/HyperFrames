@@ -55,8 +55,8 @@
       text-align: center;
     }
     #s5-logo-wrap {
-      width: 490px;
-      height: 380px;
+      width: 450px;
+      height: 330px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -97,7 +97,7 @@
       align-items: center;
       justify-content: center;
       gap: 14px;
-      margin: 20px 0 18px;
+      margin: 16px 0 14px;
     }
     #s5-rule i {
       display: block;
@@ -115,11 +115,33 @@
     #s5-sub {
       font-family: "Poppins", sans-serif;
       font-size: 28px;
-      font-weight: 500;
-      letter-spacing: 0.12em;
+      font-weight: 600;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       color: #465940;
-      margin-bottom: 28px;
+      margin-bottom: 22px;
+    }
+
+    /* Instagram handle row below Store CTA */
+    #s5-ig {
+      margin-top: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: #465940;
+    }
+    #s5-ig-icon {
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
+      color: #8f6618;
+    }
+    #s5-ig-handle {
+      font-family: "Poppins", sans-serif;
+      font-size: 29px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: #1e241e;
     }
 
     /* Interactive Store CTA Pill + Animated Cursor Click */
@@ -203,59 +225,59 @@
     }
   </style>
 
-  <div id="root" data-composition-id="scene05" data-width="1080" data-height="1920">
-    <div class="hf-bgwash" data-layout-ignore="true"></div>
-    <div class="hf-paper" data-layout-ignore="true"></div>
-    <div class="hf-glow hf-glow-a" data-layout-ignore="true"></div>
-    <div class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
-    <div class="hf-rays" data-layout-ignore="true"></div>
+  <div data-hf-id="hf-gc92" id="root" data-composition-id="scene05" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-5gwy" class="hf-bgwash" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-1bwe" class="hf-paper" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-8fyj" class="hf-glow hf-glow-a" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-zvds" class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-09vt" class="hf-rays" data-layout-ignore="true"></div>
 
     <!-- Organic edge blobs -->
-    <svg id="s5-organics" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
-      <path id="s5-blob-tl" d="M-60 -40 C160 -20, 320 90, 260 280 C210 430, 40 420, -60 510 Z" fill="rgba(94, 110, 88, 0.12)" />
-      <path id="s5-blob-tr" d="M1140 120 C960 150, 840 280, 910 440 C965 560, 1080 540, 1140 620 Z" fill="rgba(214, 168, 79, 0.16)" />
-      <path id="s5-blob-bl" d="M-50 1520 C120 1430, 290 1480, 340 1650 C385 1800, 220 1940, -50 1960 Z" fill="rgba(214, 168, 79, 0.16)" />
-      <path id="s5-blob-br" d="M1140 1400 C930 1370, 770 1500, 810 1690 C840 1830, 990 1930, 1140 1960 Z" fill="rgba(94, 110, 88, 0.13)" />
+    <svg data-hf-id="hf-helh" id="s5-organics" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <path data-hf-id="hf-0mqa" id="s5-blob-tl" d="M-60 -40 C160 -20, 320 90, 260 280 C210 430, 40 420, -60 510 Z" fill="rgba(94, 110, 88, 0.12)" />
+      <path data-hf-id="hf-n3tt" id="s5-blob-tr" d="M1140 120 C960 150, 840 280, 910 440 C965 560, 1080 540, 1140 620 Z" fill="rgba(214, 168, 79, 0.16)" />
+      <path data-hf-id="hf-sh7b" id="s5-blob-bl" d="M-50 1520 C120 1430, 290 1480, 340 1650 C385 1800, 220 1940, -50 1960 Z" fill="rgba(214, 168, 79, 0.16)" />
+      <path data-hf-id="hf-hpzc" id="s5-blob-br" d="M1140 1400 C930 1370, 770 1500, 810 1690 C840 1830, 990 1930, 1140 1960 Z" fill="rgba(94, 110, 88, 0.13)" />
     </svg>
 
     <!-- Botanical line art -->
-    <svg id="s5-botanical-svg" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
-      <path id="s5-vine-tl" d="M-20 340 C95 320, 175 260, 240 150" stroke="#5E6E58" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
-      <path id="s5-leaf-tl1" d="M84 316 C64 268, 92 224, 134 218 C134 260, 114 294, 84 316 Z" stroke="#8F6618" stroke-width="2" fill="rgba(214,168,79,0.10)" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
-      <path id="s5-vine-tr" d="M1100 390 C975 360, 905 290, 850 180" stroke="#8F6618" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
-      <path id="s5-leaf-tr1" d="M982 350 C994 300, 962 258, 920 256 C926 298, 950 330, 982 350 Z" stroke="#5E6E58" stroke-width="2" fill="rgba(94,110,88,0.10)" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
-      <path id="s5-vine-bl" d="M-20 1480 C130 1460, 220 1540, 310 1690" stroke="#5E6E58" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
-      <path id="s5-vine-br" d="M1100 1480 C950 1460, 860 1540, 770 1690" stroke="#8F6618" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+    <svg data-hf-id="hf-jdyt" id="s5-botanical-svg" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <path data-hf-id="hf-j0tg" id="s5-vine-tl" d="M-20 340 C95 320, 175 260, 240 150" stroke="#5E6E58" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path data-hf-id="hf-ha77" id="s5-leaf-tl1" d="M84 316 C64 268, 92 224, 134 218 C134 260, 114 294, 84 316 Z" stroke="#8F6618" stroke-width="2" fill="rgba(214,168,79,0.10)" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path data-hf-id="hf-9ujc" id="s5-vine-tr" d="M1100 390 C975 360, 905 290, 850 180" stroke="#8F6618" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path data-hf-id="hf-h4b1" id="s5-leaf-tr1" d="M982 350 C994 300, 962 258, 920 256 C926 298, 950 330, 982 350 Z" stroke="#5E6E58" stroke-width="2" fill="rgba(94,110,88,0.10)" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path data-hf-id="hf-m7lh" id="s5-vine-bl" d="M-20 1480 C130 1460, 220 1540, 310 1690" stroke="#5E6E58" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path data-hf-id="hf-56on" id="s5-vine-br" d="M1100 1480 C950 1460, 860 1540, 770 1690" stroke="#8F6618" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
     </svg>
 
-    <div class="hf-pts" data-layout-ignore="true">
-      <span class="pt" style="left:190px;top:460px;width:12px;height:12px;background:#e6be6a"></span>
-      <span class="pt" style="left:860px;top:420px;width:10px;height:10px;background:#5e6e58"></span>
-      <span class="pt" style="left:210px;top:880px;width:10px;height:10px;background:#d6a84f"></span>
-      <span class="pt" style="left:840px;top:850px;width:12px;height:12px;background:#e6be6a"></span>
-      <span class="pt" style="left:320px;top:1280px;width:10px;height:10px;background:#5e6e58"></span>
-      <span class="pt" style="left:750px;top:1290px;width:11px;height:11px;background:#e6be6a"></span>
+    <div data-hf-id="hf-vi87" class="hf-pts" data-layout-ignore="true">
+      <span data-hf-id="hf-ssgw" class="pt" style="left:190px;top:460px;width:12px;height:12px;background:#e6be6a"></span>
+      <span data-hf-id="hf-2p0f" class="pt" style="left:860px;top:420px;width:10px;height:10px;background:#5e6e58"></span>
+      <span data-hf-id="hf-p14z" class="pt" style="left:210px;top:880px;width:10px;height:10px;background:#d6a84f"></span>
+      <span data-hf-id="hf-1ll7" class="pt" style="left:840px;top:850px;width:12px;height:12px;background:#e6be6a"></span>
+      <span data-hf-id="hf-4ayp" class="pt" style="left:320px;top:1280px;width:10px;height:10px;background:#5e6e58"></span>
+      <span data-hf-id="hf-axxe" class="pt" style="left:750px;top:1290px;width:11px;height:11px;background:#e6be6a"></span>
     </div>
 
-    <div id="s5-stage">
-      <div id="s5-logo-wrap" class="clip" data-start="0" data-duration="5.8" data-track-index="0">
-        <img id="s5-logo" src="assets/cosmilume-logo.jpg" alt="Cosmilume logo" />
+    <div data-hf-id="hf-os90" id="s5-stage">
+      <div data-hf-id="hf-dq0q" id="s5-logo-wrap" class="clip" data-start="0" data-duration="5.8" data-track-index="0">
+        <img data-hf-id="hf-czd4" id="s5-logo" src="assets/cosmilume-logo.jpg" alt="Cosmilume logo" />
       </div>
 
-      <div id="s5-copy" class="clip" data-start="0.85" data-duration="4.95" data-track-index="1">
-        <h2 id="s5-title">
-          <span id="s5-line1" data-var-text="outroLine1">A LITTLE MOMENT.</span>
-          <span id="s5-accent" data-var-text="outroLine2">JUST FOR YOU.</span>
+      <div data-hf-id="hf-q2i2" id="s5-copy" class="clip" data-start="0.85" data-duration="4.95" data-track-index="1">
+        <h2 data-hf-id="hf-f9e1" id="s5-title">
+          <span data-hf-id="hf-r1f0" id="s5-line1" data-var-text="outroLine1">A LITTLE MOMENT.</span>
+          <span data-hf-id="hf-159p" id="s5-accent" data-var-text="outroLine2">JUST FOR YOU.</span>
         </h2>
-        <div id="s5-rule" class="hf-rule" data-layout-ignore="true">
-          <i class="rl"></i><b></b><i class="rr"></i>
+        <div data-hf-id="hf-pvj1" id="s5-rule" class="hf-rule" data-layout-ignore="true">
+          <i data-hf-id="hf-muhi" class="rl"></i><b data-hf-id="hf-xujp"></b><i data-hf-id="hf-kfww" class="rr"></i>
         </div>
-        <p id="s5-sub" data-var-text="outroSub">DISCOVER THE ART OF EVERYDAY WELLNESS</p>
+        <p data-hf-id="hf-qc9z" id="s5-sub" data-var-text="outroSub">ORDER YOUR RITUAL TODAY</p>
       </div>
 
-      <div id="s5-store-zone" class="clip" data-start="1.4" data-duration="4.4" data-track-index="2">
-        <div id="s5-store-btn">
-          <svg
+      <div data-hf-id="hf-phb0" id="s5-store-zone" class="clip" data-start="1.4" data-duration="4.4" data-track-index="2">
+        <div data-hf-id="hf-ya9u" id="s5-store-btn">
+          <svg data-hf-id="hf-i0zp"
             id="s5-store-icon"
             viewBox="0 0 24 24"
             fill="none"
@@ -265,30 +287,39 @@
             stroke-linejoin="round"
             aria-hidden="true"
           >
-            <circle cx="12" cy="12" r="10"></circle>
-            <line x1="2" y1="12" x2="22" y2="12"></line>
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            <circle data-hf-id="hf-m1lh" cx="12" cy="12" r="10"></circle>
+            <line data-hf-id="hf-d7cg" x1="2" y1="12" x2="22" y2="12"></line>
+            <path data-hf-id="hf-izf7" d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
           </svg>
-          <span id="s5-store-text" data-var-text="storeCta">Visit www.cosmilumewellness.com/store</span>
-          <div id="s5-btn-shine" data-layout-ignore="true"></div>
+          <span data-hf-id="hf-0nbg" id="s5-store-text" data-var-text="storeCta">Visit www.cosmilumewellness.com/store</span>
+          <div data-hf-id="hf-6f1h" id="s5-btn-shine" data-layout-ignore="true"></div>
         </div>
 
-        <div id="s5-click-rings" data-layout-ignore="true">
-          <span id="s5-ring-a" class="s5-ring"></span>
-          <span id="s5-ring-b" class="s5-ring"></span>
+        <div data-hf-id="hf-06a5" id="s5-click-rings" data-layout-ignore="true">
+          <span data-hf-id="hf-eq2j" id="s5-ring-a" class="s5-ring"></span>
+          <span data-hf-id="hf-3ukw" id="s5-ring-b" class="s5-ring"></span>
         </div>
 
         <!-- Luxury pointer cursor -->
-        <svg id="s5-cursor" viewBox="0 0 48 48" fill="none" aria-hidden="true" data-layout-ignore="true">
-          <path
+        <svg data-hf-id="hf-1xnc" id="s5-cursor" viewBox="0 0 48 48" fill="none" aria-hidden="true" data-layout-ignore="true">
+          <path data-hf-id="hf-ltvb"
             d="M8 6 L40 20 L25 25 L20 40 Z"
             fill="#1E241E"
             stroke="#FAF6EE"
             stroke-width="2.8"
             stroke-linejoin="round"
           />
-          <circle cx="9" cy="7" r="2.5" fill="#E6BE6A" />
+          <circle data-hf-id="hf-fbkf" cx="9" cy="7" r="2.5" fill="#E6BE6A" />
         </svg>
+      </div>
+
+      <div id="s5-ig">
+        <svg id="s5-ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <span id="s5-ig-handle" data-var-text="igHandle">@cosmilume</span>
       </div>
     </div>
   </div>
@@ -337,6 +368,12 @@
       { y: 24, scale: 0.92, opacity: 0 },
       { y: 0, scale: 1, opacity: 1, duration: 0.55, ease: "expo.out" },
       1.65
+    );
+    tl.fromTo(
+      "#s5-ig",
+      { y: 16, opacity: 0 },
+      { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" },
+      1.85
     );
 
     // 4. Pointer cursor glides in smoothly, clicks the Store URL pill, and exits cleanly

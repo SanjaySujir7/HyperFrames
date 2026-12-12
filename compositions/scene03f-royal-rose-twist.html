@@ -1,0 +1,210 @@
+<template>
+  <link rel="stylesheet" href="assets/shared.css" />
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+      background: #241018;
+      color: #fdf5f7;
+    }
+    .hf-bgwash {
+      background: linear-gradient(180deg, #2d141e 0%, #200d15 54%, #15080d 100%);
+    }
+    .hf-glow-a {
+      width: 1120px;
+      height: 1120px;
+      left: -20px;
+      top: 40px;
+      background: radial-gradient(circle, rgba(232, 134, 158, 0.28) 0%, rgba(232, 134, 158, 0) 64%);
+    }
+    .hf-glow-b {
+      width: 920px;
+      height: 920px;
+      left: 340px;
+      top: 1140px;
+      background: radial-gradient(circle, rgba(214, 168, 79, 0.24) 0%, rgba(214, 168, 79, 0) 68%);
+    }
+    .hf-rays {
+      background: repeating-conic-gradient(
+        from 0deg,
+        rgba(244, 178, 194, 0.08) 0deg 4deg,
+        rgba(244, 178, 194, 0) 4deg 18deg
+      );
+    }
+    .hf-kicker {
+      color: #f3c4cf;
+    }
+    /* Layout 5: Arched Rose-Oudh Cameo Frame with Warm Rim Halo */
+    #rr-arch {
+      position: relative;
+      width: 660px;
+      height: 460px;
+      border-radius: 260px 260px 44px 44px;
+      overflow: hidden;
+      border: 2px solid rgba(230, 190, 106, 0.72);
+      background: #2c151f;
+      box-shadow:
+        0 30px 76px rgba(10, 3, 7, 0.55),
+        0 0 64px rgba(242, 156, 174, 0.22);
+    }
+    #rr-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 48% 52%;
+      transform-origin: 48% 52%;
+      display: block;
+    }
+    .hf-product-name {
+      color: #fdf5f7;
+      font-size: 62px;
+    }
+    .hf-pill {
+      background: rgba(253, 245, 247, 0.12);
+      border: 1.5px solid rgba(243, 196, 207, 0.52);
+      color: #fdf5f7;
+    }
+    .hf-tagline {
+      color: #e6be6a;
+    }
+    .hf-rule i,
+    .hf-rule b {
+      background: #e6be6a;
+    }
+    .hf-desc {
+      color: #f0d7dd;
+    }
+    .hf-edge {
+      background: #e6be6a;
+      clip-path: circle(0% at 540px 560px);
+    }
+    .hf-out {
+      background: #faf5ea;
+      clip-path: circle(0% at 540px 560px);
+    }
+  </style>
+
+  <div data-hf-id="hf-nc42" id="root" data-composition-id="scene03f" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-5gwy" class="hf-bgwash" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-1bwe" class="hf-paper" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-8fyj" class="hf-glow hf-glow-a" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-zvds" class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-09vt" class="hf-rays" data-layout-ignore="true"></div>
+
+    <svg data-hf-id="hf-ib98" class="hf-svg-layer" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <!-- Delicate arch aura lines + sweeping rose stems -->
+      <path data-hf-id="hf-xxso"
+        id="rr-arch-line"
+        d="M170 620 L170 500 A370 370 0 0 1 910 500 L910 620"
+        stroke="rgba(230, 190, 106, 0.48)"
+        stroke-width="2"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path data-hf-id="hf-k0wb"
+        id="rr-stem-l"
+        d="M-10 1320 C95 1230, 155 1100, 145 960 C138 860, 185 785, 240 740"
+        stroke="rgba(243, 196, 207, 0.55)"
+        stroke-width="3"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+      <path data-hf-id="hf-k611"
+        id="rr-stem-r"
+        d="M1090 1320 C985 1230, 925 1100, 935 960 C942 860, 895 785, 840 740"
+        stroke="rgba(230, 190, 106, 0.52)"
+        stroke-width="3"
+        stroke-linecap="round"
+        pathLength="1"
+        stroke-dasharray="1 1.2"
+        stroke-dashoffset="1.1"
+      />
+    </svg>
+
+    <div data-hf-id="hf-vi87" class="hf-pts" data-layout-ignore="true">
+      <span data-hf-id="hf-uvrc" class="pt" style="left:140px;top:410px;width:12px;height:12px;background:#f3c4cf"></span>
+      <span data-hf-id="hf-b2q6" class="pt" style="left:920px;top:430px;width:11px;height:11px;background:#e6be6a"></span>
+      <span data-hf-id="hf-ud1n" class="pt" style="left:210px;top:1160px;width:10px;height:10px;background:#e6be6a"></span>
+      <span data-hf-id="hf-wv5i" class="pt" style="left:860px;top:1140px;width:12px;height:12px;background:#f3c4cf"></span>
+      <span data-hf-id="hf-yh1o" class="pt" style="left:530px;top:245px;width:9px;height:9px;background:#fff4d6"></span>
+    </div>
+
+    <div data-hf-id="hf-wvuf" class="hf-stage">
+      <p data-hf-id="hf-9ibl" id="rr-kicker" class="hf-kicker clip" data-start="0.05" data-duration="4.15" data-track-index="0">ROSE &amp; OUDH · 05</p>
+
+      <div data-hf-id="hf-11ca" id="rr-arch" class="clip" data-start="0.08" data-duration="4.12" data-track-index="1" data-layout-allow-overflow>
+        <img data-hf-id="hf-6ydo"
+          id="rr-img"
+          src="assets/products/Royal Rose Twist,.jpeg"
+          alt="Cosmilume Royal Rose Twist Candle"
+        />
+        <div data-hf-id="hf-q6xq" id="rr-sweep" class="hf-light-sweep" data-layout-ignore="true"></div>
+      </div>
+
+      <div data-hf-id="hf-jtt3" id="rr-copy" class="hf-copy clip" data-start="0.16" data-duration="4.04" data-track-index="2">
+        <h2 data-hf-id="hf-hxtj" class="hf-product-name" data-var-text="royalName">ROYAL ROSE TWIST</h2>
+        <div data-hf-id="hf-dk21" class="hf-pills">
+          <span data-hf-id="hf-y0tu" class="hf-pill">Rose Oil</span>
+          <span data-hf-id="hf-9528" class="hf-pill">Sensual Oudh</span>
+          <span data-hf-id="hf-qa4s" class="hf-pill">4 Hr Burn</span>
+        </div>
+        <p data-hf-id="hf-caze" class="hf-tagline" data-var-text="royalTag">ELEGANCE, WITH A HINT OF MYSTERY.</p>
+        <div data-hf-id="hf-qy6c" class="hf-rule" data-layout-ignore="true">
+          <i data-hf-id="hf-muhi" class="rl"></i><b data-hf-id="hf-xujp"></b><i data-hf-id="hf-kfww" class="rr"></i>
+        </div>
+        <p data-hf-id="hf-wcn8" class="hf-desc" data-var-text="royalDesc">Delicate rose oil meets sensual oudh — floral, bold, unforgettable.</p>
+      </div>
+    </div>
+
+    <div data-hf-id="hf-l8up" class="hf-edge" data-layout-ignore="true"></div>
+    <div data-hf-id="hf-qu7k" class="hf-out" data-layout-ignore="true"></div>
+  </div>
+
+  <script src="assets/motion.js"></script>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const M = window.CosmilumeMotion;
+
+    M.ambient(tl, 4.2);
+    M.drawStrokes(tl, [
+      ["#rr-arch-line", 0.12, 1.05],
+      ["#rr-stem-l", 0.18, 1.0],
+      ["#rr-stem-r", 0.22, 1.0],
+    ]);
+
+    tl.fromTo(
+      "#rr-arch",
+      { y: 36, scale: 0.92, opacity: 0 },
+      { y: 0, scale: 1, opacity: 1, duration: 0.72, ease: "expo.out" },
+      0.06
+    );
+    // Shot 1 (0..1.4s): tight floral macro on the soft pink garden rose
+    tl.fromTo(
+      "#rr-img",
+      { scale: 1.8, x: 160, y: 78 },
+      { scale: 1.66, x: 132, y: 60, duration: 1.35, ease: "none" },
+      0.05
+    );
+    // Shot 2 (1.4..2.45s): sweep onto centered Royal Rose Twist jar & brushed gold lid (crops corner edge)
+    tl.to(
+      "#rr-img",
+      { scale: 1.14, x: 8, y: -4, duration: 1.05, ease: "expo.inOut" },
+      1.4
+    );
+    tl.to("#rr-img", { scale: 1.21, x: 8, y: -6, duration: 1.75, ease: "none" }, 2.45);
+    tl.fromTo("#rr-sweep", { x: 0 }, { x: 1120, duration: 1.1, ease: "power2.inOut" }, 1.75);
+
+    M.revealProductCopy(tl, 0.22);
+
+    M.rimTransition(tl, "circle(0% at 540px 560px)", "circle(150% at 540px 560px)", 3.65, 0.5);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene03f"] = tl;
+  </script>
+</template>

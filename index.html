@@ -18,12 +18,16 @@
     {"id":"botaniqueName","type":"string","label":"Botanique Éclat Name","default":"BOTANIQUE ÉCLAT"},
     {"id":"botaniqueTag","type":"string","label":"Botanique Éclat Tagline","default":"FRESHNESS MEETS WARMTH."},
     {"id":"botaniqueDesc","type":"string","label":"Botanique Éclat Desc","default":"The vibrant harmony of lemongrass and ginger."},
+    {"id":"royalName","type":"string","label":"Royal Rose Twist Name","default":"ROYAL ROSE TWIST"},
+    {"id":"royalTag","type":"string","label":"Royal Rose Twist Tagline","default":"ELEGANCE, WITH A HINT OF MYSTERY."},
+    {"id":"royalDesc","type":"string","label":"Royal Rose Twist Desc","default":"Delicate rose oil meets sensual oudh — floral, bold, unforgettable."},
     {"id":"colLead","type":"string","label":"Collection Lead","default":"YOUR SPACE. YOUR MOOD. "},
     {"id":"colAccent","type":"string","label":"Collection Accent","default":"YOUR RITUAL."},
     {"id":"outroLine1","type":"string","label":"Outro Line 1","default":"A LITTLE MOMENT."},
     {"id":"outroLine2","type":"string","label":"Outro Line 2","default":"JUST FOR YOU."},
-    {"id":"outroSub","type":"string","label":"Outro Subtitle","default":"DISCOVER THE ART OF EVERYDAY WELLNESS"},
-    {"id":"storeCta","type":"string","label":"Store URL CTA","default":"Visit www.cosmilumewellness.com/store"}
+    {"id":"outroSub","type":"string","label":"Outro Subtitle","default":"ORDER YOUR RITUAL TODAY"},
+    {"id":"storeCta","type":"string","label":"Store URL CTA","default":"Visit www.cosmilumewellness.com/store"},
+    {"id":"igHandle","type":"string","label":"Instagram Handle","default":"@cosmilume"}
   ]'
 >
   <head>
@@ -54,15 +58,15 @@
     </style>
   </head>
   <body>
-    <div
+    <div data-hf-id="hf-8i9p"
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="29.8"
+      data-duration="34"
       data-width="1080"
       data-height="1920"
     >
-      <div
+      <div data-hf-id="hf-usx8"
         id="scene01"
         class="clip"
         data-composition-id="scene01"
@@ -76,7 +80,7 @@
         style="z-index: 1"
       ></div>
 
-      <div
+      <div data-hf-id="hf-0zck"
         id="scene03d"
         class="clip"
         data-composition-id="scene03d"
@@ -90,7 +94,7 @@
         style="z-index: 2"
       ></div>
 
-      <div
+      <div data-hf-id="hf-ztqs"
         id="scene03e"
         class="clip"
         data-composition-id="scene03e"
@@ -104,7 +108,7 @@
         style="z-index: 3"
       ></div>
 
-      <div
+      <div data-hf-id="hf-ecj2"
         id="scene03b"
         class="clip"
         data-composition-id="scene03b"
@@ -118,7 +122,7 @@
         style="z-index: 4"
       ></div>
 
-      <div
+      <div data-hf-id="hf-tu3k"
         id="scene03c"
         class="clip"
         data-composition-id="scene03c"
@@ -133,10 +137,10 @@
       ></div>
 
       <div
-        id="scene04"
+        id="scene03f"
         class="clip"
-        data-composition-id="scene04"
-        data-composition-src="compositions/scene04-collection.html"
+        data-composition-id="scene03f"
+        data-composition-src="compositions/scene03f-royal-rose-twist.html"
         data-start="19.8"
         data-duration="4.2"
         data-track-index="0"
@@ -146,13 +150,13 @@
         style="z-index: 6"
       ></div>
 
-      <div
-        id="scene05"
+      <div data-hf-id="hf-obkn"
+        id="scene04"
         class="clip"
-        data-composition-id="scene05"
-        data-composition-src="compositions/scene05-outro.html"
+        data-composition-id="scene04"
+        data-composition-src="compositions/scene04-collection.html"
         data-start="24"
-        data-duration="5.8"
+        data-duration="4.2"
         data-track-index="0"
         data-track-kind="graphics"
         data-width="1080"
@@ -160,147 +164,35 @@
         style="z-index: 7"
       ></div>
 
-      <!-- Music bed -->
-      <audio
-        id="bgm"
+      <div data-hf-id="hf-8ylr"
+        id="scene05"
         class="clip"
-        src="assets/bgm-candles.mp3"
-        data-start="0"
-        data-duration="29.8"
-        data-track-index="1"
-        data-volume="1"
-        data-fade-in="0.5"
-        data-fade-out="2.2"
-      ></audio>
+        data-composition-id="scene05"
+        data-composition-src="compositions/scene05-outro.html"
+        data-start="28.2"
+        data-duration="5.8"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 8"
+      ></div>
 
-      <!-- Onset-synced SFX lane (1 frame after each visual cue) -->
-      <audio
-        id="sfx-open-chime"
-        class="clip"
-        src="assets/sfx/chime.mp3"
-        data-start="0.03"
-        data-media-start="0.41"
-        data-duration="2"
-        data-track-index="2"
-        data-volume="0.72"
-        data-fade-out="0.6"
-      ></audio>
-
-      <audio
-        id="sfx-cut-1"
-        class="clip"
-        src="assets/sfx/whoosh.mp3"
-        data-start="2.83"
-        data-media-start="0.065"
-        data-duration="0.5"
-        data-track-index="2"
-        data-volume="0.32"
-      ></audio>
-
-      <audio
-        id="sfx-pull-santal"
-        class="clip"
-        src="assets/sfx/sparkle.mp3"
-        data-start="4.18"
-        data-media-start="0.02"
-        data-duration="1.5"
-        data-track-index="2"
-        data-volume="0.22"
-        data-fade-out="0.5"
-      ></audio>
-
-      <audio
-        id="sfx-cut-2"
-        class="clip"
-        src="assets/sfx/whoosh-short.mp3"
-        data-start="7.03"
-        data-media-start="0.065"
-        data-duration="0.5"
-        data-track-index="2"
-        data-volume="0.28"
-      ></audio>
-
-      <audio
-        id="sfx-cut-3"
-        class="clip"
-        src="assets/sfx/whoosh.mp3"
-        data-start="11.23"
-        data-media-start="0.065"
-        data-duration="0.5"
-        data-track-index="2"
-        data-volume="0.3"
-      ></audio>
-
-      <audio
-        id="sfx-sweep-oak"
-        class="clip"
-        src="assets/sfx/sparkle.mp3"
-        data-start="13.43"
-        data-media-start="0.02"
-        data-duration="1.4"
-        data-track-index="2"
-        data-volume="0.2"
-        data-fade-out="0.5"
-      ></audio>
-
-      <audio
-        id="sfx-cut-4"
-        class="clip"
-        src="assets/sfx/whoosh-short.mp3"
-        data-start="15.43"
-        data-media-start="0.065"
-        data-duration="0.5"
-        data-track-index="2"
-        data-volume="0.28"
-      ></audio>
-
-      <audio
-        id="sfx-riser-col"
-        class="clip"
-        src="assets/sfx/whoosh-cinematic.mp3"
-        data-start="18.1"
-        data-media-start="0.8"
-        data-duration="3.2"
-        data-track-index="2"
-        data-volume="0.35"
-        data-fade-in="0.3"
-        data-fade-out="0.8"
-      ></audio>
-
-      <audio
-        id="sfx-outro-chime"
-        class="clip"
-        src="assets/sfx/chime.mp3"
-        data-start="24.03"
-        data-media-start="0.41"
-        data-duration="2"
-        data-track-index="2"
-        data-volume="0.8"
-        data-fade-out="0.6"
-      ></audio>
-
-      <audio
-        id="sfx-store-click"
-        class="clip"
-        src="assets/sfx/click.mp3"
-        data-start="26.93"
-        data-media-start="0.045"
-        data-duration="0.32"
-        data-track-index="2"
-        data-volume="1.25"
-      ></audio>
-
-      <audio
-        id="sfx-store-shine"
-        class="clip"
-        src="assets/sfx/sparkle.mp3"
-        data-start="27.11"
-        data-media-start="0.02"
-        data-duration="1.5"
-        data-track-index="3"
-        data-volume="0.22"
-        data-fade-out="0.5"
-      ></audio>
+      <!-- Music & onset-synced SFX lanes -->
+      <audio data-hf-id="hf-btb0" id="bgm" class="clip" src="assets/bgm-candles.mp3" data-start="0" data-duration="34" data-track-index="1" data-volume="1" data-fade-in="0.5" data-fade-out="2.2"></audio>
+      <audio data-hf-id="hf-vyqs" id="sfx-open-chime" class="clip" src="assets/sfx/chime.mp3" data-start="0.03" data-media-start="0.41" data-duration="2" data-track-index="2" data-volume="0.72" data-fade-out="0.6"></audio>
+      <audio data-hf-id="hf-g35j" id="sfx-cut-1" class="clip" src="assets/sfx/whoosh.mp3" data-start="2.83" data-media-start="0.065" data-duration="0.5" data-track-index="2" data-volume="0.32"></audio>
+      <audio data-hf-id="hf-5dj1" id="sfx-pull-santal" class="clip" src="assets/sfx/sparkle.mp3" data-start="4.18" data-media-start="0.02" data-duration="1.5" data-track-index="2" data-volume="0.22" data-fade-out="0.5"></audio>
+      <audio data-hf-id="hf-qu7f" id="sfx-cut-2" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="7.03" data-media-start="0.065" data-duration="0.5" data-track-index="2" data-volume="0.28"></audio>
+      <audio data-hf-id="hf-iz11" id="sfx-cut-3" class="clip" src="assets/sfx/whoosh.mp3" data-start="11.23" data-media-start="0.065" data-duration="0.5" data-track-index="2" data-volume="0.3"></audio>
+      <audio data-hf-id="hf-wi3h" id="sfx-sweep-oak" class="clip" src="assets/sfx/sparkle.mp3" data-start="13.43" data-media-start="0.02" data-duration="1.4" data-track-index="2" data-volume="0.2" data-fade-out="0.5"></audio>
+      <audio data-hf-id="hf-blgo" id="sfx-cut-4" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="15.43" data-media-start="0.065" data-duration="0.5" data-track-index="2" data-volume="0.28"></audio>
+      <audio id="sfx-cut-5" class="clip" src="assets/sfx/whoosh.mp3" data-start="19.83" data-media-start="0.065" data-duration="0.5" data-track-index="2" data-volume="0.3"></audio>
+      <audio id="sfx-rose-bloom" class="clip" src="assets/sfx/sparkle.mp3" data-start="21.43" data-media-start="0.02" data-duration="1.4" data-track-index="3" data-volume="0.22" data-fade-out="0.5"></audio>
+      <audio data-hf-id="hf-71xa" id="sfx-riser-col" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="22.3" data-media-start="0.8" data-duration="3.2" data-track-index="2" data-volume="0.35" data-fade-in="0.3" data-fade-out="0.8"></audio>
+      <audio data-hf-id="hf-pwa4" id="sfx-outro-chime" class="clip" src="assets/sfx/chime.mp3" data-start="28.23" data-media-start="0.41" data-duration="2" data-track-index="2" data-volume="0.8" data-fade-out="0.6"></audio>
+      <audio data-hf-id="hf-jdrt" id="sfx-store-click" class="clip" src="assets/sfx/click.mp3" data-start="31.13" data-media-start="0.045" data-duration="0.32" data-track-index="2" data-volume="1.25"></audio>
+      <audio data-hf-id="hf-rnb6" id="sfx-store-shine" class="clip" src="assets/sfx/sparkle.mp3" data-start="31.31" data-media-start="0.02" data-duration="1.5" data-track-index="3" data-volume="0.22" data-fade-out="0.5"></audio>
     </div>
 
     <script>
