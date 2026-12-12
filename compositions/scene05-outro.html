@@ -1,0 +1,364 @@
+<template>
+  <link rel="stylesheet" href="assets/shared.css" />
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+      background: #faf5ea;
+      color: #1e241e;
+    }
+    .hf-bgwash {
+      background: linear-gradient(180deg, #fdfaf3 0%, #faf5ea 50%, #f1e6d0 100%);
+    }
+    .hf-glow-a {
+      width: 1180px;
+      height: 1180px;
+      left: -50px;
+      top: 40px;
+      background: radial-gradient(circle, rgba(214, 168, 79, 0.36) 0%, rgba(214, 168, 79, 0) 66%);
+    }
+    .hf-glow-b {
+      width: 900px;
+      height: 900px;
+      left: -320px;
+      top: 1180px;
+      background: radial-gradient(circle, rgba(94, 110, 88, 0.16) 0%, rgba(94, 110, 88, 0) 68%);
+    }
+    .hf-rays {
+      background: repeating-conic-gradient(
+        from 0deg,
+        rgba(214, 168, 79, 0.12) 0deg 5deg,
+        rgba(214, 168, 79, 0) 5deg 16deg
+      );
+    }
+    #s5-organics,
+    #s5-botanical-svg {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      overflow: visible;
+      pointer-events: none;
+    }
+    #s5-stage {
+      position: absolute;
+      left: 140px;
+      top: 290px;
+      width: 800px;
+      height: 940px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      text-align: center;
+    }
+    #s5-logo-wrap {
+      width: 490px;
+      height: 380px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform-origin: center center;
+    }
+    #s5-logo {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      mix-blend-mode: multiply;
+    }
+    #s5-copy {
+      width: 740px;
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    #s5-title {
+      font-family: "Playfair Display", serif;
+      font-size: 62px;
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: #1e241e;
+    }
+    #s5-title span {
+      display: block;
+    }
+    #s5-accent {
+      font-style: italic;
+      color: #8f6618;
+      margin-top: 4px;
+    }
+    #s5-rule {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 20px 0 18px;
+    }
+    #s5-rule i {
+      display: block;
+      width: 90px;
+      height: 2px;
+      background: #c89738;
+    }
+    #s5-rule b {
+      display: block;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: #c89738;
+    }
+    #s5-sub {
+      font-family: "Poppins", sans-serif;
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #465940;
+      margin-bottom: 28px;
+    }
+
+    /* Interactive Store CTA Pill + Animated Cursor Click */
+    #s5-store-zone {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #s5-store-btn {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 20px 34px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 2px solid rgba(200, 151, 56, 0.78);
+      box-shadow: 0 18px 42px rgba(143, 102, 24, 0.16);
+      transform-origin: center center;
+    }
+    #s5-store-icon {
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
+      color: #8f6618;
+    }
+    #s5-store-text {
+      font-family: "Poppins", sans-serif;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: #1e241e;
+      white-space: nowrap;
+    }
+    #s5-btn-shine {
+      position: absolute;
+      top: -10%;
+      bottom: -10%;
+      left: -140px;
+      width: 110px;
+      background: linear-gradient(
+        105deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(230, 190, 106, 0.5) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      pointer-events: none;
+    }
+
+    /* Click ripple rings centered around cursor contact spot */
+    #s5-click-rings {
+      position: absolute;
+      right: 36px;
+      bottom: 8px;
+      width: 120px;
+      height: 120px;
+      transform: translate(50%, 50%);
+      pointer-events: none;
+    }
+    .s5-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 3px solid #c89738;
+      opacity: 0;
+    }
+
+    /* Crisp vector pointer cursor */
+    #s5-cursor {
+      position: absolute;
+      right: 12px;
+      bottom: -24px;
+      width: 64px;
+      height: 64px;
+      pointer-events: none;
+      filter: drop-shadow(0 8px 14px rgba(30, 36, 30, 0.28));
+      opacity: 0;
+      transform-origin: 8px 8px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene05" data-width="1080" data-height="1920">
+    <div class="hf-bgwash" data-layout-ignore="true"></div>
+    <div class="hf-paper" data-layout-ignore="true"></div>
+    <div class="hf-glow hf-glow-a" data-layout-ignore="true"></div>
+    <div class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
+    <div class="hf-rays" data-layout-ignore="true"></div>
+
+    <!-- Organic edge blobs -->
+    <svg id="s5-organics" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <path id="s5-blob-tl" d="M-60 -40 C160 -20, 320 90, 260 280 C210 430, 40 420, -60 510 Z" fill="rgba(94, 110, 88, 0.12)" />
+      <path id="s5-blob-tr" d="M1140 120 C960 150, 840 280, 910 440 C965 560, 1080 540, 1140 620 Z" fill="rgba(214, 168, 79, 0.16)" />
+      <path id="s5-blob-bl" d="M-50 1520 C120 1430, 290 1480, 340 1650 C385 1800, 220 1940, -50 1960 Z" fill="rgba(214, 168, 79, 0.16)" />
+      <path id="s5-blob-br" d="M1140 1400 C930 1370, 770 1500, 810 1690 C840 1830, 990 1930, 1140 1960 Z" fill="rgba(94, 110, 88, 0.13)" />
+    </svg>
+
+    <!-- Botanical line art -->
+    <svg id="s5-botanical-svg" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <path id="s5-vine-tl" d="M-20 340 C95 320, 175 260, 240 150" stroke="#5E6E58" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path id="s5-leaf-tl1" d="M84 316 C64 268, 92 224, 134 218 C134 260, 114 294, 84 316 Z" stroke="#8F6618" stroke-width="2" fill="rgba(214,168,79,0.10)" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path id="s5-vine-tr" d="M1100 390 C975 360, 905 290, 850 180" stroke="#8F6618" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path id="s5-leaf-tr1" d="M982 350 C994 300, 962 258, 920 256 C926 298, 950 330, 982 350 Z" stroke="#5E6E58" stroke-width="2" fill="rgba(94,110,88,0.10)" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path id="s5-vine-bl" d="M-20 1480 C130 1460, 220 1540, 310 1690" stroke="#5E6E58" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path id="s5-vine-br" d="M1100 1480 C950 1460, 860 1540, 770 1690" stroke="#8F6618" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+    </svg>
+
+    <div class="hf-pts" data-layout-ignore="true">
+      <span class="pt" style="left:190px;top:460px;width:12px;height:12px;background:#e6be6a"></span>
+      <span class="pt" style="left:860px;top:420px;width:10px;height:10px;background:#5e6e58"></span>
+      <span class="pt" style="left:210px;top:880px;width:10px;height:10px;background:#d6a84f"></span>
+      <span class="pt" style="left:840px;top:850px;width:12px;height:12px;background:#e6be6a"></span>
+      <span class="pt" style="left:320px;top:1280px;width:10px;height:10px;background:#5e6e58"></span>
+      <span class="pt" style="left:750px;top:1290px;width:11px;height:11px;background:#e6be6a"></span>
+    </div>
+
+    <div id="s5-stage">
+      <div id="s5-logo-wrap" class="clip" data-start="0" data-duration="5.8" data-track-index="0">
+        <img id="s5-logo" src="assets/cosmilume-logo.jpg" alt="Cosmilume logo" />
+      </div>
+
+      <div id="s5-copy" class="clip" data-start="0.85" data-duration="4.95" data-track-index="1">
+        <h2 id="s5-title">
+          <span id="s5-line1" data-var-text="outroLine1">A LITTLE MOMENT.</span>
+          <span id="s5-accent" data-var-text="outroLine2">JUST FOR YOU.</span>
+        </h2>
+        <div id="s5-rule" class="hf-rule" data-layout-ignore="true">
+          <i class="rl"></i><b></b><i class="rr"></i>
+        </div>
+        <p id="s5-sub" data-var-text="outroSub">DISCOVER THE ART OF EVERYDAY WELLNESS</p>
+      </div>
+
+      <div id="s5-store-zone" class="clip" data-start="1.4" data-duration="4.4" data-track-index="2">
+        <div id="s5-store-btn">
+          <svg
+            id="s5-store-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span id="s5-store-text" data-var-text="storeCta">Visit www.cosmilumewellness.com/store</span>
+          <div id="s5-btn-shine" data-layout-ignore="true"></div>
+        </div>
+
+        <div id="s5-click-rings" data-layout-ignore="true">
+          <span id="s5-ring-a" class="s5-ring"></span>
+          <span id="s5-ring-b" class="s5-ring"></span>
+        </div>
+
+        <!-- Luxury pointer cursor -->
+        <svg id="s5-cursor" viewBox="0 0 48 48" fill="none" aria-hidden="true" data-layout-ignore="true">
+          <path
+            d="M8 6 L40 20 L25 25 L20 40 Z"
+            fill="#1E241E"
+            stroke="#FAF6EE"
+            stroke-width="2.8"
+            stroke-linejoin="round"
+          />
+          <circle cx="9" cy="7" r="2.5" fill="#E6BE6A" />
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/motion.js"></script>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const M = window.CosmilumeMotion;
+
+    M.ambient(tl, 5.8);
+
+    // Organic shapes & botanical strokes
+    tl.fromTo("#s5-blob-tl", { scale: 0.35, opacity: 0, svgOrigin: "0 0" }, { scale: 1.05, opacity: 1, svgOrigin: "0 0", duration: 1.5, ease: "power3.out" }, 0);
+    tl.fromTo("#s5-blob-tr", { scale: 0.35, opacity: 0, svgOrigin: "1080 120" }, { scale: 1.05, opacity: 1, svgOrigin: "1080 120", duration: 1.6, ease: "power3.out" }, 0.08);
+    tl.fromTo("#s5-blob-bl", { scale: 0.35, opacity: 0, svgOrigin: "0 1920" }, { scale: 1.05, opacity: 1, svgOrigin: "0 1920", duration: 1.6, ease: "power3.out" }, 0.12);
+    tl.fromTo("#s5-blob-br", { scale: 0.35, opacity: 0, svgOrigin: "1080 1920" }, { scale: 1.05, opacity: 1, svgOrigin: "1080 1920", duration: 1.7, ease: "power3.out" }, 0.16);
+
+    M.drawStrokes(tl, [
+      ["#s5-vine-tl", 0.05, 1.0],
+      ["#s5-vine-tr", 0.1, 1.0],
+      ["#s5-leaf-tl1", 0.45, 0.8],
+      ["#s5-leaf-tr1", 0.5, 0.8],
+      ["#s5-vine-bl", 0.2, 1.1],
+      ["#s5-vine-br", 0.25, 1.1],
+    ]);
+
+    // 1. Cosmilume logo smooth mask reveal, then gently scales down to make room
+    tl.fromTo(
+      "#s5-logo-wrap",
+      { clipPath: "circle(0% at 50% 50%)", opacity: 0, scale: 1.12, y: 140 },
+      { clipPath: "circle(78% at 50% 50%)", opacity: 1, scale: 1.06, y: 120, duration: 0.85, ease: "expo.out" },
+      0.05
+    );
+    tl.to("#s5-logo-wrap", { scale: 0.86, y: 0, duration: 0.65, ease: "power3.inOut" }, 0.92);
+
+    // 2. Brand message appears cleanly
+    tl.fromTo("#s5-line1", { y: 34, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 1.05);
+    tl.fromTo("#s5-accent", { y: 34, opacity: 0, filter: "blur(10px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 1.25);
+    tl.fromTo("#s5-rule i", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 1.45);
+    tl.fromTo("#s5-rule b", { scale: 0 }, { scale: 1, duration: 0.38, ease: "back.out(2.5)" }, 1.52);
+    tl.fromTo("#s5-sub", { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 1.55);
+
+    // 3. Store button settles in
+    tl.fromTo(
+      "#s5-store-btn",
+      { y: 24, scale: 0.92, opacity: 0 },
+      { y: 0, scale: 1, opacity: 1, duration: 0.55, ease: "expo.out" },
+      1.65
+    );
+
+    // 4. Pointer cursor glides in smoothly, clicks the Store URL pill, and exits cleanly
+    tl.fromTo(
+      "#s5-cursor",
+      { x: 240, y: 210, opacity: 0, scale: 1.08 },
+      { x: 0, y: 0, opacity: 1, scale: 1, duration: 0.72, ease: "power3.out" },
+      2.15
+    );
+    // Lockstep press down
+    tl.to("#s5-cursor", { scale: 0.84, x: -4, y: -4, duration: 0.14, ease: "power2.in" }, 2.9);
+    tl.to("#s5-store-btn", { scale: 0.95, backgroundColor: "#F6E7C3", duration: 0.14, ease: "power2.in" }, 2.9);
+    // Release + double golden click ripple + button shine
+    tl.to("#s5-cursor", { scale: 1, x: 0, y: 0, duration: 0.22, ease: "back.out(2)" }, 3.04);
+    tl.to("#s5-store-btn", { scale: 1, backgroundColor: "#FAF6EE", duration: 0.26, ease: "back.out(1.6)" }, 3.04);
+    tl.fromTo("#s5-ring-a", { scale: 0.2, opacity: 0.9 }, { scale: 1.65, opacity: 0, duration: 0.65, ease: "power2.out" }, 3.04);
+    tl.fromTo("#s5-ring-b", { scale: 0.2, opacity: 0.75 }, { scale: 2.15, opacity: 0, duration: 0.75, ease: "power2.out" }, 3.12);
+    tl.fromTo("#s5-btn-shine", { x: 0, opacity: 0 }, { x: 860, opacity: 1, duration: 0.85, ease: "power2.inOut" }, 3.08);
+    // Cursor exits off-stage so store URL remains unobstructed for the final hold
+    tl.to("#s5-cursor", { x: 240, y: 210, opacity: 0, duration: 0.55, ease: "power2.in" }, 3.55);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene05"] = tl;
+  </script>
+</template>

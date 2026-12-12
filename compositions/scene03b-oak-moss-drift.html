@@ -36,16 +36,25 @@
     .hf-kicker {
       color: #c9d4c2;
     }
-    .hf-product-card {
-      border: 2px solid rgba(230, 190, 106, 0.55);
+    /* Layout 3: Circular spotlight morphing into wide rounded reveal */
+    #om-card {
+      width: 450px;
+      height: 450px;
+      border-radius: 225px;
+      border: 2px solid rgba(230, 190, 106, 0.65);
       background: #232c22;
-      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.42);
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.45);
     }
     #om-img {
       object-position: 54% 49%;
       transform-origin: 54% 49%;
     }
     .hf-product-name {
+      color: #faf6ee;
+    }
+    .hf-pill {
+      background: rgba(250, 246, 238, 0.12);
+      border: 1.5px solid rgba(230, 190, 106, 0.52);
       color: #faf6ee;
     }
     .hf-tagline {
@@ -75,96 +84,21 @@
     <div class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
     <div class="hf-rays" data-layout-ignore="true"></div>
 
-    <!-- Forest organic shapes & botanical stroke leaves -->
     <svg class="hf-svg-layer" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
-      <!-- Dark green & earthy brown organic shapes -->
-      <path
-        id="om-blob-l"
-        d="M-60 440 C120 400, 230 520, 190 700 C155 860, 20 890, -60 980 Z"
-        fill="rgba(46, 70, 48, 0.55)"
-      />
-      <path
-        id="om-blob-r"
-        d="M1140 520 C950 530, 860 660, 910 820 C955 960, 1080 980, 1140 1080 Z"
-        fill="rgba(82, 58, 40, 0.45)"
-      />
+      <path id="om-blob-l" d="M-60 440 C120 400, 230 520, 190 700 C155 860, 20 890, -60 980 Z" fill="rgba(46, 70, 48, 0.55)" />
+      <path id="om-blob-r" d="M1140 520 C950 530, 860 660, 910 820 C955 960, 1080 980, 1140 1080 Z" fill="rgba(82, 58, 40, 0.45)" />
 
-      <!-- Self-drawing oak moss botanical stems & leaves -->
-      <path
-        id="om-stem-l"
-        d="M40 1480 C120 1320, 165 1140, 185 950"
-        stroke="#8CA884"
-        stroke-width="3"
-        stroke-linecap="round"
-        pathLength="1"
-        stroke-dasharray="1 1.2"
-        stroke-dashoffset="1.1"
-      />
-      <path
-        id="om-leaf-l1"
-        d="M110 1340 C65 1295, 70 1235, 112 1215 C140 1255, 136 1305, 110 1340 Z"
-        stroke="#E6BE6A"
-        stroke-width="2"
-        fill="rgba(140, 168, 132, 0.16)"
-        pathLength="1"
-        stroke-dasharray="1 1.2"
-        stroke-dashoffset="1.1"
-      />
-      <path
-        id="om-leaf-l2"
-        d="M158 1140 C196 1098, 240 1105, 255 1144 C218 1172, 182 1170, 158 1140 Z"
-        stroke="#8CA884"
-        stroke-width="2"
-        fill="rgba(230, 190, 106, 0.12)"
-        pathLength="1"
-        stroke-dasharray="1 1.2"
-        stroke-dashoffset="1.1"
-      />
+      <path id="om-stem-l" d="M40 1480 C120 1320, 165 1140, 185 950" stroke="#8CA884" stroke-width="3" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path id="om-leaf-l1" d="M110 1340 C65 1295, 70 1235, 112 1215 C140 1255, 136 1305, 110 1340 Z" stroke="#E6BE6A" stroke-width="2" fill="rgba(140, 168, 132, 0.16)" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path id="om-leaf-l2" d="M158 1140 C196 1098, 240 1105, 255 1144 C218 1172, 182 1170, 158 1140 Z" stroke="#8CA884" stroke-width="2" fill="rgba(230, 190, 106, 0.12)" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
 
-      <path
-        id="om-stem-r"
-        d="M1040 1480 C960 1320, 915 1140, 895 950"
-        stroke="#E6BE6A"
-        stroke-width="3"
-        stroke-linecap="round"
-        pathLength="1"
-        stroke-dasharray="1 1.2"
-        stroke-dashoffset="1.1"
-      />
-      <path
-        id="om-leaf-r1"
-        d="M970 1340 C1015 1295, 1010 1235, 968 1215 C940 1255, 944 1305, 970 1340 Z"
-        stroke="#8CA884"
-        stroke-width="2"
-        fill="rgba(140, 168, 132, 0.16)"
-        pathLength="1"
-        stroke-dasharray="1 1.2"
-        stroke-dashoffset="1.1"
-      />
-      <path
-        id="om-leaf-r2"
-        d="M922 1140 C884 1098, 840 1105, 825 1144 C862 1172, 898 1170, 922 1140 Z"
-        stroke="#E6BE6A"
-        stroke-width="2"
-        fill="rgba(230, 190, 106, 0.12)"
-        pathLength="1"
-        stroke-dasharray="1 1.2"
-        stroke-dashoffset="1.1"
-      />
+      <path id="om-stem-r" d="M1040 1480 C960 1320, 915 1140, 895 950" stroke="#E6BE6A" stroke-width="3" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path id="om-leaf-r1" d="M970 1340 C1015 1295, 1010 1235, 968 1215 C940 1255, 944 1305, 970 1340 Z" stroke="#8CA884" stroke-width="2" fill="rgba(140, 168, 132, 0.16)" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path id="om-leaf-r2" d="M922 1140 C884 1098, 840 1105, 825 1144 C862 1172, 898 1170, 922 1140 Z" stroke="#E6BE6A" stroke-width="2" fill="rgba(230, 190, 106, 0.12)" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
 
-      <!-- Upper amber botanical arcs -->
-      <path
-        id="om-top-arc"
-        d="M180 215 Q540 145 900 215"
-        stroke="rgba(230, 190, 106, 0.45)"
-        stroke-width="2"
-        pathLength="1"
-        stroke-dasharray="1 1.2"
-        stroke-dashoffset="1.1"
-      />
+      <path id="om-top-arc" d="M180 215 Q540 145 900 215" stroke="rgba(230, 190, 106, 0.45)" stroke-width="2" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
     </svg>
 
-    <!-- Floating forest-amber depth particles -->
     <div class="hf-pts" data-layout-ignore="true">
       <span class="pt" style="left:180px;top:480px;width:11px;height:11px;background:#e6be6a"></span>
       <span class="pt" style="left:870px;top:470px;width:10px;height:10px;background:#8ca884"></span>
@@ -174,13 +108,12 @@
       <span class="pt" style="left:740px;top:1310px;width:11px;height:11px;background:#8ca884"></span>
     </div>
 
-    <!-- Safe-zone product showcase -->
     <div class="hf-stage">
-      <p id="om-kicker" class="hf-kicker clip" data-start="0.05" data-duration="3.75" data-track-index="0">
-        CANDLE RITUALS · 03
+      <p id="om-kicker" class="hf-kicker clip" data-start="0.05" data-duration="4.15" data-track-index="0">
+        EARTHY SANCTUARY · 03
       </p>
 
-      <div id="om-card" class="hf-product-card clip" data-start="0.08" data-duration="3.72" data-track-index="1" data-layout-allow-overflow>
+      <div id="om-card" class="hf-product-card clip" data-start="0.08" data-duration="4.12" data-track-index="1" data-layout-allow-overflow>
         <img
           id="om-img"
           class="hf-product-img"
@@ -190,8 +123,13 @@
         <div class="hf-light-sweep" data-layout-ignore="true"></div>
       </div>
 
-      <div id="om-copy" class="hf-copy clip" data-start="0.3" data-duration="3.5" data-track-index="2">
+      <div id="om-copy" class="hf-copy clip" data-start="0.25" data-duration="3.95" data-track-index="2">
         <h2 class="hf-product-name" data-var-text="oakName">OAK MOSS DRIFT</h2>
+        <div class="hf-pills">
+          <span class="hf-pill">Oak Moss</span>
+          <span class="hf-pill">Warm Amber</span>
+          <span class="hf-pill">Natural Soy</span>
+        </div>
         <p class="hf-tagline" data-var-text="oakTag">NATURE. DEPTH. WARMTH.</p>
         <div class="hf-rule" data-layout-ignore="true">
           <i class="rl"></i><b></b><i class="rr"></i>
@@ -209,13 +147,11 @@
     const tl = gsap.timeline({ paused: true });
     const M = window.CosmilumeMotion;
 
-    M.ambient(tl, 3.8);
+    M.ambient(tl, 4.2);
 
-    // Forest shapes slide in
     tl.fromTo("#om-blob-l", { x: -120, opacity: 0 }, { x: 0, opacity: 1, duration: 1.0, ease: "power3.out" }, 0);
     tl.fromTo("#om-blob-r", { x: 120, opacity: 0 }, { x: 0, opacity: 1, duration: 1.0, ease: "power3.out" }, 0.08);
 
-    // Draw botanical stems & leaves
     M.drawStrokes(tl, [
       ["#om-top-arc", 0.1, 0.9],
       ["#om-stem-l", 0.08, 1.0],
@@ -226,16 +162,24 @@
       ["#om-leaf-r2", 0.68, 0.8],
     ]);
 
-    // Crop cleanly to the jar & brass lid (scale 2.02 -> 2.16) + golden light sweep
-    M.revealProductCard(tl, 0.08, 3.7, true, [2.02, 2.16]);
-    M.revealProductCopy(tl, 0.3);
+    // Shot 1 (0..1.35s): tight circular brass-lid macro, then Shot 2 widens cleanly into full jar frame
+    tl.fromTo("#om-card", { scale: 0.78, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.7, ease: "expo.out" }, 0.08);
+    tl.fromTo("#om-img", { scale: 2.38, x: -75, y: 15 }, { scale: 2.26, x: -55, y: 10, duration: 1.25, ease: "none" }, 0.08);
 
-    // Transition: diagonal golden botanical sweep into Botanique Éclat
+    // Widen container & pull camera back to full jar + brass lid (keeping baked text cropped out!)
+    tl.to("#om-card", { width: 690, borderRadius: 36, duration: 1.05, ease: "expo.inOut" }, 1.33);
+    tl.to("#om-img", { scale: 2.02, x: 0, y: 0, duration: 1.05, ease: "expo.inOut" }, 1.33);
+    tl.to("#om-img", { scale: 2.15, duration: 1.8, ease: "none" }, 2.38);
+
+    tl.fromTo(".hf-light-sweep", { x: -160, opacity: 0 }, { x: 980, opacity: 1, duration: 0.95, ease: "power2.inOut" }, 2.2);
+
+    M.revealProductCopy(tl, 0.25);
+
     M.rimTransition(
       tl,
       "polygon(0% 100%, 0% 100%, 0% 100%)",
       "polygon(0% 100%, 0% -130%, 230% 100%)",
-      3.25,
+      3.65,
       0.5
     );
 

@@ -1,0 +1,257 @@
+<template>
+  <link rel="stylesheet" href="assets/shared.css" />
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+      background: #faf5ea;
+      color: #1e241e;
+    }
+    .hf-bgwash {
+      background: linear-gradient(180deg, #fdfaf3 0%, #faf5ea 52%, #efe3cc 100%);
+    }
+    .hf-glow-a {
+      width: 1120px;
+      height: 1120px;
+      left: -20px;
+      top: 180px;
+      background: radial-gradient(circle, rgba(214, 168, 79, 0.3) 0%, rgba(214, 168, 79, 0) 66%);
+    }
+    .hf-glow-b {
+      width: 900px;
+      height: 900px;
+      left: 340px;
+      top: 1140px;
+      background: radial-gradient(circle, rgba(94, 110, 88, 0.16) 0%, rgba(94, 110, 88, 0) 68%);
+    }
+    .hf-rays {
+      background: repeating-conic-gradient(
+        from 0deg,
+        rgba(214, 168, 79, 0.09) 0deg 5deg,
+        rgba(214, 168, 79, 0) 5deg 18deg
+      );
+    }
+    #col-stage {
+      position: absolute;
+      left: 140px;
+      top: 290px;
+      width: 800px;
+      height: 940px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    #col-header {
+      width: 740px;
+      margin-bottom: 24px;
+    }
+    #col-kicker {
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #465940;
+      margin-bottom: 10px;
+    }
+    #col-title {
+      font-family: "Playfair Display", serif;
+      font-size: 54px;
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+      color: #1e241e;
+    }
+    #col-accent {
+      color: #8f6618;
+      font-style: italic;
+    }
+    #col-grid-wrap {
+      position: relative;
+      width: 700px;
+      height: 676px;
+      transform-origin: center center;
+    }
+    #col-grid {
+      display: grid;
+      grid-template-columns: 336px 336px;
+      grid-template-rows: 324px 324px;
+      gap: 28px;
+    }
+    .col-card {
+      position: relative;
+      border-radius: 26px;
+      overflow: hidden;
+      background: #fffdf8;
+      border: 1.5px solid rgba(200, 151, 56, 0.52);
+      box-shadow: 0 18px 42px rgba(30, 36, 30, 0.11);
+      display: flex;
+      flex-direction: column;
+    }
+    .col-img-box {
+      position: relative;
+      width: 100%;
+      height: 256px;
+      overflow: hidden;
+    }
+    .col-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    #col-img-oak {
+      object-position: 54% 49%;
+      transform: scale(2.0);
+      transform-origin: 54% 49%;
+    }
+    .col-label {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Playfair Display", serif;
+      font-size: 29px;
+      font-weight: 500;
+      color: #1e241e;
+      background: #fffdf8;
+    }
+    /* Animated golden hairline cross connecting the 4 candles */
+    #col-cross {
+      position: absolute;
+      inset: 0;
+      width: 700px;
+      height: 676px;
+      pointer-events: none;
+    }
+    #col-spark {
+      position: absolute;
+      left: 510px;
+      top: 760px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #fff8e2 0%, #e6be6a 55%, rgba(230, 190, 106, 0) 100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .hf-edge {
+      background: #e6be6a;
+      clip-path: circle(0% at 540px 790px);
+    }
+    .hf-out {
+      background: #faf5ea;
+      clip-path: circle(0% at 540px 790px);
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene04" data-width="1080" data-height="1920">
+    <div class="hf-bgwash" data-layout-ignore="true"></div>
+    <div class="hf-paper" data-layout-ignore="true"></div>
+    <div class="hf-glow hf-glow-a" data-layout-ignore="true"></div>
+    <div class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
+    <div class="hf-rays" data-layout-ignore="true"></div>
+
+    <!-- Subtle framing botanical lines -->
+    <svg class="hf-svg-layer" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
+      <path id="col-vine-l" d="M-20 1440 C120 1410, 200 1510, 260 1660" stroke="#5E6E58" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+      <path id="col-vine-r" d="M1100 1440 C960 1410, 880 1510, 820 1660" stroke="#8F6618" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+    </svg>
+
+    <div class="hf-pts" data-layout-ignore="true">
+      <span class="pt" style="left:160px;top:440px;width:11px;height:11px;background:#e6be6a"></span>
+      <span class="pt" style="left:890px;top:420px;width:10px;height:10px;background:#5e6e58"></span>
+      <span class="pt" style="left:180px;top:1210px;width:11px;height:11px;background:#5e6e58"></span>
+      <span class="pt" style="left:870px;top:1220px;width:12px;height:12px;background:#e6be6a"></span>
+    </div>
+
+    <div id="col-stage">
+      <div id="col-header" class="clip" data-start="0.05" data-duration="4.15" data-track-index="0">
+        <p id="col-kicker">THE COMPLETE CANDLE COLLECTION</p>
+        <h2 id="col-title">
+          <span data-var-text="colLead">YOUR SPACE. YOUR MOOD. </span><span id="col-accent" data-var-text="colAccent">YOUR RITUAL.</span>
+        </h2>
+      </div>
+
+      <div id="col-grid-wrap" class="clip" data-start="0.1" data-duration="4.1" data-track-index="1">
+        <div id="col-grid">
+          <div id="col-c1" class="col-card">
+            <div class="col-img-box" data-layout-allow-overflow>
+              <img class="col-img" src="assets/products/santal_lune.webp" alt="Santal Lune" />
+            </div>
+            <p class="col-label">Santal Lune</p>
+          </div>
+
+          <div id="col-c2" class="col-card">
+            <div class="col-img-box" data-layout-allow-overflow>
+              <img class="col-img" src="assets/products/Velvet Reverie.webp" alt="Velvet Reverie" />
+            </div>
+            <p class="col-label">Velvet Reverie</p>
+          </div>
+
+          <div id="col-c3" class="col-card">
+            <div class="col-img-box" data-layout-allow-overflow>
+              <img id="col-img-oak" class="col-img" src="assets/products/oak-moss-drift.webp" alt="Oak Moss Drift" />
+            </div>
+            <p class="col-label">Oak Moss Drift</p>
+          </div>
+
+          <div id="col-c4" class="col-card">
+            <div class="col-img-box" data-layout-allow-overflow>
+              <img class="col-img" src="assets/products/bontaik-enqule.webp" alt="Botanique Éclat" />
+            </div>
+            <p class="col-label">Botanique Éclat</p>
+          </div>
+        </div>
+
+        <svg id="col-cross" viewBox="0 0 700 676" fill="none" aria-hidden="true" data-layout-ignore="true">
+          <line id="col-line-h" x1="20" y1="338" x2="680" y2="338" stroke="rgba(200,151,56,0.75)" stroke-width="2" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+          <line id="col-line-v" x1="350" y1="20" x2="350" y2="656" stroke="rgba(200,151,56,0.75)" stroke-width="2" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1" />
+          <circle id="col-hub" cx="350" cy="338" r="10" fill="#C89738" />
+        </svg>
+      </div>
+    </div>
+
+    <div id="col-spark" data-layout-ignore="true"></div>
+    <div class="hf-edge" data-layout-ignore="true"></div>
+    <div class="hf-out" data-layout-ignore="true"></div>
+  </div>
+
+  <script src="assets/motion.js"></script>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const M = window.CosmilumeMotion;
+
+    M.ambient(tl, 4.2);
+    M.drawStrokes(tl, [
+      ["#col-vine-l", 0.15, 1.0],
+      ["#col-vine-r", 0.2, 1.0],
+      ["#col-line-h", 0.75, 0.75],
+      ["#col-line-v", 0.85, 0.75],
+    ]);
+
+    tl.fromTo("#col-kicker", { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 0.05);
+    tl.fromTo("#col-title", { y: 26, opacity: 0, filter: "blur(8px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 0.14);
+
+    // 4 products glide in from outer corners
+    tl.fromTo("#col-c1", { x: -64, y: -42, scale: 0.88, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.65, ease: "expo.out" }, 0.16);
+    tl.fromTo("#col-c2", { x: 64, y: -42, scale: 0.88, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.65, ease: "expo.out" }, 0.28);
+    tl.fromTo("#col-c3", { x: -64, y: 42, scale: 0.88, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.65, ease: "expo.out" }, 0.4);
+    tl.fromTo("#col-c4", { x: 64, y: 42, scale: 0.88, opacity: 0 }, { x: 0, y: 0, scale: 1, opacity: 1, duration: 0.65, ease: "expo.out" }, 0.52);
+
+    tl.fromTo("#col-hub", { scale: 0, svgOrigin: "350 338" }, { scale: 1, svgOrigin: "350 338", duration: 0.45, ease: "back.out(2.4)" }, 1.1);
+
+    // Slow camera pull-back revealing the full collection
+    tl.fromTo("#col-grid-wrap", { scale: 1.04 }, { scale: 0.96, duration: 2.3, ease: "sine.inOut" }, 1.15);
+
+    // Transition: products dissolve, leaving a golden spark that expands into the final brand reveal
+    tl.to("#col-grid, #col-cross, #col-header", { opacity: 0, duration: 0.4, ease: "power2.in" }, 3.35);
+    tl.fromTo("#col-spark", { scale: 0.2, opacity: 0 }, { scale: 1.6, opacity: 1, duration: 0.45, ease: "power2.out" }, 3.45);
+    M.rimTransition(tl, "circle(0% at 540px 790px)", "circle(155% at 540px 790px)", 3.68, 0.48);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene04"] = tl;
+  </script>
+</template>

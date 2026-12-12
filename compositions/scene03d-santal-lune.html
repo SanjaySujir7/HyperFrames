@@ -12,36 +12,37 @@
     .hf-bgwash {
       background: linear-gradient(180deg, #faf6ee 0%, #f3eadb 54%, #e8dac4 100%);
     }
-    .hf-glow-a {
-      width: 1120px;
-      height: 1120px;
-      left: -20px;
-      top: 40px;
-      background: radial-gradient(circle, rgba(214, 168, 79, 0.34) 0%, rgba(214, 168, 79, 0) 66%);
+    .hf-bleed-wrap {
+      height: 880px;
     }
-    .hf-glow-b {
-      width: 900px;
-      height: 900px;
-      left: 340px;
-      top: 1120px;
-      background: radial-gradient(circle, rgba(126, 98, 72, 0.16) 0%, rgba(126, 98, 72, 0) 68%);
+    #sl-img {
+      object-position: 50% 52%;
+      transform-origin: 50% 68%;
     }
-    .hf-rays {
-      background: repeating-conic-gradient(
-        from 0deg,
-        rgba(200, 151, 56, 0.1) 0deg 5deg,
-        rgba(200, 151, 56, 0) 5deg 18deg
-      );
+    .hf-bleed-fade {
+      background: linear-gradient(180deg, rgba(245, 239, 228, 0) 0%, rgba(245, 239, 228, 0.86) 65%, #f5efe4 100%);
+    }
+    .hf-bleed-top-fade {
+      background: linear-gradient(180deg, rgba(245, 239, 228, 0.55) 0%, rgba(245, 239, 228, 0) 100%);
+    }
+    #sl-flame-glow {
+      left: 465px;
+      top: 270px;
+      opacity: 0;
+    }
+    .hf-copy-lower {
+      top: 760px;
     }
     .hf-kicker {
       color: #6b523d;
     }
-    .hf-product-card {
-      border: 2px solid rgba(200, 151, 56, 0.55);
-      background: #eadcc5;
-    }
     .hf-product-name {
       color: #261c14;
+    }
+    .hf-pill {
+      background: rgba(255, 252, 245, 0.9);
+      border: 1.5px solid rgba(200, 151, 56, 0.55);
+      color: #544132;
     }
     .hf-tagline {
       color: #825b14;
@@ -55,60 +56,39 @@
     }
     .hf-edge {
       background: #cbb6e0;
-      clip-path: circle(0% at 240px 300px);
+      clip-path: circle(0% at 240px 260px);
     }
     .hf-out {
       background: #f3edf8;
-      clip-path: circle(0% at 240px 300px);
+      clip-path: circle(0% at 240px 260px);
     }
   </style>
 
   <div id="root" data-composition-id="scene03d" data-width="1080" data-height="1920">
     <div class="hf-bgwash" data-layout-ignore="true"></div>
     <div class="hf-paper" data-layout-ignore="true"></div>
-    <div class="hf-glow hf-glow-a" data-layout-ignore="true"></div>
-    <div class="hf-glow hf-glow-b" data-layout-ignore="true"></div>
-    <div class="hf-rays" data-layout-ignore="true"></div>
 
-    <!-- Sandalwood ribbons, vanilla cream waves & moonlit crescent + stars -->
+    <!-- Layout 1: Full-Bleed Top Hero + 2-Shot Macro (Sandalwood/Vanilla) -> Wide (Moon + Candle) -->
+    <div id="sl-hero" class="hf-bleed-wrap clip" data-start="0" data-duration="4.2" data-track-index="0" data-layout-allow-overflow>
+      <img
+        id="sl-img"
+        class="hf-bleed-img"
+        src="assets/products/santal_lune.webp"
+        alt="Cosmilume Santal Lune Soy Candle"
+      />
+      <div id="sl-flame-glow" class="hf-flame-glow" data-layout-ignore="true"></div>
+      <div class="hf-bleed-top-fade" data-layout-ignore="true"></div>
+      <div class="hf-bleed-fade" data-layout-ignore="true"></div>
+    </div>
+
+    <!-- Crescent moon & stars framing upper corner -->
     <svg class="hf-svg-layer" viewBox="0 0 1080 1920" fill="none" aria-hidden="true" data-layout-ignore="true">
-      <!-- Abstract sandalwood & vanilla organic cream forms -->
-      <path
-        id="sl-sandal-l"
-        d="M-60 660 C110 610, 220 710, 175 880 C130 1040, -10 1060, -60 1160 Z"
-        fill="rgba(138, 104, 74, 0.14)"
-      />
-      <path
-        id="sl-vanilla-r"
-        d="M1140 520 C950 540, 860 680, 920 840 C975 980, 1080 990, 1140 1070 Z"
-        fill="rgba(255, 250, 238, 0.65)"
-      />
-      <path
-        id="sl-wood-arc"
-        d="M-30 1440 C260 1370, 560 1450, 1110 1360"
-        stroke="rgba(138, 104, 74, 0.35)"
-        stroke-width="3"
-        pathLength="1"
-        stroke-dasharray="1 1.2"
-        stroke-dashoffset="1.1"
-      />
-      <path
-        id="sl-cream-arc"
-        d="M-30 1520 C320 1470, 680 1550, 1110 1460"
-        stroke="rgba(200, 151, 56, 0.45)"
-        stroke-width="2"
-        pathLength="1"
-        stroke-dasharray="1 1.2"
-        stroke-dashoffset="1.1"
-      />
-
-      <!-- Self-drawing Crescent Moon & Halo -->
       <circle
         id="sl-moon-halo"
-        cx="220"
-        cy="230"
-        r="96"
-        stroke="rgba(200, 151, 56, 0.38)"
+        cx="175"
+        cy="170"
+        r="74"
+        stroke="rgba(200, 151, 56, 0.5)"
         stroke-width="1.5"
         pathLength="1"
         stroke-dasharray="1 1.2"
@@ -116,56 +96,41 @@
       />
       <path
         id="sl-moon-stroke"
-        d="M236 154 A68 68 0 1 0 284 268 A54 54 0 1 1 236 154 Z"
-        stroke="#B88424"
-        stroke-width="3"
-        fill="rgba(214, 168, 79, 0.28)"
+        d="M188 112 A52 52 0 1 0 226 198 A42 42 0 1 1 188 112 Z"
+        stroke="#C89738"
+        stroke-width="2.5"
+        fill="rgba(230, 190, 106, 0.35)"
         pathLength="1"
         stroke-dasharray="1 1.2"
         stroke-dashoffset="1.1"
       />
-
-      <!-- Small stars around crescent -->
-      <path id="sl-star1" d="M350 170 C351 182, 356 187, 368 188 C356 189, 351 194, 350 206 C349 194, 344 189, 332 188 C344 187, 349 182, 350 170 Z" fill="#C89738" />
-      <path id="sl-star2" d="M126 140 C127 148, 130 151, 138 152 C130 153, 127 156, 126 164 C125 156, 122 153, 114 152 C122 151, 125 148, 126 140 Z" fill="#C89738" />
-      <path id="sl-star3" d="M840 205 C841 217, 846 222, 858 223 C846 224, 841 229, 840 241 C839 229, 834 224, 822 223 C834 222, 839 217, 840 205 Z" fill="#C89738" />
-      <path id="sl-star4" d="M760 135 C761 143, 764 146, 772 147 C764 148, 761 151, 760 159 C759 151, 756 148, 748 147 C756 146, 759 143, 760 135 Z" fill="#8A684A" />
-      <path id="sl-star5" d="M930 330 C931 339, 935 343, 944 344 C935 345, 931 349, 930 358 C929 349, 925 345, 916 344 C925 343, 929 339, 930 330 Z" fill="#C89738" />
+      <path id="sl-star1" d="M275 125 C276 134, 280 138, 289 139 C280 140, 276 144, 275 153 C274 144, 270 140, 261 139 C270 138, 274 134, 275 125 Z" fill="#E6BE6A" />
+      <path id="sl-star2" d="M905 145 C906 155, 910 159, 920 160 C910 161, 906 165, 905 175 C904 165, 900 161, 890 160 C900 159, 904 155, 905 145 Z" fill="#E6BE6A" />
+      <path id="sl-star3" d="M840 95 C841 102, 844 105, 851 106 C844 107, 841 110, 840 117 C839 110, 836 107, 829 106 C836 105, 839 102, 840 95 Z" fill="#FAF6EE" />
     </svg>
 
     <!-- Drifting warm stardust -->
     <div class="hf-pts" data-layout-ignore="true">
-      <span class="pt" style="left:170px;top:520px;width:11px;height:11px;background:#d6a84f"></span>
-      <span class="pt" style="left:870px;top:460px;width:9px;height:9px;background:#8a684a"></span>
-      <span class="pt" style="left:210px;top:840px;width:12px;height:12px;background:#e6be6a"></span>
-      <span class="pt" style="left:840px;top:790px;width:10px;height:10px;background:#d6a84f"></span>
-      <span class="pt" style="left:310px;top:1280px;width:9px;height:9px;background:#8a684a"></span>
-      <span class="pt" style="left:750px;top:1320px;width:12px;height:12px;background:#e6be6a"></span>
+      <span class="pt" style="left:160px;top:620px;width:11px;height:11px;background:#e6be6a"></span>
+      <span class="pt" style="left:890px;top:580px;width:10px;height:10px;background:#8a684a"></span>
+      <span class="pt" style="left:240px;top:1180px;width:10px;height:10px;background:#c89738"></span>
+      <span class="pt" style="left:840px;top:1160px;width:12px;height:12px;background:#e6be6a"></span>
     </div>
 
-    <!-- Safe-zone showcase -->
-    <div class="hf-stage">
-      <p id="sl-kicker" class="hf-kicker clip" data-start="0.05" data-duration="3.75" data-track-index="0">
-        CANDLE RITUALS · 05
-      </p>
-
-      <div id="sl-card" class="hf-product-card clip" data-start="0.08" data-duration="3.72" data-track-index="1" data-layout-allow-overflow>
-        <img
-          class="hf-product-img"
-          src="assets/products/santal_lune.webp"
-          alt="Cosmilume Santal Lune Soy Candle"
-        />
-        <div class="hf-light-sweep" data-layout-ignore="true"></div>
+    <!-- Safe-zone editorial typography -->
+    <div id="sl-copy" class="hf-copy-lower clip" data-start="0.15" data-duration="4.05" data-track-index="1">
+      <p class="hf-kicker">NIGHT RITUAL · 01</p>
+      <h2 class="hf-product-name" data-var-text="santalName">SANTAL LUNE</h2>
+      <div class="hf-pills">
+        <span class="hf-pill">Sandalwood</span>
+        <span class="hf-pill">Vanilla</span>
+        <span class="hf-pill">15 Hr Burn</span>
       </div>
-
-      <div id="sl-copy" class="hf-copy clip" data-start="0.3" data-duration="3.5" data-track-index="2">
-        <h2 class="hf-product-name" data-var-text="santalName">SANTAL LUNE</h2>
-        <p class="hf-tagline" data-var-text="santalTag">CALM. COMFORT. SERENITY.</p>
-        <div class="hf-rule" data-layout-ignore="true">
-          <i class="rl"></i><b></b><i class="rr"></i>
-        </div>
-        <p class="hf-desc" data-var-text="santalDesc">A comforting blend of sandalwood and vanilla.</p>
+      <p class="hf-tagline" data-var-text="santalTag">CALM. COMFORT. SERENITY.</p>
+      <div class="hf-rule" data-layout-ignore="true">
+        <i class="rl"></i><b></b><i class="rr"></i>
       </div>
+      <p class="hf-desc" data-var-text="santalDesc">A comforting blend of sandalwood and vanilla.</p>
     </div>
 
     <div class="hf-edge" data-layout-ignore="true"></div>
@@ -177,40 +142,39 @@
     const tl = gsap.timeline({ paused: true });
     const M = window.CosmilumeMotion;
 
-    M.ambient(tl, 3.8);
+    // 2-shot macro -> wide camera reveal inside full-bleed frame
+    tl.fromTo("#sl-hero", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 0);
+    // Shot 1 (0..1.35s): tight on sandalwood sticks & vanilla orchid
+    tl.fromTo(
+      "#sl-img",
+      { scale: 1.88, x: 70, y: -90 },
+      { scale: 1.72, x: 45, y: -70, duration: 1.35, ease: "none" },
+      0
+    );
+    // Shot 2 (1.35..2.35s): smooth camera pull-back revealing lit candle & moon window
+    tl.to(
+      "#sl-img",
+      { scale: 1.08, x: 0, y: 0, duration: 1.15, ease: "expo.inOut" },
+      1.35
+    );
+    // Gentle drift hold (2.5..4.2s)
+    tl.to("#sl-img", { scale: 1.14, duration: 1.7, ease: "none" }, 2.5);
 
-    // Background sandalwood & vanilla organic motion
-    tl.fromTo("#sl-sandal-l", { x: -70, opacity: 0 }, { x: 0, opacity: 1, duration: 1.2, ease: "power3.out" }, 0);
-    tl.fromTo("#sl-vanilla-r", { x: 70, opacity: 0 }, { x: 0, opacity: 1, duration: 1.3, ease: "power3.out" }, 0.08);
+    // Live warm candle flame flicker once wide reveal lands
+    M.flickerFlame(tl, "#sl-flame-glow", 2.0, 3);
+
     M.drawStrokes(tl, [
-      ["#sl-moon-stroke", 0.05, 1.0],
-      ["#sl-moon-halo", 0.25, 1.1],
-      ["#sl-wood-arc", 0.2, 1.2],
-      ["#sl-cream-arc", 0.35, 1.2],
+      ["#sl-moon-stroke", 0.25, 1.0],
+      ["#sl-moon-halo", 0.45, 1.1],
     ]);
+    tl.fromTo("#sl-star1", { scale: 0, svgOrigin: "275 139" }, { scale: 1.1, svgOrigin: "275 139", duration: 0.65, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0.4);
+    tl.fromTo("#sl-star2", { scale: 0, svgOrigin: "905 160" }, { scale: 1.1, svgOrigin: "905 160", duration: 0.65, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0.6);
+    tl.fromTo("#sl-star3", { scale: 0, svgOrigin: "840 106" }, { scale: 1.1, svgOrigin: "840 106", duration: 0.65, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0.8);
+    tl.fromTo(".hf-pts .pt", { opacity: 0, y: 40 }, { opacity: 0.85, y: -70, duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 1, stagger: 0.12 }, 0.2);
 
-    // Twinkling stars around the crescent
-    const stars = [
-      ["#sl-star1", "350 188", 0.35],
-      ["#sl-star2", "126 152", 0.55],
-      ["#sl-star3", "840 223", 0.45],
-      ["#sl-star4", "760 147", 0.7],
-      ["#sl-star5", "930 344", 0.85],
-    ];
-    stars.forEach(function (s) {
-      tl.fromTo(
-        s[0],
-        { scale: 0, svgOrigin: s[1] },
-        { scale: 1.1, svgOrigin: s[1], duration: 0.65, ease: "sine.inOut", yoyo: true, repeat: 2 },
-        s[2]
-      );
-    });
+    M.revealProductCopy(tl, 0.25);
 
-    M.revealProductCard(tl, 0.08, 3.7, true);
-    M.revealProductCopy(tl, 0.3);
-
-    // Transition: moon dissolves into soft lavender circular wipe for Velvet Reverie
-    M.rimTransition(tl, "circle(0% at 220px 230px)", "circle(155% at 220px 230px)", 3.25, 0.5);
+    M.rimTransition(tl, "circle(0% at 240px 260px)", "circle(155% at 240px 260px)", 3.65, 0.5);
 
     window.__timelines = window.__timelines || {};
     window.__timelines["scene03d"] = tl;

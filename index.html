@@ -2,25 +2,28 @@
 <html
   lang="en"
   data-composition-variables='[
-    {"id":"s1Line1","type":"string","label":"Scene 01 Line 1","default":"A LITTLE MOMENT."},
-    {"id":"s1Line2","type":"string","label":"Scene 01 Line 2","default":"JUST FOR YOU."},
-    {"id":"s1Sub","type":"string","label":"Scene 01 Subtitle","default":"DISCOVER THE ART OF EVERYDAY WELLNESS"},
-    {"id":"candleIntroKicker","type":"string","label":"Candle Intro Kicker","default":"THE CANDLE COLLECTION"},
-    {"id":"candleIntroLine1","type":"string","label":"Candle Intro Line 1","default":"CANDLES FOR"},
-    {"id":"candleIntroLine2","type":"string","label":"Candle Intro Line 2","default":"MINDFUL WELLNESS."},
-    {"id":"candleIntroSub","type":"string","label":"Candle Intro Subtitle","default":"LIGHT UP YOUR MOMENTS."},
+    {"id":"hookKicker","type":"string","label":"Hook Kicker","default":"THE ART OF CANDLELIGHT"},
+    {"id":"hookLine1","type":"string","label":"Hook Line 1","default":"MAKE EVERY MOMENT"},
+    {"id":"hookLine2","type":"string","label":"Hook Line 2","default":"A RITUAL."},
+    {"id":"hookSub","type":"string","label":"Hook Subtitle","default":"LIGHT UP YOUR MOMENTS."},
+    {"id":"santalName","type":"string","label":"Santal Lune Name","default":"SANTAL LUNE"},
+    {"id":"santalTag","type":"string","label":"Santal Lune Tagline","default":"CALM. COMFORT. SERENITY."},
+    {"id":"santalDesc","type":"string","label":"Santal Lune Desc","default":"A comforting blend of sandalwood and vanilla."},
+    {"id":"velvetName","type":"string","label":"Velvet Reverie Name","default":"VELVET REVERIE"},
+    {"id":"velvetTag","type":"string","label":"Velvet Reverie Tagline","default":"BREATHE. RELAX. RESTORE."},
+    {"id":"velvetDesc","type":"string","label":"Velvet Reverie Desc","default":"The soothing embrace of lavender and chamomile."},
     {"id":"oakName","type":"string","label":"Oak Moss Drift Name","default":"OAK MOSS DRIFT"},
     {"id":"oakTag","type":"string","label":"Oak Moss Drift Tagline","default":"NATURE. DEPTH. WARMTH."},
     {"id":"oakDesc","type":"string","label":"Oak Moss Drift Desc","default":"Oceanic freshness meets earthy sophistication."},
     {"id":"botaniqueName","type":"string","label":"Botanique Éclat Name","default":"BOTANIQUE ÉCLAT"},
     {"id":"botaniqueTag","type":"string","label":"Botanique Éclat Tagline","default":"FRESHNESS MEETS WARMTH."},
     {"id":"botaniqueDesc","type":"string","label":"Botanique Éclat Desc","default":"The vibrant harmony of lemongrass and ginger."},
-    {"id":"santalName","type":"string","label":"Santal Lune Name","default":"SANTAL LUNE"},
-    {"id":"santalTag","type":"string","label":"Santal Lune Tagline","default":"CALM. COMFORT. SERENITY."},
-    {"id":"santalDesc","type":"string","label":"Santal Lune Desc","default":"A comforting blend of sandalwood and vanilla."},
-    {"id":"velvetName","type":"string","label":"Velvet Reverie Name","default":"VELVET REVERIE"},
-    {"id":"velvetTag","type":"string","label":"Velvet Reverie Tagline","default":"BREATHE. RELAX. RESTORE."},
-    {"id":"velvetDesc","type":"string","label":"Velvet Reverie Desc","default":"The soothing embrace of lavender and chamomile."}
+    {"id":"colLead","type":"string","label":"Collection Lead","default":"YOUR SPACE. YOUR MOOD. "},
+    {"id":"colAccent","type":"string","label":"Collection Accent","default":"YOUR RITUAL."},
+    {"id":"outroLine1","type":"string","label":"Outro Line 1","default":"A LITTLE MOMENT."},
+    {"id":"outroLine2","type":"string","label":"Outro Line 2","default":"JUST FOR YOU."},
+    {"id":"outroSub","type":"string","label":"Outro Subtitle","default":"DISCOVER THE ART OF EVERYDAY WELLNESS"},
+    {"id":"storeCta","type":"string","label":"Store URL CTA","default":"Visit www.cosmilumewellness.com/store"}
   ]'
 >
   <head>
@@ -39,14 +42,14 @@
         width: 1080px;
         height: 1920px;
         overflow: hidden;
-        background: #faf5ea;
+        background: #1b1511;
       }
       #root {
         position: relative;
         width: 1080px;
         height: 1920px;
         overflow: hidden;
-        background: #faf5ea;
+        background: #1b1511;
       }
     </style>
   </head>
@@ -55,7 +58,7 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="21.9"
+      data-duration="29.8"
       data-width="1080"
       data-height="1920"
     >
@@ -63,9 +66,9 @@
         id="scene01"
         class="clip"
         data-composition-id="scene01"
-        data-composition-src="compositions/scene01-intro.html"
+        data-composition-src="compositions/scene01-hook.html"
         data-start="0"
-        data-duration="4"
+        data-duration="2.8"
         data-track-index="0"
         data-track-kind="graphics"
         data-width="1080"
@@ -74,12 +77,12 @@
       ></div>
 
       <div
-        id="scene03a"
+        id="scene03d"
         class="clip"
-        data-composition-id="scene03a"
-        data-composition-src="compositions/scene03a-candle-intro.html"
-        data-start="4"
-        data-duration="2.4"
+        data-composition-id="scene03d"
+        data-composition-src="compositions/scene03d-santal-lune.html"
+        data-start="2.8"
+        data-duration="4.2"
         data-track-index="0"
         data-track-kind="graphics"
         data-width="1080"
@@ -88,12 +91,12 @@
       ></div>
 
       <div
-        id="scene03d"
+        id="scene03e"
         class="clip"
-        data-composition-id="scene03d"
-        data-composition-src="compositions/scene03d-santal-lune.html"
-        data-start="6.4"
-        data-duration="3.8"
+        data-composition-id="scene03e"
+        data-composition-src="compositions/scene03e-velvet-reverie.html"
+        data-start="7"
+        data-duration="4.2"
         data-track-index="0"
         data-track-kind="graphics"
         data-width="1080"
@@ -102,12 +105,12 @@
       ></div>
 
       <div
-        id="scene03e"
+        id="scene03b"
         class="clip"
-        data-composition-id="scene03e"
-        data-composition-src="compositions/scene03e-velvet-reverie.html"
-        data-start="10.2"
-        data-duration="3.9"
+        data-composition-id="scene03b"
+        data-composition-src="compositions/scene03b-oak-moss-drift.html"
+        data-start="11.2"
+        data-duration="4.2"
         data-track-index="0"
         data-track-kind="graphics"
         data-width="1080"
@@ -116,12 +119,12 @@
       ></div>
 
       <div
-        id="scene03b"
+        id="scene03c"
         class="clip"
-        data-composition-id="scene03b"
-        data-composition-src="compositions/scene03b-oak-moss-drift.html"
-        data-start="14.1"
-        data-duration="3.8"
+        data-composition-id="scene03c"
+        data-composition-src="compositions/scene03c-botanique-eclat.html"
+        data-start="15.4"
+        data-duration="4.4"
         data-track-index="0"
         data-track-kind="graphics"
         data-width="1080"
@@ -130,18 +133,174 @@
       ></div>
 
       <div
-        id="scene03c"
+        id="scene04"
         class="clip"
-        data-composition-id="scene03c"
-        data-composition-src="compositions/scene03c-botanique-eclat.html"
-        data-start="17.9"
-        data-duration="4"
+        data-composition-id="scene04"
+        data-composition-src="compositions/scene04-collection.html"
+        data-start="19.8"
+        data-duration="4.2"
         data-track-index="0"
         data-track-kind="graphics"
         data-width="1080"
         data-height="1920"
         style="z-index: 6"
       ></div>
+
+      <div
+        id="scene05"
+        class="clip"
+        data-composition-id="scene05"
+        data-composition-src="compositions/scene05-outro.html"
+        data-start="24"
+        data-duration="5.8"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 7"
+      ></div>
+
+      <!-- Music bed -->
+      <audio
+        id="bgm"
+        class="clip"
+        src="assets/bgm-candles.mp3"
+        data-start="0"
+        data-duration="29.8"
+        data-track-index="1"
+        data-volume="1"
+        data-fade-in="0.5"
+        data-fade-out="2.2"
+      ></audio>
+
+      <!-- Onset-synced SFX lane (1 frame after each visual cue) -->
+      <audio
+        id="sfx-open-chime"
+        class="clip"
+        src="assets/sfx/chime.mp3"
+        data-start="0.03"
+        data-media-start="0.41"
+        data-duration="2"
+        data-track-index="2"
+        data-volume="0.72"
+        data-fade-out="0.6"
+      ></audio>
+
+      <audio
+        id="sfx-cut-1"
+        class="clip"
+        src="assets/sfx/whoosh.mp3"
+        data-start="2.83"
+        data-media-start="0.065"
+        data-duration="0.5"
+        data-track-index="2"
+        data-volume="0.32"
+      ></audio>
+
+      <audio
+        id="sfx-pull-santal"
+        class="clip"
+        src="assets/sfx/sparkle.mp3"
+        data-start="4.18"
+        data-media-start="0.02"
+        data-duration="1.5"
+        data-track-index="2"
+        data-volume="0.22"
+        data-fade-out="0.5"
+      ></audio>
+
+      <audio
+        id="sfx-cut-2"
+        class="clip"
+        src="assets/sfx/whoosh-short.mp3"
+        data-start="7.03"
+        data-media-start="0.065"
+        data-duration="0.5"
+        data-track-index="2"
+        data-volume="0.28"
+      ></audio>
+
+      <audio
+        id="sfx-cut-3"
+        class="clip"
+        src="assets/sfx/whoosh.mp3"
+        data-start="11.23"
+        data-media-start="0.065"
+        data-duration="0.5"
+        data-track-index="2"
+        data-volume="0.3"
+      ></audio>
+
+      <audio
+        id="sfx-sweep-oak"
+        class="clip"
+        src="assets/sfx/sparkle.mp3"
+        data-start="13.43"
+        data-media-start="0.02"
+        data-duration="1.4"
+        data-track-index="2"
+        data-volume="0.2"
+        data-fade-out="0.5"
+      ></audio>
+
+      <audio
+        id="sfx-cut-4"
+        class="clip"
+        src="assets/sfx/whoosh-short.mp3"
+        data-start="15.43"
+        data-media-start="0.065"
+        data-duration="0.5"
+        data-track-index="2"
+        data-volume="0.28"
+      ></audio>
+
+      <audio
+        id="sfx-riser-col"
+        class="clip"
+        src="assets/sfx/whoosh-cinematic.mp3"
+        data-start="18.1"
+        data-media-start="0.8"
+        data-duration="3.2"
+        data-track-index="2"
+        data-volume="0.35"
+        data-fade-in="0.3"
+        data-fade-out="0.8"
+      ></audio>
+
+      <audio
+        id="sfx-outro-chime"
+        class="clip"
+        src="assets/sfx/chime.mp3"
+        data-start="24.03"
+        data-media-start="0.41"
+        data-duration="2"
+        data-track-index="2"
+        data-volume="0.8"
+        data-fade-out="0.6"
+      ></audio>
+
+      <audio
+        id="sfx-store-click"
+        class="clip"
+        src="assets/sfx/click.mp3"
+        data-start="26.93"
+        data-media-start="0.045"
+        data-duration="0.32"
+        data-track-index="2"
+        data-volume="1.25"
+      ></audio>
+
+      <audio
+        id="sfx-store-shine"
+        class="clip"
+        src="assets/sfx/sparkle.mp3"
+        data-start="27.11"
+        data-media-start="0.02"
+        data-duration="1.5"
+        data-track-index="3"
+        data-volume="0.22"
+        data-fade-out="0.5"
+      ></audio>
     </div>
 
     <script>
